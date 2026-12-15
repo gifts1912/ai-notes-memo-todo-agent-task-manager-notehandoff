@@ -1,5 +1,345 @@
 # Changelog
 
+## Unreleased
+
+- There is no one-time purchase, and you can cancel any time.
+- The 7-day free trial is now part of the subscription: a first-time subscriber signs the WeChat auto-renewal contract or enters a card, nothing is charged that day, and the first charge comes 7 days later. Cancelling during the trial costs nothing. The trial that needed no account is gone: without Pro you can list, read, delete and export your notes; saving, asking and searching need Pro.
+- Command line: `add`, `ask` and `search` still exit with code 3 without Pro; the message now gives the price and the trial, and `--json` reports `"code": "proRequired"` (was `"trialExpired"`).
+
+## 0.2.63
+
+- Search & marketplace discovery: added personal knowledge base, local notes and idea notes keywords, switched the VS Code / Open VSX extension to the AI & Notebooks categories, packaged `.vsix` automatically with every release, and added the top-level DeepSeek Harness install block in the public README.
+
+## 0.2.62
+
+- Fixed: polishing a note in Traditional Chinese, or letting the model write its title, could turn it into Simplified Chinese. Notes keep the script they were written in.
+- Titles in English, German and other languages with spaces can be longer and are no longer cut in the middle of a word.
+- A note that starts with "Plan for …" or "Idea generation …" keeps its first word; only "Plan:" counts as a label.
+- "実験記録：", "實驗紀錄：", "雑記：" and "隨手記：" at the start of a note are recognized as its type.
+
+## 0.2.61
+
+- Fixed: clicking a `[[` note link right as the list finished refreshing in the background could drop the click.
+- Fixed: signing out right after a Pro check could briefly leave the local service thinking the account was still signed in.
+
+## 0.2.60
+
+- Fixed on Windows: disconnecting while an agent was open stopped with an error and left files behind.
+
+## 0.2.59
+
+- Fixed on Windows: the desktop app could not start its local service and stayed on the start page. If yours is stuck there, download the installer again; your notes are safe.
+- Fixed: "Connect all" did nothing when you clicked it straight after switching back from another app.
+- A freshly installed Antigravity is recognised before its first plugin.
+
+## 0.2.58
+
+- The Japanese, German and Traditional Chinese wording has been reviewed line by line and corrected in about 120 places.
+- The payment page and the sign-in email now come in the language the app is shown in, and the links to the website open the product page in that language.
+- German shortcuts say "Strg" on Windows and Linux. The button that takes the color off text is now translated.
+- Fixed: titles in Japanese book brackets (『』) are recognized when a note is polished or its fields are filled in.
+- The privacy note in the introduction also names titles and note fields as things the AI model is used for.
+
+## 0.2.57
+
+- The whole interface is now also in Japanese, German and Traditional Chinese: buttons, settings, the document editor, the introduction, membership and feedback. It follows your system language, or pick one under Settings → General → Language. The built-in examples, and the words that suggest a type or a date when no model is set up ("明日", "übermorgen", "下週三"), know these languages too.
+- Model settings: choose a company, then choose one of its models from a list, or type a name yourself. With your key entered, the list shows what that company offers now.
+- New companies in the list: OpenRouter, Google Gemini, Anthropic Claude, Mistral and xAI. Outside Simplified Chinese the international ones come first.
+- Default models updated. Several old defaults are listed as retired by their companies (deepseek-chat, moonshot-v1-auto, ernie-4.5-turbo-32k and others) or will be soon (gpt-4o-mini on 14 January 2027). If you still use one, Settings tells you to pick another. Tencent Hunyuan moved to a new address and needs a new key.
+- Fixed: newer models that refuse the "temperature" setting no longer fail, and models that think at length by default are asked to answer directly.
+- On a computer set to Traditional Chinese, membership is the international one ($29 a year by card), not WeChat Pay.
+
+## 0.2.56
+
+- Connect your agents from the desktop app: Settings > General (and the last step of the welcome guide) has one button that connects every agent on this computer: Claude Code, Cursor, Antigravity, WorkBuddy, Codex and DeepSeek Harness. Nothing is connected until you click it, and the same place disconnects them.
+- The setup script and `noterecall install` now do the same for DeepSeek Harness, and give Claude Code and Codex the instructions on when and how to save a note.
+- Agents keep working after the desktop app is removed, and they are updated together with it.
+- If one agent has a broken settings file, the others are still connected; the broken file is left as it was.
+
+## 0.2.55
+
+- Fixed on Windows: the `noterecall` command works when the user name has Chinese or other non-English characters.
+
+## 0.2.54
+
+- The search box above your notes now finds the same words as search and Ask: accents do not matter ("Munchen" finds München), part of a longer word is enough ("Vertrag" finds "Mietverträge"), and several words can stand anywhere in the note. Before, it only found text written exactly as you typed it.
+- It also understands time words: "last week", "上周", "先週" or "letzte Woche" list the notes of that week, and "上周的会议" only those about a meeting.
+
+## 0.2.53
+
+- The agent plugins work without the desktop app. Say “open my notes” (or run `noterecall open`): the desktop app opens when it is installed, otherwise a page in your browser that runs on this computer.
+- That page now runs on its own, so it stays open after the agent quits, also in the middle of signing in or paying. Every agent shares the same page; it stops by itself after two hours without use.
+- New setup script for macOS, Linux and Windows. If Node.js 22.13 or newer is missing, it puts the official Node.js into `~/.noterecall`: no administrator password, the rest of your system stays as it is. Agents that have only the NoteRecall skill, such as the one from the Claude directory, offer to run it.
+- The browser page tells you about the desktop app and links to the product page. Close the tip once and it stays closed; the links remain under Settings.
+
+## 0.2.52
+
+- Outside mainland China a membership is now $29 a year by card (it was $2.9 a month). Mainland China stays at ¥4.9 a month (WeChat Pay auto-renewal). Anyone already subscribed keeps the price they signed up at.
+
+## 0.2.51
+
+- Ubuntu desktop: dark mode no longer renders bright white GTK checkboxes in Settings and editor task lists, and the `.desktop` launcher now registers under the Office/Productivity application category with a clear description.
+
+## 0.2.50
+
+- When a note contains a password or key, agents now stop and wait for your answer. Before, some took your request to save the note as the go-ahead and stored it.
+
+## 0.2.49
+
+- Search works in every language. Notes in Arabic, Hebrew, Hindi, Thai, Vietnamese, Russian and other scripts can be found; before, most of these could not. Accents no longer matter (Öl, Genève, Hà Nội), and Japanese words with a long vowel mark (コーヒー) are found. The search index is rebuilt once, the first time you search; your notes are not changed.
+- When nothing matches a word exactly, notes with a longer form of it are shown: "Vertrag" finds "Mietverträge".
+- Asking by time now understands Traditional Chinese, Japanese and German (上週, 先週, letzte Woche), and months in English and German ("in November", "im März 2026").
+
+## 0.2.48
+
+- WorkBuddy: `noterecall install` now sets it up too (restart WorkBuddy, then trust noterecall under Connectors > Custom connectors). Before that, or without the connector, WorkBuddy can still save and search notes through the command line.
+- NoteRecall runs on Node 22.13 or later, so WorkBuddy can use the Node it comes with.
+- Agents find the NoteRecall program faster, tell your own updates from theirs, and no longer mistake a label for a project name.
+
+## 0.2.47
+
+- Timeline cards are lined up on one left edge: a plan starts with its circle, other notes with a small icon for their type; priority, date and progress (1/3) sit on the right. Short notes take one row.
+- Today's plan is split into to do, overdue and done today, by plan date instead of by the day you wrote it.
+- Settings has separate pages for general options and for data and backup. Loading an existing notes folder and exporting are under Data & backup; checking for updates is under General.
+- Asking or searching with a date ("what did I plan for today") also finds plans by their plan date, not only by the day they were written.
+- Trash is ordered and grouped by the day you deleted a note, and loading more no longer skips any.
+
+## 0.2.46
+
+- DeepSeek Harness: the NoteRecall tip in the corner no longer covers the send button; it shrinks to a small round button when a conversation is open.
+- The title an agent gives a note now shows in the inbox too, not only after filing.
+
+## 0.2.45
+
+- Moving to a new computer: copy your NoteRecall folder over and choose it with Load existing notes, on the first page of the guide or in Settings. Notes, images, files, filing habits, appearance and the model you chose come along; the model's API key does not. `noterecall vault <folder>` does the same on the command line.
+- The notes folder can be kept anywhere, such as an external drive. If it cannot be found, new notes are kept on this computer and added to it when it is back. A folder with other files in it or a damaged notes file is refused, and your current notes stay open.
+- Open folder now writes everything into the folder first, so it can be copied while the app is open.
+
+## 0.2.44
+
+- The document editor is now built on Tiptap. A note is one document instead of a stack of separate boxes: you can select, copy and delete across paragraphs, and undo, arrow keys, input methods and tables behave as in other editors. Your notes are stored as before, and text you did not touch is written back exactly as it was.
+- Formatting can be combined (bold inside italic, a bold link), `**bold**` takes effect as you type, and `2*3*4` is no longer turned into italics. A `|` inside a table cell is kept.
+- Pasting from web pages, Word or Excel keeps headings, lists, links and tables; Markdown source copied from a code editor is read as Markdown.
+- Existing links can be changed or removed with ⌘K.
+- Reading a note uses the same document structure as editing it. Nested lists show the right numbers.
+
+## 0.2.43
+
+- `noterecall install` now registers the full path of Node, so Cursor, Antigravity and other apps opened from the Dock can start NoteRecall.
+
+## 0.2.42
+
+- Agents can now write down a conclusion, not only your dictation: say “write down what we just concluded” and the agent words the note itself. It only writes when you ask.
+- Every note and update from an agent says which agent wrote it, in which project, and whether the words are yours or the agent's. “From agents” in the sidebar lists them all, and answers to your questions no longer pass an agent's summary off as something you said.
+- When an agent changes the text of a note, the earlier text is kept: open the note to compare and restore it. Agents can also add a dated update without touching your text.
+- Agents can read everything: filters by type, place, tag, date and writer, pages to the very end, long notes in parts, images and attachments.
+- An agent is stopped before it stores a password or an access key, and has to ask you first. The same note sent twice is saved once.
+- DeepSeek Harness: the plugin now adds its own tools, so the agent reads and writes your real notebook instead of a temporary copy in the sandbox.
+- New Google Antigravity plugin; `noterecall install` sets it up together with Cursor, Claude Code and Codex. New command `noterecall tool` gives the same tools to agents without MCP.
+
+## 0.2.41
+
+- Fixed on Windows: launching the desktop app without an attached console could crash the bundled Node runtime on startup (`EBADF` on `stderr`); the desktop shell now pipes `stderr` safely and suppresses runtime experimental warnings.
+- Fixed on Windows: “Show in folder” now selects attachments whose path or filename contains spaces or non-ASCII characters (`explorer.exe /select,"…"`), and the NSIS installer now includes Simplified Chinese + English localization and custom installer/uninstaller icons.
+- Fixed on Ubuntu/Debian: the `.deb` package now recommends `xdg-utils` so opening folders, attachments and external links works out of the box, and disables WebKit2GTK's DMABUF renderer by default when unset to prevent blank windows on Wayland/NVIDIA/VM graphics drivers.
+- Fixed on Windows and Linux: replaced macOS-only `⌘`, “Mac” and “Finder” labels across the editor toolbar, tooltips, getting-started guide and attachment actions with platform-aware `Ctrl+` shortcuts and “Show in folder”, and replaced the blocking `window.prompt()` whiteboard label dialog with an in-page input popover.
+
+## 0.2.40
+
+- The + and ⋮⋮ paragraph buttons are now shown only in document mode; quick capture keeps just your text.
+- Your words stay exactly as written: editing one place no longer drops blank lines elsewhere, changes `*` lists to `-`, renumbers lists or adds a language to plain code blocks.
+- Document editor fixes: Enter, the / menu and paste work at the cursor even next to bold text; pasting several lines in the middle of a sentence keeps the order, and pasted text no longer brings its fonts and colors; Backspace and Delete join paragraphs with the cursor where they meet; arrow keys move between paragraphs, code and tables; undo and redo work repeatedly and keep the cursor; dragging a paragraph to the end puts it last; nested numbered lists show the right numbers; Enter in a table goes to the next row.
+- ⌘A selects the paragraph, and again the whole document, to copy, replace or delete it. ⌘B, ⌘I and ⌘E turn a format off as well as on.
+- Adding a link uses a box on the page, so it works in the desktop app, and ⌘K while writing no longer jumps to Ask. Esc closes the / menu without closing the note.
+
+## 0.2.39
+
+- Fixed: the desktop window could go back to the start screen and stay there, for example after “Back” in the right-click menu or a mouse back button. It happened when the app had started slowly, such as the first launch after an update.
+- Fixed: opening a link or an image from the right-click menu replaced the whole window with it, with no way back. Links now open in your browser and NoteRecall stays where it is.
+- If the local service behind the window stops, it is restarted by itself and unsaved edits stay on the page. If it cannot start, or the page cannot load, NoteRecall now says so instead of waiting forever.
+
+## 0.2.38
+
+- New getting-started guide, shown the first time you open an empty NoteRecall: how notes are kept on this computer, model setup with a connection test and detection of local models (Ollama, LM Studio), the main ways to write, and examples to try. Open it again from Settings or, on macOS, the Help menu.
+- The desktop app is now available for Macs with an Intel chip, Windows and Debian/Ubuntu as well as Macs with Apple silicon.
+- Updates of the desktop app are required by default: NoteRecall restarts into a new version after the countdown.
+
+## 0.2.37
+
+- Each item inside a plan now has its own state. Click the circle in front of an item, in the note or on the timeline, to mark it done; the time is recorded by itself and earlier updates stay in the history. Plans show how many items are done (`1/2`). When the last item is done the plan is marked as done too, and reopening an item reopens the plan; both can be undone.
+- Marking a whole plan as done while some items are not asks whether to mark those too. Older notes in that state show the same question.
+- When you log progress on an item you can also set it to in progress, blocked or done. Updates that already say “Done” or “Doing” are still recognized.
+
+## 0.2.36
+
+- The desktop app now updates itself. It checks at launch and every 4 hours, downloads a new version in the background and verifies its signature, then offers to restart. If you do not restart, the update is installed when you quit (macOS and Windows; on Linux use the button, because installing needs your password). Settings shows the update status with a Check for updates button. Versions before this one have to be updated by hand once.
+- A release can be marked as required. Older versions then restart into it after a 15-second countdown, but never while you are editing a note, have unsaved attachments or have a dialog open, and unfinished drafts are kept. If the update cannot be downloaded or installed, NoteRecall keeps working.
+
+## 0.2.34
+
+- Past notes shown to the model are now chosen by meaning, not only by shared words: “swimming” finds your notes about running. On macOS 14 or later the desktop app uses the language model built into macOS, so nothing is downloaded, set up or sent anywhere; elsewhere your own embedding model is used if you set one. Up to 5 similar notes and 3 recent corrections are included.
+- New, off by default: file directly only when sure. NoteRecall is sure when the 5 past notes closest in meaning are all filed in the same place. It first only watches; you can turn it on once you have accepted at least 29 of its last 30 sure suggestions, and it pauses by itself when it starts getting things wrong.
+
+## 0.2.33
+
+- NoteRecall learns from how you change its suggestions. Each confirmed filing keeps the note, the suggestion and your final choice; your recent corrections are shown to the model first, so notes of the same kind are suggested your way even when the wording is different. It is all kept in your own notes on this computer, is not uploaded, and is deleted with the note. Settings shows how often suggestions were right, with a switch and a Clear button.
+
+## 0.2.32
+
+- Filing understands many more ways of writing. A heading with several items under it (`TODO NoteRecall:` followed by `1. P0 …`), several projects in one note, headings inside headings, items on one line separated by semicolons, and notes that mix an idea with a to-do are each split into separate notes. Every item gets its own type, place, tags, priority and date; a heading's project, priority and date apply to the items below it. Steps of one task, one idea, one experiment or one book stay together.
+- The model now sees your full lists, numbered lines and up to three similar notes you filed before. It answers with line numbers, so your words are never rewritten, and every answer is checked against the note before it is used. A place that is only mentioned in passing is no longer suggested when the model disagrees. Dates such as “in three days” or “before the end of the month” are understood.
+- In a split, type, place and tags are set per row; type `#name` in the place box to add a tag.
+
+## 0.2.31
+
+- Language, appearance, sidebar layout and the other display settings are now kept when the app restarts or updates. They were stored in the browser storage of a local address that changed on every launch, so each launch started from the defaults. Unfinished long drafts are kept across restarts too.
+
+## 0.2.30
+
+- Each account now has its own notes on this computer. Signing in with another account opens that account's notes, images, files and unsaved drafts; nothing from the previous account is listed, searched or used in answers. Existing notes stay with the first account that signs in. After signing out you can still read your own notes. The model setup is still shared by everyone who uses this computer.
+- Split to-dos can belong to different projects: each one now gets its own place, recognized from its own line only, and you can change it in its row. A line that names no project is left without a place instead of being filed with the others; with a model set up, a project you have not used before is offered as a new place. “File all in” still sets every item at once.
+
+## 0.2.29
+
+- Several to-dos written in one go (every line starts with `TODO`, `待办` or an empty checkbox) are now suggested as separate notes: the filing card lists each with its own title, priority and date, and you can keep them as one instead. Undo puts the original note back. Notes with attachments, outlines and ordinary multi-line notes are not split, and automatic filing waits for you to confirm.
+- When such a note is kept as one, the timeline hides the leading `TODO`, priority and place on every line, not just the first; a line whose priority differs from the note's shows it as a badge. The note view shows the text exactly as written.
+
+## 0.2.28
+
+- Real-Mac human editing UX polish & bugfixes across Feishu Docs block suite (`web/feishu-editor.ts`, `web/style.css`):
+  - **Slash Menu & TOC Visuals & Keyboard Scroll**: Fixed global `button` shadow/alignment inheritance on `.fs-slash-item`, `.fs-block-menu-item`, `.doc-toc-item`, and `.rich-inline-toc-item` so menus and document outlines render flush-left and borderless in both Light & Dark themes (`:root.dark`); added automatic `scrollIntoView({ block: "nearest" })` on `ArrowDown`/`ArrowUp` across all 30+ slash menu items and dynamic popup height viewport flipping.
+  - **Sync Block & Inline Action Fixes**: Fixed duplicate block ID splice when triggering `/sync` on a non-empty paragraph; allowed multi-line `Enter` inside `:::sync` blocks (double-`Enter` on empty trailing line exits cleanly to a new paragraph) and guarded non-empty `:::sync` blocks from accidental `Backspace` demotion; prevented `/date` and `/noteref` from mutating non-text widget blocks; added fence shortcuts for ```` ```sheet ````, ```` ```kanban ````, ```` ```gantt ````, ```` ```chart ````, ```` ```timeline ````.
+  - **Interactive Widget Ergonomics**: Live auto-refreshing inline `[TOC]` (`目录导航`) as headings are typed; clickable `.fs-date-chip` floating date picker (`今天` / `明天` / `+3天` / `+7天` + native calendar); Spreadsheet `- 删列` + `Tab` / `Shift+Tab` / `Enter` cell navigation; Kanban column `×` delete + drag-and-drop cards across columns; Timeline milestone `×` delete; Mindmap root node guard + selected `.mm-node` highlight; compact horizontal Countdown card with native `datetime-local` picker and `+1天`/`+3天`/`+7天` presets; WebCard auto-fetch title on paste + live card preview; comfortable wide Detail view (`860px`) for rich documents.
+
+## 0.2.27
+
+- Complete Personal Feishu Docs Block, Visual Diagram, Sync & Data Views Suite (`web/feishu-editor.ts`, `web/rich-doc.ts`, `web/page.ts`, `src/core/records.ts`, `src/server.ts`, `src/core/export.ts`):
+  - **Data & Views (`数据与视图`)**: Interactive Spreadsheet (`电子表格`, ```` ```sheet ````) with live Excel-style formula evaluation (`=SUM`, `=AVG`, `=MIN`, `=MAX`, `=COUNT`, cell arithmetic), Kanban Board (`看板`, ```` ```kanban ````) with column/card editing and `←`/`→` card movement, and SVG Gantt Timeline (`甘特图`, ```` ```gantt ````) with task, date, and progress editing.
+  - **Interactive Visual Flowchart & Mindmap Editing**: Click nodes inside `flowchart` or `mindmap` SVG previews to inspect/rename labels, switch shapes (rect/diamond/pill), connect nodes visually, add next/child/sibling nodes, toggle flow direction (`TB`/`LR`), or delete branches directly on canvas.
+  - **Inline Audio & Video Player (`音视频`)**: Paragraph-level `<video controls>` / `<audio controls>` playback backed by `POST /api/inline-media`, HTTP `206 Partial Content` byte-range streaming on `GET /files/:name`, and self-contained Markdown export.
+  - **Cross-Note Sync Blocks (`同步块`) & CTA Buttons (`打开超链接`)**: `:::sync <syncId>` blocks with `GET /api/sync-blocks` library picker and transactional propagation across sibling notes on save/edit (`propagateSyncBlocks`), plus `[button:label|style](url)` action buttons.
+  - **Personal Document Widgets (`小组件与进阶`)**: Inline TOC (`[TOC]`), Timeline (` ```timeline `), Bar/Pie Data Chart (` ```chart `), Web Card (`:::webcard`), Countdown (`:::countdown`), and inline Date Reminder chips (`[@YYYY-MM-DD]`).
+
+## 0.2.26
+
+- Dual-state Quick Capture ⇄ Immersive Feishu Document Mode (`web/page.ts`, `web/feishu-editor.ts`, `web/index.html`):
+  - Single shared Feishu WYSIWYG kernel with progressive disclosure: Home Quick Capture defaults to a clean quiet single-line card (`.is-compact-quiet`, hidden block gutter) for rapid `Plan` / `Idea` / `Note` capture, while offering one-click / `⌘⇧E` expansion (`#composer-expand-doc`) and gentle breathing hints on long or structured notes, automatic entry into Immersive Document Mode (`#composer.is-doc-mode`, borderless large `#doc-title-input`, sticky right-hand `#doc-toc` outline, `localStorage` draft auto-save, wide Note Detail editing `.is-wide-doc-edit`) when creating new notes from `Experiment log` / `Reading note` views.
+- Complete personal Feishu Docs block & formatting suite (`web/feishu-editor.ts`, `web/rich-doc.ts`, `src/server.ts`, `src/core/records.ts`, `src/core/export.ts`):
+  - Inline paragraph-level Images (`POST /api/inline-images`, `40% / 65% / 100%` width switcher, captions, self-contained Markdown export & lightbox zoom) and multi-photo Gallery (`画册`, ```` ```gallery ````);
+  - Collapsible Toggle blocks (`折叠块`, `:::toggle ... :::`);
+  - `Tab` / `Shift+Tab` multi-level nested indentation (`0–3` levels) on bullet, numbered, and checklist items;
+  - Enhanced interactive Tables (`- Row`, `- Col`, column alignment `left/center/right`, `Tab` / `Shift+Tab` cell jump & auto-row creation);
+  - Multi-color text & background highlight palette (`A▾`, `=={c:...}==` / `=={bg:...}==`);
+  - Local bidirectional note links (`[[` or `/Link note`, `.rich-note-ref` clickable chips jumping directly to referenced notes);
+  - Interactive vector SVG Whiteboard (`画板`, ```` ```board ```` with Pen, Rect, Arrow, Text, 5 colors, Undo, Clear);
+  - Vertical pointer drag-to-reorder on `⋮⋮` handles and block-level `⌘Z` / `⌘⇧Z` undo/redo history.
+
+## 0.2.24
+
+- Fixed SVG flowchart & mindmap node fill variable (`--ui-solid`) and table header shading in Light & Dark themes so rectangular and diamond flowchart nodes render crisp surface fills cleanly in Light mode.
+
+## 0.2.23
+
+- Feishu Docs–style WYSIWYG block editor (`web/feishu-editor.ts`) on both Home Quick Capture (`#composer`) and Note Detail Edit (`#detail-editor-box`): replaced plain raw-Markdown typing with an interactive block canvas displaying the `输入“/”快速插入内容` placeholder, grouped `/` slash command palette (`基础` / `常用` / `绘图` with colored vector icons for Text, H1–H3, Lists, Todo Checkboxes, Code Blocks, Quotes, Callout Icon Blocks, Links, Dividers, Images, Files, Interactive Tables, Columns, TeX Formulas, Mindmaps, Flowcharts, and UML Sequence Diagrams), live Markdown prefix conversion, floating selection formatting toolbar (`B`, `I`, `S`, `<>`, highlight, link), live syntax-highlighted code editing, interactive table cell editing (`+ Row` / `+ Col`), inline real-time SVG diagram rendering, and a clean `MD` source-mode toggle synced bidirectionally with canonical Markdown.
+
+## 0.2.22
+
+- Rich structured Markdown & native SVG Mermaid flowchart rendering (`web/rich-doc.ts`, `#detail-text.has-rich-doc`): long experiment logs and notes containing ATX headings, icon/emoji callout blockquotes, GFM tables, fenced syntax-highlighted code blocks with 1-click copy, and fenced ```` ```mermaid ```` / ```` ```flowchart ```` diagrams now render cleanly with Light/Dark theme-adaptive native vector SVG flowcharts (`flowchart LR` / `TD`) and timeline card preview stripping + structure badges (`Flowchart` / `Code` / `Table`), while preserving verbatim raw Markdown toggle and plain-text fidelity for ordinary notes.
+
+## 0.2.21
+
+- Inline per-item progress pairing on Home/Timeline cards & Note Detail (`#detail`), `#1 / #2` item-index badges, and anchor-chip overflow fix (Linear / Things 3 / Craft pattern): multi-item list/TODO notes with follow-up progress now pair each item's latest update directly indented beneath its item on Home and Timeline cards (`.card-list-item` + `.card-item-progress` with emerald-green `done` checkmark, amber `blocked`, and cobalt-blue `active` status accents, plus 1-click jump into that item's filtered detail history) instead of dropping earlier items and showing only a single detached bottom bar; single-line multi-target notes likewise render each distinct target's latest update row in `.record-progress-list`; Note Detail (`#detail-text`) renders a zero-text-node inline latest-progress summary row (`button.detail-item-latest`) beneath each updated list item (preserving clean `#detail-text` plain-text copy while enabling 1-click history filtering); added `#1 / #2` item-index badges (`data-idx`) and left-aligned `.chip-ellipsis` single-line truncation across `.filter-chip`, `.update-target-chip`, and `.scope-chip` so long item anchors never clip on the left or wrap across multiple lines; and synchronized `records` immediately in `refreshDetailRecord` upon progress mutations.
+
+## 0.2.20
+
+- Three-zone Note Detail (`#detail`) editorial redesign & zero-ambiguity per-item / selection progress logging (Linear / Notion / Bear 2 pattern): consolidated card-level controls (`#detail-done` whole-plan toggle, `#detail-raw`, `#detail-edit-toggle`, `#detail-delete`, and `‹ / › / ×` navigation) into a single top header toolbar and removed the redundant bottom `.detail-footer` bar during normal viewing/editing; moved `.detail-filing-row` directly beneath the note title as a quiet properties subtitle row (hover-revealing `Adjust filing` when already filed) so note prose reads cleanly without mid-page button clutter; added per-item hover `Log progress` pills (`button.item-progress-btn`) on multi-item list/TODO lines, upgraded `#detail-sel-bar` into a true floating selection popover positioned directly above selected words, and replaced the `+ Log progress` chip with a self-explanatory 1-line progress input bar (`#progress-toggle.progress-prompt-bar`).
+- Multi-image, multi-file, and multi-link attachment support across all input boxes (`#composer` Quick Capture, `#detail-editor-box` original-note editor, and `#update-composer` follow-up progress composer): added dedicated `Images` · `Files` · `Links` toolbar triggers with live staged count badges, `"Add another"` + multi-URL space/newline batch paste in link bars, extension-based image MIME fallback, native macOS Finder multi-file drag-and-drop inside Tauri (`dragDropEnabled: false` + full `9 × 25 MB` request body allowance), atomic image/file/link editing on existing notes, and full SQLite + search + Markdown-export persistence for multi-image/file/link attachments on follow-up progress updates.
+
+## 0.2.19
+
+- WebKit / `WKWebView` caret height & selection highlight calibration across all editors and reading views: resolved the macOS `WKWebView` multiline line-box overhang where loose `line-height: 1.68`–`1.8` stretched `<textarea>` carets and `::selection` highlights 50% taller than Chinese/Latin glyphs on Line 2+; calibrated all `<textarea>` editors (`#text`, `#detail-edit`, `#update-text`, `.update-edit-box`, `#yf-fb-content`) to Apple Notes native `line-height: 1.42` with accent `caret-color`, balanced reading line heights (`#detail-text` `1.54`, `.record-text` `1.52`, `#ask-answer` `1.58`), and added translucent editorial `::selection` highlights for both light and dark themes.
+- Quick Capture input page (`速记`) & Note Detail inline original-note editor (`#detail-editor-box`) redesign: added a calm Apple Notes / Craft editorial header (`#home-hero` with title and formatted date/weekday) on Quick Capture Home, quieted the `#model-hint` strip from a loud yellow warning box into an understated slate pill bar, removed the internal horizontal divider inside `#composer` to form one seamless paper/slate capture sheet with tactile tool pills and a `⌘↵` submit badge, and replaced the raw `<textarea rows="8">` box in Note Detail edit mode with an auto-growing `#detail-editor-box` editorial card featuring an integrated bottom bar (`{n} 字 · ⌘↵ 保存 · Esc 取消` + inline `Cancel` / `Save` actions) and zero browser resize-corner clutter.
+
+## 0.2.18
+
+- Upper sidebar root-navigation breathing rhythm (Linear / Things 3 / Bear 2 pattern): removed the hard horizontal divider line between `[Quick capture / Ask your notes / Search]` and `[Today's plan / Inbox / All notes]` in favor of clean vertical breathing space (`11px`), reserving horizontal divider lines exclusively for collapsible taxonomy sections (`⌄ Types`, `⌄ Places`, `⌄ Tags`) and the bottom `Trash` footer so built-in unindented system navigation and collapsible indented taxonomy dimensions form two unmistakable structural halves without a nameless middle sandwich or redundant group label.
+
+## 0.2.17
+
+- Left sidebar visual hierarchy & disclosure indentation redesign: removed the nested outer card box from the top workspace area (`.side-primary-dock`) and unified `Quick capture`, `Ask your notes`, and `Search` (`⌘F`) as flush, borderless macOS sidebar rows on a single vertical alignment axis separated from `Today's plan` / `Inbox` / `All notes` by a subtle hairline divider; replaced competing multi-color neon sidebar icons with calm monochrome iconography where only the active view highlights with a translucent selection pill and accent icon; and added standard parent-child disclosure indentation under `⌄ Types`, `⌄ Places`, and `⌄ Tags` so top-level items (`NoteRecall`, etc.) align cleanly under the section title rather than sitting flush under the leading disclosure chevron (with nested sub-places indenting a second level along a vertical tree guide line).
+
+## 0.2.16
+
+- Real-environment macOS desktop bug fixes (`WKWebView` file/link opening, IME composition guard, and unsaved-draft backdrop protection): routed external `http(s)://` links and file attachments inside the Tauri macOS desktop shell (`desktop: true`) through native OS openers (`POST /api/open-url` and `POST /api/open-file` with default app opening and `Show in Finder` / `open -R` instead of dead `WKWebView` `<a target="_blank">` / `<a download>` clicks); guarded `Enter` key submission against CJK/Pinyin IME composition (`event.isComposing` / `keyCode === 229`) across Ask and modal inputs; and protected Note Detail (`#detail`) from accidental backdrop-click data loss whenever original-note, title, or progress drafts have unsaved edits.
+- Mainstream macOS habits, discoverable search, and keyboard/timeline ergonomics: added an always-visible Spotlight/Linear-style Quick Search trigger (`#side-search` with `⌘F` badge and `/` shortcut) in the left sidebar plus a 1-click `Search “…” in All notes` escape hatch (`#search-all-btn`) on 0-result scoped searches; wired `⌘Z` / `Ctrl+Z` to undo note deletions and plan completions; added `Escape` to dismiss `#filing`, `Enter` to confirm `#filing-title` and `#tags-dialog` tag renames, `⌘1`–`⌘5` view shortcuts (in both the UI and native macOS `View` menu), `ArrowUp`/`ArrowDown` + `Space` Quick-Look keyboard navigation on timeline cards, clickable `Place` / `#Tag` filter tokens, progressive hover quick-actions (`Adjust filing` / `Delete`), Safari/Chrome URL drag-and-drop bookmark capture, and macOS non-selectable UI chrome rules.
+
+## 0.2.15
+
+- Feedback embedded directly inside Settings (`设置 -> 意见反馈` / `Settings -> Feedback`): moved User Feedback out of the bottom-left sidebar bar into a dedicated third navigation tab (`#settings-tab-feedback` / `#tab-feedback`) inside the two-column macOS Settings window (rendering compose, screenshot upload, and two-way `"My Feedback"` threads inline without opening a stacked secondary modal), while mirroring unread developer reply indicators onto the Settings tab pill and a subtle blue dot on the Settings gear button.
+- Full-app scroll & overflow clipping fix across Settings, modals, popovers, and layouts: resolved the CSS Grid implicit `auto`-row + `max-height` + `overflow: hidden` scroll trap in `#settings .modal.settings-window` (where tall content in English or on compact screens clipped the bottom of `General and data` without scrolling) by assigning explicit bounded window height (`height: min(640px, calc(100dvh - 48px))`, `grid-template-rows: minmax(0, 1fr)`, and `flex-shrink: 0` pane children), and audited & hardened all similar scroll containers across NoteRecall (`.overlay` / `.modal` viewport-bounded `max-height: calc(100dvh - 48px)` for `#detail` and `#tags-dialog`, `#layout` `minmax(0, 1fr)` row track + `min-height: 0` on `#side` and `#content`, narrow responsive `100dvh` flex shell, `#scrubber` tick overflow, `#account-panel`, and `#upgrade`).
+
+## 0.2.14
+
+- Multiline TODO & bullet preview preservation on timeline cards: cards with a title now preserve single line breaks (`\n`) and up to 3 lines in `.record-text.with-title` so multi-item TODOs (`1. TODO P0…`, `2. TODO P1…`) display on separate lines instead of squashing together, and explicit bullet/numbered list items up to 160 characters are extracted cleanly as targetable progress sub-items.
+- Cognitive-load reduction & Linear/Things 3 sheet redesign for Note Detail (`#detail`): removed the redundant `Copy full text` button (relying on native system copy), unified `Mark as done` and `+ Add update` into a single status action bar with progressive disclosure (collapsing the progress composer by default until clicked or triggered by text selection, plus 1-click `Add & complete` for open plans and `Escape` to collapse), and eliminated `File again` vs. `Move back to inbox` action overlap by pairing clickable filing chips with an inline `Adjust filing` trigger and housing `Move back to inbox` inside the filing dialog.
+- Native macOS two-column Preferences Window (`#settings`) & global visual polish: redesigned Settings into a true two-column macOS System Settings layout (translucent left navigation rail + right grouped form cards), replaced nested boxed inputs with borderless right-aligned macOS pop-up menus, inline masked API key status, and quiet Apple-style privacy footnotes, and refined sub-pixel hairlines, specular card highlights, ghost composer tools, and borderless metadata tokens across Quick Capture, Timeline, Ask, Filing, and Tidy Tags.
+
+## 0.2.13
+
+- Multi-entry user feedback & two-way developer replies: added a one-click Feedback icon button (`#open-feedback` with live unread-reply indicator dot) in the bottom-left utility dock alongside Settings, a dedicated `Send feedback` row inside `Settings -> About & support`, and a native macOS `Help -> Send Feedback…` menu command — opening the in-app feedback dialog supporting bug/feature/billing/UX categories, pasted or dragged screenshots (up to 4 WebP images), and two-way `"My Feedback"` reply threads.
+- Apple macOS System Settings (`FormStyle.grouped`) redesign for Settings: unified the header bar with centered segmented tabs (`Model` / `General and data`) and a crisp `×` icon close button; consolidated model connection fields and expandable `Advanced` options into a single grouped inset card with a balanced single-row footer (replacing the oversized full-width status banner with a compact inline status pill); and reorganized `General and data` into four clean grouped cards (`Appearance & display` with a native macOS sliding switch toggle, `Automatic filing`, `Local data & backup`, and `About & support`).
+- Clear 6-zone left sidebar visual hierarchy: separated primary workspace modes (`Quick capture` / `Ask your notes`) into an elevated top capsule dock, added Things 3 / Apple Reminders semantic icon colors to daily smart views (`Today's plan`, `Inbox`, `All notes`), made `Types`, `Places` and `Tags` collapsible disclosure sections with persisted state, dimmed 0-count types so active categories stand out, added directory tree guide lines for nested places, and redesigned `Tags` into a compact multi-column wrap-around tag pill cloud.
+
+## 0.2.12
+
+- Mainstream macOS sidebar & account footer redesign: relocated the engineering version badge out of the main sidebar into `Settings -> General & data` (`Version v0.2.12`), upgraded the bottom-left utility dock into a full-width profile row (`Account` / masked signed-in email + understated `PRO` / `Trial` badge) paired with a compact `34×34px` macOS Gear Settings button and exception-only model status indicator, converted boxed top sidebar buttons into borderless macOS sidebar rows, quieted repetitive pill counters into clean right-aligned tabular numbers, and replaced raw browser `<textarea>` resize corners with smooth auto-grow.
+- Collapsible & resizable macOS sidebar (`◧`, `⌘\`): added one-click sidebar collapse/expand buttons, `⌘\` / `Ctrl+\` keyboard shortcut, native macOS `View -> Toggle Sidebar` menu command, and a vertical drag-to-resize splitter (`196px`–`380px`, snap-to-collapse below `128px`, keyboard arrow adjustment, double-click reset to `244px`, persisted across restarts).
+- Fullscreen & dark-mode visual hierarchy polish: inverted the dark-mode surface luminance hierarchy (`#0b0f17` recessed sidebar < `#101622` slate canvas < `#161f2e` elevated cards < `#1b2537` composer/modals) to eliminate pitch-black fullscreen voids, added subtle ambient canvas lighting, and introduced fluid fullscreen reading widths (`min(960px, 78%)` for notes, `min(1360px, 92%)` for cited Q&A) with responsive viewport padding.
+
+## 0.2.11
+
+- Multi-format file attachments & web links: notes now support attaching documents, spreadsheets, code, audio/video and archives (PDF, Word/Excel/PowerPoint, Markdown/TXT/CSV/JSON, source code, MP3/MP4, ZIP, up to 25 MB per file) alongside images, plus an inline `Add link` bar with automatic public webpage title lookup and automatic clickable inline `http(s)://` URLs in note bodies and progress updates; all file names and link titles/URLs are indexed for search, cited Q&A, CLI/MCP, and Markdown export.
+- Direct text-selection follow-up & removable anchor items: selecting any phrase in note detail and clicking straight into the progress input box automatically targets that phrase, and every target item chip now includes a `×` remove action (and Backspace/Delete shortcut) to delete unwanted selections cleanly.
+- Cleaner tag navigation & integrated sidebar utility dock: removed redundant `#` prefixes from the `Tags` sidebar section and tag view headings, moved the app brand to the top of the left sidebar, and docked the account avatar/Pro badge (upward popover) and Settings button cleanly at the bottom-left sidebar footer, reclaiming full-height vertical space for the main canvas.
+
+## 0.2.10
+
+- Mainstream China LLM provider presets: Settings now includes categorized presets for DeepSeek (`deepseek-chat`), Alibaba Bailian / Qwen (`qwen-plus`), Volcengine Ark / Doubao (`doubao-seed-1-6-flash-250615`, with `ep-...` endpoint guidance), Zhipu BigModel (`glm-4-flash`), Moonshot Kimi (`moonshot-v1-auto`), SiliconFlow (`Qwen/Qwen2.5-72B-Instruct`), Tencent Hunyuan (`hunyuan-turbos-latest`), Baidu Qianfan (`ernie-4.5-turbo-32k`), and MiniMax (`MiniMax-Text-01`), alongside local Ollama / LM Studio, OpenAI, and custom OpenAI-compatible endpoints.
+- Unified form controls and modal visual polish across all pages: eliminated squished native macOS WebKit `<select>` and `<input type="search">` chrome in Settings, Tidy Tags, and view headers; aligned Settings controls to a crisp 38px height, upgraded Settings tabs to a segmented control, added a live model summary pill and framed inset panel on `Advanced`, aligned filing/detail title and date controls, and fixed full-width checkbox layout on `General and data`.
+
+## 0.2.9
+
+- Quick Capture Home `Recent notes` (`最近记录`) now renders as a lightweight day-grouped event timeline (`Today · YYYY-MM-DD`, `Yesterday · YYYY-MM-DD`, and earlier dates) with vertical axis nodes and day counts, unifying NoteRecall's timeline visual language without heavy month/year archive chrome.
+
+## 0.2.8
+
+- Single Quick Capture Home (`速记` / `Quick capture`) vs. pure browsing views: the note composer now lives exclusively on the dedicated Quick Capture Home page alongside quick-glance Today/Inbox pills and a recent notes stream; `Today's plan`, `Inbox`, `All notes`, types, places, tags and `Trash` are clean, distraction-free browsing views with a `+ New note` (`⌘/Ctrl + N`) header shortcut.
+- Automatic rollover for unfinished plans in `Today's plan`: open plans from earlier dates carry forward automatically into `Today's plan` with an `Overdue · YYYY-MM-DD` badge instead of disappearing at midnight; once checked off, they remain visible for the rest of that day and retire cleanly the next day.
+
+## 0.2.7
+
+- Adaptive titling for long notes and reflections: long notes now consult the configured model for a grounded summary title even when filing categories match history, and timeline cards promote the opening sentence to a bold title with a concise non-repeating 2-line preview when no separate title exists.
+- Inline title editing & one-click AI title generation: click any title (or `+ Add title` / `AI title` on long notes) directly in the note detail dialog or filing card to edit, regenerate, or reset the title without altering the original note text.
+- Sub-item anchor extraction ignores pure `#tag` lines and multi-paragraph prose entries so reflections default cleanly to whole-note or selected-phrase progress tracking.
+
+## 0.2.6
+
+- Follow-up progress (`后续进展`) across all note types: open any plan, experiment, reading note, idea or jot to log timestamped progress updates without altering the original text.
+- Two targeting granularities in the redesigned note detail dialog: apply an update to the whole note in one click, or target one or several sub-items (auto-extracted from bullet/numbered lists and inline enumerations, or quoted by selecting any phrase in the original text) with bidirectional highlighting and per-item timeline filtering.
+- Timeline cards show an update count pill and a preview of the latest progress; progress entries are indexed for full-text/pinyin/vector search, cited Q&A (`Ask your notes`), CLI/MCP inspection, and Markdown export (`## 后续进展`).
+
+## 0.2.5
+
+- Leading keywords that became the filing — for example `TODO P0 NoteRecall:` — no longer repeat in the note body in lists and in the note view. The note is still stored exactly as written: choose Show as written in a note to see it, or turn this off in Settings.
+- One-line notes no longer get a separate title that restates them; the line itself is shown once. Longer notes keep their titles.
+
+## 0.2.4
+
+- Filing card: click the pencil icon or double-click any tag, place or custom type chip to edit it in place (Enter to save, clear to remove, Esc to cancel).
+- Plans recognize `P0`–`P3` and priority cues automatically, sort Today's plans by priority, show priority badges, and include priority in search and Markdown export.
+- Settings & macOS app: masked saved API key summary with show/hide and replace, standalone Test connection for unsaved drafts, language and theme selectors, native macOS menu bar with shortcuts, and single-instance `/Applications/NoteRecall.app` desktop installer.
+- Reliability fixes for duplicate rapid saves, stale reloads, date validation, and SQLite write locking.
+
 ## 0.2.3
 
 - Simpler settings: choose a provider and enter its key, then Save and test. The API address appears only for a custom service; the model name and embedding model are under Advanced.
