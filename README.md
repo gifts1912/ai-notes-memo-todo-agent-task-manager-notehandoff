@@ -140,7 +140,7 @@ Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex
 | **Hallucination Guard** | **Code-level character-for-character quote check + date chip + 0-hit abstention** | Source-grounded citations (cloud) | Community plugins (prompt-only RAG) | Workspace Q&A blends workspace & general LLM knowledge |
 | **Multi-TODO Line Progress** | **Per-item timestamped updates + auto next-day rollover without mutating original note** | Not designed for daily TODOs | Manual checkbox plugins | Database task properties |
 | **IDE Coding Agent Bridge** | **Built-in local `stdio` MCP (`note_add` to Inbox with origin label)** | None | Third-party community MCP scripts | Cloud OAuth Notion MCP |
-| **Paid Tier & Exclusive Edge** | **7-day free trial, then $29/yr** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
+| **Paid Tier & Exclusive Edge** | **7-day free trial, then $19.9/yr (~$1.66/mo — < 1/5 of cloud AI notes, direct official API with zero middleman markup; free in mainland China)** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
 
 > Full feature comparisons: **[NoteRecall vs flomo, NotebookLM & Obsidian](https://www.zhiyuanv.com/en/noterecall-vs-flomo-notebooklm-obsidian.html)** · **[NoteRecall vs Mem.ai, Saner.ai, Notion AI & Evernote](https://www.zhiyuanv.com/en/noterecall-vs-evernote-notion-mem.html)**
 
@@ -194,4 +194,4 @@ npx -y noterecall-mcp@latest install --hosts cursor,claude-code,codex
 
 ### 纯本机隐私保障与定价说明
 - **本机存储零锁死**：全部笔记与图片/PDF/CSV 附件保存在本机 `~/NoteRecall`，支持中文、英文、全拼与拼音首字母毫秒级离线检索，随时一键导出按日期整理的标准 Markdown 文件夹。
-- **主流模型任选与透明定价**：支持自行配置 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 等模型服务。中国大陆为微信支付 **¥19.9 终身买断**（一次付费永久有效，无自动续费，购后 7 天内支持应用内一键无理由全额自助退款）；其他地区为银行卡 **$29 / 年**（首次订阅享 **7 天免费试用**，随时可取消）；未开通状态下已有全部本地记录仍可永久查看、检索、删除与导出 Markdown。
+- **主流模型任选与透明定价**：支持自行配置 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 等模型服务，API 按量直连模型官方、零中间商加价。中国大陆地区**验证邮箱登录即可完全免费使用**（无需任何付费或订阅）；其他地区为银行卡连续包年 **$19.9 / 年**（**折合月均约 $1.66** — 不到同类云端 AI 笔记 1/5 的价格，同样直连官方 API 零中间商加价；首次订阅享 **7 天免费试用**，随时可取消）；未开通状态下已有全部本地记录仍可永久查看、检索、删除与导出 Markdown。
