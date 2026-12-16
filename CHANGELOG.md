@@ -6,6 +6,11 @@
 - The 7-day free trial is now part of the subscription: a first-time subscriber signs the WeChat auto-renewal contract or enters a card, nothing is charged that day, and the first charge comes 7 days later. Cancelling during the trial costs nothing. The trial that needed no account is gone: without Pro you can list, read, delete and export your notes; saving, asking and searching need Pro.
 - Command line: `add`, `ask` and `search` still exit with code 3 without Pro; the message now gives the price and the trial, and `--json` reports `"code": "proRequired"` (was `"trialExpired"`).
 
+## 0.2.64
+
+- Reading notes: an author, source or title written only in Japanese kana or Korean is now filled in. The check that compares a suggested value with your text used to drop it.
+- Japanese titles can be up to 40 characters, so they are no longer cut off in the middle of a phrase as often.
+
 ## 0.2.63
 
 - Search & marketplace discovery: added personal knowledge base, local notes and idea notes keywords, switched the VS Code / Open VSX extension to the AI & Notebooks categories, packaged `.vsix` automatically with every release, and added the top-level DeepSeek Harness install block in the public README.

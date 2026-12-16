@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.zhiyuanvision-lang/noterecall-notes",
+  "name": "com.zhiyuanv/noterecall",
   "title": "AI Notes, Memo & Second Brain · NoteRecall",
   "description": "AI notes and memo: quick capture, AI filing suggestions, cited answers from your own notes.",
   "version": "0.2.64",
   "websiteUrl": "https://zhiyuanv.com/noterecall.html",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/main/assets/icon.png",
+      "src": "https://www.zhiyuanv.com/assets/icons/noterecall.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
@@ -15,8 +15,8 @@
     }
   ],
   "repository": {
-    "url": "https://github.com/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall",
-    "source": "github"
+    "url": "https://gitlab.com/zhiyuanv/NoteRecall",
+    "source": "gitlab"
   },
   "packages": [
     {
