@@ -4,10 +4,16 @@
   <p><strong>One capture box for thoughts, plans, reading highlights, lab logs &amp; IDE agent decisions.<br/>Confirm before filing — your raw wording is never rewritten. Ask your local notes with character-verified quotes &amp; save dates.</strong></p>
 
   <p>
-    <a href="https://www.zhiyuanv.com/en/noterecall.html"><strong>🌐 Official Product Page &amp; 10s Browser Demo (English)</strong></a> ·
+    <a href="https://www.zhiyuanv.com/en/noterecall.html"><strong>🌐 English</strong></a> ·
     <a href="https://www.zhiyuanv.com/ja/noterecall.html"><strong>日本語</strong></a> ·
     <a href="https://www.zhiyuanv.com/de/noterecall.html"><strong>Deutsch</strong></a> ·
     <a href="https://www.zhiyuanv.com/zh-hant/noterecall.html"><strong>繁體中文</strong></a> ·
+    <a href="https://www.zhiyuanv.com/ko/noterecall.html"><strong>한국어</strong></a> ·
+    <a href="https://www.zhiyuanv.com/fr/noterecall.html"><strong>Français</strong></a> ·
+    <a href="https://www.zhiyuanv.com/es/noterecall.html"><strong>Español</strong></a> ·
+    <a href="https://www.zhiyuanv.com/it/noterecall.html"><strong>Italiano</strong></a> ·
+    <a href="https://www.zhiyuanv.com/pt/noterecall.html"><strong>Português</strong></a> ·
+    <a href="https://www.zhiyuanv.com/pl/noterecall.html"><strong>Polski</strong></a> ·
     <a href="https://www.zhiyuanv.com/noterecall.html?lang=zh"><strong>简体中文</strong></a>
   </p>
 
@@ -18,7 +24,7 @@
     <a href="https://www.zhiyuanv.com/en/noterecall.html#try-ask"><img src="https://img.shields.io/badge/Interactive_Sandbox-Try_in_Browser_(10s)-2563eb?style=for-the-badge" alt="Try Interactive Demo" /></a>
   </p>
   <p>
-    <a href="https://glama.ai/mcp/servers/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall"><img src="https://glama.ai/mcp/servers/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/badges/score.svg" alt="zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall MCP server" /></a>
+    <a href="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall"><img src="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/badges/score.svg" alt="gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall MCP server" /></a>
   </p>
 </div>
 
@@ -33,7 +39,7 @@
 ![NoteRecall Animated Workflow Preview](assets/demo-noterecall-en.gif)
 
 - 🧪 **[Try the Zero-Install Interactive Citation Sandbox in Your Browser (10s) →](https://www.zhiyuanv.com/en/noterecall.html#try-ask)**
-- 🌍 **Localized 40s Product Walkthrough Videos**: [**English MP4**](assets/demo-noterecall-en.mp4) · [**日本語 MP4**](assets/demo-noterecall-ja.mp4) · [**Deutsch MP4**](assets/demo-noterecall-de.mp4) · [**繁體中文 MP4**](assets/demo-noterecall-zh-hant.mp4) · [**简体中文 MP4**](assets/demo-noterecall-zh.mp4)
+- 🌍 **11-Language Narrated Product Walkthrough Videos**: [**English MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-en.mp4) · [**日本語 MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-ja.mp4) · [**Deutsch MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-de.mp4) · [**繁體中文 MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-zh-hant.mp4) · [**한국어 MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-ko.mp4) · [**Français MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-fr.mp4) · [**Español MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-es.mp4) · [**Italiano MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-it.mp4) · [**Português MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-pt.mp4) · [**Polski MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-pl.mp4) · [**简体中文 MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-zh.mp4)
 - ▶️ **External Video Channels**: [**YouTube HD Walkthrough**](https://youtu.be/1JPVcIkNx10) · [**Bilibili 中文配音实录**](https://www.bilibili.com/video/BV1S9UKzgE2D)
 
 ---
@@ -44,11 +50,11 @@
 dsh plugin --profile web add dsh-noterecall
 ```
 
-Every standalone desktop installer bundles its own runtime — **no Node.js, Python, Git, or CLI setup required**. The native desktop UI automatically adapts to **English, Japanese (`日本語`), German (`Deutsch`), Traditional Chinese (`繁體中文`), and Simplified Chinese (`简体中文`)**.
+Every standalone desktop installer bundles its own runtime — **no Node.js, Python, Git, or CLI setup required**. The native desktop UI, stem/inflection-aware local search, and date-cited Q&A work natively across **11 languages: English, Japanese (`日本語`), German (`Deutsch`), Traditional Chinese (`繁體中文`), Korean (`한국어`), French (`Français`), Spanish (`Español`), Italian (`Italiano`), Portuguese (`Português`), Polish (`Polski`), and Simplified Chinese (`简体中文`)**.
 
 | Platform | Direct 1-Click Installer | Package Manager / Alternative Formats |
 | :--- | :--- | :--- |
-| **macOS 12+** *(Apple Notarized)* | [**Apple Silicon M1–M4 (`.dmg`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-mac-arm64.dmg) · [**Intel (`.dmg`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-mac-x64.dmg) | `brew tap zhiyuanv/tap https://gitlab.com/zhiyuanv/homebrew-tap.git && brew install --cask zhiyuanv/tap/noterecall` |
+| **macOS 12+** *(Apple Notarized)* | [**Apple Silicon M1–M4 (`.dmg`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-mac-arm64.dmg) · [**Intel (`.dmg`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-mac-x64.dmg) | `brew install --cask gifts1912/tap/noterecall` |
 | **Windows 10 / 11** *(64-bit)* | [**Windows Setup Installer (`.exe`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-win-x64.exe) | Self-contained 64-bit Windows desktop installer |
 | **Linux** *(x86_64 / amd64)* | [**Ubuntu 22.04+ / Debian 12+ (`.deb`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-linux-amd64.deb) | [**Fedora / openSUSE (`.rpm`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-linux-x86_64.rpm) · [**Universal (`.AppImage`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-linux-x86_64.AppImage) |
 
@@ -140,7 +146,7 @@ Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex
 | **Hallucination Guard** | **Code-level character-for-character quote check + date chip + 0-hit abstention** | Source-grounded citations (cloud) | Community plugins (prompt-only RAG) | Workspace Q&A blends workspace & general LLM knowledge |
 | **Multi-TODO Line Progress** | **Per-item timestamped updates + auto next-day rollover without mutating original note** | Not designed for daily TODOs | Manual checkbox plugins | Database task properties |
 | **IDE Coding Agent Bridge** | **Built-in local `stdio` MCP (`note_add` to Inbox with origin label)** | None | Third-party community MCP scripts | Cloud OAuth Notion MCP |
-| **Paid Tier & Exclusive Edge** | **7-day free trial, then $19.9/yr (~$1.66/mo — < 1/5 of cloud AI notes, direct official API with zero middleman markup; free in mainland China)** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
+| **Paid Tier & Exclusive Edge** | **14-day free trial, then $19.9/yr (~$1.66/mo — < 1/5 of cloud AI notes, direct official API with zero middleman markup; free in mainland China)** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
 
 > Full feature comparisons: **[NoteRecall vs flomo, NotebookLM & Obsidian](https://www.zhiyuanv.com/en/noterecall-vs-flomo-notebooklm-obsidian.html)** · **[NoteRecall vs Mem.ai, Saner.ai, Notion AI & Evernote](https://www.zhiyuanv.com/en/noterecall-vs-evernote-notion-mem.html)**
 
@@ -194,4 +200,4 @@ npx -y noterecall-mcp@latest install --hosts cursor,claude-code,codex
 
 ### 纯本机隐私保障与定价说明
 - **本机存储零锁死**：全部笔记与图片/PDF/CSV 附件保存在本机 `~/NoteRecall`，支持中文、英文、全拼与拼音首字母毫秒级离线检索，随时一键导出按日期整理的标准 Markdown 文件夹。
-- **主流模型任选与透明定价**：支持自行配置 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 等模型服务，API 按量直连模型官方、零中间商加价。中国大陆地区**验证邮箱登录即可完全免费使用**（无需任何付费或订阅）；其他地区为银行卡连续包年 **$19.9 / 年**（**折合月均约 $1.66** — 不到同类云端 AI 笔记 1/5 的价格，同样直连官方 API 零中间商加价；首次订阅享 **7 天免费试用**，随时可取消）；未开通状态下已有全部本地记录仍可永久查看、检索、删除与导出 Markdown。
+- **主流模型任选与透明定价**：支持自行配置 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 等模型服务，API 按量直连模型官方、零中间商加价。中国大陆地区**验证邮箱登录即可完全免费使用**（无需任何付费或订阅）；其他地区为银行卡连续包年 **$19.9 / 年**（**折合月均约 $1.66** — 不到同类云端 AI 笔记 1/5 的价格，同样直连官方 API 零中间商加价；首次订阅享 **14 天免费试用**，随时可取消）；未开通状态下已有全部本地记录仍可永久查看、检索、删除与导出 Markdown。
