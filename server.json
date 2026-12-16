@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/noterecall",
   "title": "AI Notes, Memo & Second Brain · NoteRecall",
   "description": "AI notes and memo: quick capture, AI filing suggestions, cited answers from your own notes.",
-  "version": "0.2.64",
+  "version": "0.2.65",
   "websiteUrl": "https://zhiyuanv.com/noterecall.html",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp",
-      "version": "0.2.64",
+      "version": "0.2.65",
       "transport": {
         "type": "stdio"
       },

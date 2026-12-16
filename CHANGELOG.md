@@ -6,6 +6,10 @@
 - The 7-day free trial is now part of the subscription: a first-time subscriber signs the WeChat auto-renewal contract or enters a card, nothing is charged that day, and the first charge comes 7 days later. Cancelling during the trial costs nothing. The trial that needed no account is gone: without Pro you can list, read, delete and export your notes; saving, asking and searching need Pro.
 - Command line: `add`, `ask` and `search` still exit with code 3 without Pro; the message now gives the price and the trial, and `--json` reports `"code": "proRequired"` (was `"trialExpired"`).
 
+## 0.2.65
+
+- Mainland China edition is now free to use with no sign-in or subscription required; international subscription pricing ($29 / year with a 7-day free trial) remains unchanged.
+
 ## 0.2.64
 
 - Reading notes: an author, source or title written only in Japanese kana or Korean is now filled in. The check that compares a suggested value with your text used to drop it.
