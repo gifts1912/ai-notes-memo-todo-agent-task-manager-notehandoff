@@ -1,19 +1,19 @@
-# NoteRecall setup for Windows. No administrator rights, nothing outside your user folder.
+# NoteHandoff setup for Windows. No administrator rights, nothing outside your user folder.
 #   1. Uses the Node.js you already have if it is 22.13 or newer. Otherwise downloads the official Node.js v24.24.0
 #      into %USERPROFILE%\.noterecall\runtime (checked against the hash below). Your system and PATH are not changed.
-#   2. Installs the NoteRecall program from npm into %USERPROFILE%\.noterecall\bin and registers it with the agents found here.
-# Options are passed on to "noterecall install", for example: setup.ps1 --hosts cursor,claude-code
+#   2. Installs the NoteHandoff program from npm into %USERPROFILE%\.noterecall\bin and registers it with the agents found here.
+# Options are passed on to "notehandoff install", for example: setup.ps1 --hosts cursor,claude-code
 $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
 $version = if ($env:NOTERECALL_VERSION) { $env:NOTERECALL_VERSION } else { "latest" }
-$package = if ($env:NOTERECALL_PACKAGE) { $env:NOTERECALL_PACKAGE } else { "ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp@$version" }
+$package = if ($env:NOTERECALL_PACKAGE) { $env:NOTERECALL_PACKAGE } else { "ai-notes-agent-task-manager-notehandoff-mcp@$version" }
 $nodeVersion = "v24.24.0"
 $homeDir = if ($env:NOTERECALL_HOME) { $env:NOTERECALL_HOME } else { Join-Path $env:USERPROFILE ".noterecall" }
 $runtime = Join-Path $homeDir "runtime"
 
 function Stop-Setup($why) {
-  Write-Host "NoteRecall setup stopped: $why"
-  Write-Host "You can also install the desktop app, which needs no Node.js: https://www.zhiyuanv.com/noterecall.html"
+  Write-Host "NoteHandoff setup stopped: $why"
+  Write-Host "You can also install the desktop app, which needs no Node.js: https://www.zhiyuanv.com/notehandoff.html"
   exit 1
 }
 function Test-Node($path) {
@@ -71,12 +71,12 @@ $npm = Join-Path $nodeDir "npm.cmd"
 if (-not (Test-Path -LiteralPath $npm)) { $npm = "npm.cmd" }
 $done = $false
 foreach ($registry in "https://registry.npmjs.org", "https://registry.npmmirror.com") {
-  & $npm exec --yes "--registry=$registry" "--package=$package" -- noterecall install @args
+  & $npm exec --yes "--registry=$registry" "--package=$package" -- notehandoff install @args
   if ($LASTEXITCODE -eq 0) { $done = $true; break }
 }
-if (-not $done) { Stop-Setup "the NoteRecall package could not be installed from npm" }
+if (-not $done) { Stop-Setup "the NoteHandoff package could not be installed from npm" }
 
 $bin = Join-Path $homeDir "bin"
 Write-Host ""
 Write-Host "Done. Restart your agent, then say: note this down: ..."
-Write-Host "To see your notes: $bin\noterecall.cmd open"
+Write-Host "To see your notes: $bin\notehandoff.cmd open"

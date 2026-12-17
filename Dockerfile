@@ -2,6 +2,6 @@ FROM node:24-alpine
 
 WORKDIR /app
 
-RUN npm install -g ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp@latest
+RUN npm install -g ai-notes-agent-task-manager-notehandoff-mcp@latest
 
-ENTRYPOINT ["noterecall", "mcp"]
+ENTRYPOINT ["notehandoff", "mcp"]

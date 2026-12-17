@@ -1,6 +1,6 @@
-# AI Notes, Memo & Second Brain · NoteRecall
+# AI Notes & Agent Task Manager · NoteHandoff
 
-AI notes, memo & second brain: quick capture for ideas, reading notes, lab notes & daily plans; AI suggests tags & filing, you confirm. Ask your notes for cited answers. Timeline, local notes & personal knowledge base, own model.
+AI notes for developers: jot down ideas and to-dos, get AI filing suggestions and answers cited from your own notes, and hand tasks to Claude or Antigravity from the desktop app. Notes stay on your computer.
 
 ## MCP configuration
 
@@ -9,7 +9,7 @@ AI notes, memo & second brain: quick capture for ideas, reading notes, lab notes
   "mcpServers": {
     "noterecall": {
       "command": "npx",
-      "args": ["-y", "ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp@latest", "mcp"]
+      "args": ["-y", "ai-notes-agent-task-manager-notehandoff-mcp@latest", "mcp"]
     }
   }
 }

@@ -1,19 +1,19 @@
 #!/bin/sh
-# NoteRecall setup for macOS and Linux. No administrator password, nothing outside your home folder.
+# NoteHandoff setup for macOS and Linux. No administrator password, nothing outside your home folder.
 #   1. Uses the Node.js you already have if it is 22.13 or newer. Otherwise downloads the official Node.js v24.24.0
 #      into ~/.noterecall/runtime (checked against the hash below). Your system and PATH are not changed.
-#   2. Installs the NoteRecall program from npm into ~/.noterecall/bin and registers it with the agents found here.
-# Undo: ~/.noterecall/bin/noterecall uninstall, then delete ~/.noterecall/runtime. Your notes stay in ~/NoteRecall.
-# Options are passed on to "noterecall install", for example: sh setup.sh --hosts cursor,claude-code
+#   2. Installs the NoteHandoff program from npm into ~/.noterecall/bin and registers it with the agents found here.
+# Undo: ~/.noterecall/bin/notehandoff uninstall, then delete ~/.noterecall/runtime. Your notes stay in ~/NoteHandoff.
+# Options are passed on to "notehandoff install", for example: sh setup.sh --hosts cursor,claude-code
 set -eu
 
-PACKAGE="${NOTERECALL_PACKAGE:-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp@${NOTERECALL_VERSION:-latest}}"
+PACKAGE="${NOTERECALL_PACKAGE:-ai-notes-agent-task-manager-notehandoff-mcp@${NOTERECALL_VERSION:-latest}}"
 NODE_VERSION="v24.24.0"
 HOME_DIR="${NOTERECALL_HOME:-$HOME/.noterecall}"
 RUNTIME="$HOME_DIR/runtime"
 
 say() { printf '%s\n' "$*"; }
-fail() { say "NoteRecall setup stopped: $*" >&2; say "You can also install the desktop app, which needs no Node.js: https://www.zhiyuanv.com/noterecall.html" >&2; exit 1; }
+fail() { say "NoteHandoff setup stopped: $*" >&2; say "You can also install the desktop app, which needs no Node.js: https://www.zhiyuanv.com/notehandoff.html" >&2; exit 1; }
 good_node() { [ -x "$1" ] && "$1" -e 'const [a,b]=process.versions.node.split(".").map(Number);process.exit(a>22||(a===22&&b>=13)?0:1)' >/dev/null 2>&1; }
 # fetch URL FILE [quick]: with "quick", gives up on a source that stays below 100 KB/s for 20 seconds
 fetch() {
@@ -67,10 +67,10 @@ say "Using Node.js $("$NODE" -p process.versions.node) at $NODE"
 PATH="$(dirname "$NODE"):$PATH"
 export PATH
 command -v npm >/dev/null 2>&1 || fail "npm was not found next to $NODE"
-npm exec --yes --registry=https://registry.npmjs.org --package="$PACKAGE" -- noterecall install "$@" ||
-  npm exec --yes --registry=https://registry.npmmirror.com --package="$PACKAGE" -- noterecall install "$@" ||
-  fail "the NoteRecall package could not be installed from npm"
+npm exec --yes --registry=https://registry.npmjs.org --package="$PACKAGE" -- notehandoff install "$@" ||
+  npm exec --yes --registry=https://registry.npmmirror.com --package="$PACKAGE" -- notehandoff install "$@" ||
+  fail "the NoteHandoff package could not be installed from npm"
 
 say ""
 say "Done. Restart your agent, then say: note this down: ..."
-say "To see your notes: $HOME_DIR/bin/noterecall open"
+say "To see your notes: $HOME_DIR/bin/notehandoff open"

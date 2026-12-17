@@ -1,27 +1,28 @@
 <div align="center">
-  <img src="assets/icon.png" alt="NoteRecall Icon" width="88" height="88" />
-  <h1>AI Notes, Memo &amp; Second Brain · NoteRecall</h1>
+  <img src="assets/icon.png" alt="NoteHandoff Icon" width="88" height="88" />
+  <h1>AI Notes &amp; Agent Task Manager · NoteHandoff</h1>
+  <p><strong>Capture it. Ask it. Hand it off to your agent.</strong><br/><sub>Formerly NoteRecall. Your notes folder is renamed for you, and the old <code>noterecall</code> command keeps working.</sub></p>
   <p><strong>One capture box for thoughts, plans, reading highlights, lab logs &amp; IDE agent decisions.<br/>Confirm before filing — your raw wording is never rewritten. Ask your local notes with character-verified quotes &amp; save dates.</strong></p>
 
   <p>
-    <a href="https://www.zhiyuanv.com/en/noterecall.html"><strong>🌐 English</strong></a> ·
-    <a href="https://www.zhiyuanv.com/ja/noterecall.html"><strong>日本語</strong></a> ·
-    <a href="https://www.zhiyuanv.com/de/noterecall.html"><strong>Deutsch</strong></a> ·
-    <a href="https://www.zhiyuanv.com/zh-hant/noterecall.html"><strong>繁體中文</strong></a> ·
-    <a href="https://www.zhiyuanv.com/ko/noterecall.html"><strong>한국어</strong></a> ·
-    <a href="https://www.zhiyuanv.com/fr/noterecall.html"><strong>Français</strong></a> ·
-    <a href="https://www.zhiyuanv.com/es/noterecall.html"><strong>Español</strong></a> ·
-    <a href="https://www.zhiyuanv.com/it/noterecall.html"><strong>Italiano</strong></a> ·
-    <a href="https://www.zhiyuanv.com/pt/noterecall.html"><strong>Português</strong></a> ·
-    <a href="https://www.zhiyuanv.com/pl/noterecall.html"><strong>Polski</strong></a> ·
-    <a href="https://www.zhiyuanv.com/noterecall.html?lang=zh"><strong>简体中文</strong></a>
+    <a href="https://www.zhiyuanv.com/en/notehandoff.html?from=github_readme"><strong>🌐 English</strong></a> ·
+    <a href="https://www.zhiyuanv.com/ja/notehandoff.html?from=github_readme"><strong>日本語</strong></a> ·
+    <a href="https://www.zhiyuanv.com/de/notehandoff.html?from=github_readme"><strong>Deutsch</strong></a> ·
+    <a href="https://www.zhiyuanv.com/zh-hant/notehandoff.html?from=github_readme"><strong>繁體中文</strong></a> ·
+    <a href="https://www.zhiyuanv.com/ko/notehandoff.html?from=github_readme"><strong>한국어</strong></a> ·
+    <a href="https://www.zhiyuanv.com/fr/notehandoff.html?from=github_readme"><strong>Français</strong></a> ·
+    <a href="https://www.zhiyuanv.com/es/notehandoff.html?from=github_readme"><strong>Español</strong></a> ·
+    <a href="https://www.zhiyuanv.com/it/notehandoff.html?from=github_readme"><strong>Italiano</strong></a> ·
+    <a href="https://www.zhiyuanv.com/pt/notehandoff.html?from=github_readme"><strong>Português</strong></a> ·
+    <a href="https://www.zhiyuanv.com/pl/notehandoff.html?from=github_readme"><strong>Polski</strong></a> ·
+    <a href="https://www.zhiyuanv.com/notehandoff.html?lang=zh&from=github_readme"><strong>简体中文</strong></a>
   </p>
 
   <p>
-    <a href="https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-mac-arm64.dmg"><img src="https://img.shields.io/badge/macOS_Apple_Silicon-Download_.dmg_(Notarized)-0f172a?style=for-the-badge&logo=apple" alt="Download macOS Apple Silicon .dmg" /></a>
-    <a href="https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-win-x64.exe"><img src="https://img.shields.io/badge/Windows_10%2F11-Download_.exe-0284c7?style=for-the-badge&logo=windows" alt="Download Windows .exe" /></a>
-    <a href="https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-linux-amd64.deb"><img src="https://img.shields.io/badge/Ubuntu_%2F_Debian-Download_.deb-ea580c?style=for-the-badge&logo=ubuntu" alt="Download Ubuntu .deb" /></a>
-    <a href="https://www.zhiyuanv.com/en/noterecall.html#try-ask"><img src="https://img.shields.io/badge/Interactive_Sandbox-Try_in_Browser_(10s)-2563eb?style=for-the-badge" alt="Try Interactive Demo" /></a>
+    <a href="https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-mac-arm64.dmg"><img src="https://img.shields.io/badge/macOS_Apple_Silicon-Download_.dmg_(Notarized)-0f172a?style=for-the-badge&logo=apple" alt="Download macOS Apple Silicon .dmg" /></a>
+    <a href="https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-win-x64.exe"><img src="https://img.shields.io/badge/Windows_10%2F11-Download_.exe-0284c7?style=for-the-badge&logo=windows" alt="Download Windows .exe" /></a>
+    <a href="https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-linux-amd64.deb"><img src="https://img.shields.io/badge/Ubuntu_%2F_Debian-Download_.deb-ea580c?style=for-the-badge&logo=ubuntu" alt="Download Ubuntu .deb" /></a>
+    <a href="https://www.zhiyuanv.com/en/notehandoff.html#try-ask"><img src="https://img.shields.io/badge/Interactive_Sandbox-Try_in_Browser_(10s)-2563eb?style=for-the-badge" alt="Try Interactive Demo" /></a>
   </p>
   <p>
     <a href="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall"><img src="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/badges/score.svg" alt="gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall MCP server" /></a>
@@ -34,11 +35,11 @@
 
 > **6 workflows in 40 seconds**: Fact-Checked AI Polish → Reading Note Extraction → Agent Lab Log (Tables, Charts & CSV) → Multi-TODO Daily Plan → Per-Item Progress Timeline → Verbatim Date-Cited Q&A.
 
-![NoteRecall 40s Live Desktop Walkthrough Video](assets/demo-noterecall-en.mp4)
+![NoteHandoff 40s Live Desktop Walkthrough Video](assets/demo-noterecall-en.mp4)
 
-![NoteRecall Animated Workflow Preview](assets/demo-noterecall-en.gif)
+![NoteHandoff Animated Workflow Preview](assets/demo-noterecall-en.gif)
 
-- 🧪 **[Try the Zero-Install Interactive Citation Sandbox in Your Browser (10s) →](https://www.zhiyuanv.com/en/noterecall.html#try-ask)**
+- 🧪 **[Try the Zero-Install Interactive Citation Sandbox in Your Browser (10s) →](https://www.zhiyuanv.com/en/notehandoff.html#try-ask)**
 - 🌍 **11-Language Narrated Product Walkthrough Videos**: [**English MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-en.mp4) · [**日本語 MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-ja.mp4) · [**Deutsch MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-de.mp4) · [**繁體中文 MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-zh-hant.mp4) · [**한국어 MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-ko.mp4) · [**Français MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-fr.mp4) · [**Español MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-es.mp4) · [**Italiano MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-it.mp4) · [**Português MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-pt.mp4) · [**Polski MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-pl.mp4) · [**简体中文 MP4**](https://www.zhiyuanv.com/videos/demo-noterecall-zh.mp4)
 - ▶️ **External Video Channels**: [**YouTube HD Walkthrough**](https://youtu.be/1JPVcIkNx10) · [**Bilibili 中文配音实录**](https://www.bilibili.com/video/BV1S9UKzgE2D)
 
@@ -54,11 +55,11 @@ Every standalone desktop installer bundles its own runtime — **no Node.js, Pyt
 
 | Platform | Direct 1-Click Installer | Package Manager / Alternative Formats |
 | :--- | :--- | :--- |
-| **macOS 12+** *(Apple Notarized)* | [**Apple Silicon M1–M4 (`.dmg`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-mac-arm64.dmg) · [**Intel (`.dmg`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-mac-x64.dmg) | `brew install --cask gifts1912/tap/noterecall` |
-| **Windows 10 / 11** *(64-bit)* | [**Windows Setup Installer (`.exe`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-win-x64.exe) | Self-contained 64-bit Windows desktop installer |
-| **Linux** *(x86_64 / amd64)* | [**Ubuntu 22.04+ / Debian 12+ (`.deb`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-linux-amd64.deb) | [**Fedora / openSUSE (`.rpm`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-linux-x86_64.rpm) · [**Universal (`.AppImage`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-latest-linux-x86_64.AppImage) |
+| **macOS 12+** *(Apple Notarized)* | [**Apple Silicon M1–M4 (`.dmg`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-mac-arm64.dmg) · [**Intel (`.dmg`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-mac-x64.dmg) | `brew install --cask gifts1912/tap/noterecall` |
+| **Windows 10 / 11** *(64-bit)* | [**Windows Setup Installer (`.exe`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-win-x64.exe) | Self-contained 64-bit Windows desktop installer |
+| **Linux** *(x86_64 / amd64)* | [**Ubuntu 22.04+ / Debian 12+ (`.deb`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-linux-amd64.deb) | [**Fedora / openSUSE (`.rpm`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-linux-x86_64.rpm) · [**Universal (`.AppImage`)**](https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-latest-linux-x86_64.AppImage) |
 
-- 🔐 **SHA-256 Checksums**: [`SHA256SUMS`](https://www.zhiyuanv.com/downloads/noterecall/desktop/SHA256SUMS) · **Full Interactive Feature Tour**: [**https://www.zhiyuanv.com/en/noterecall.html**](https://www.zhiyuanv.com/en/noterecall.html)
+- 🔐 **SHA-256 Checksums**: [`SHA256SUMS`](https://www.zhiyuanv.com/downloads/noterecall/desktop/SHA256SUMS) · **Full Interactive Feature Tour**: [**https://www.zhiyuanv.com/en/notehandoff.html**](https://www.zhiyuanv.com/en/notehandoff.html)
 
 ---
 
@@ -67,24 +68,24 @@ Every standalone desktop installer bundles its own runtime — **no Node.js, Pyt
 ### 1. Zero-Hallucination "Ask Your Notes" — Deterministic Verbatim Quote & Date Verification
 `Cross-Month Hybrid Search` · `Sentence-by-Sentence [#ID · Date] Badges` · `Hover-to-Highlight Original Prose & PDFs` · `Zero-Hit Honest Abstention`
 
-Prompt-only RAG over personal notes fails the moment you ask about a metric you never wrote down: generic LLMs smoothly fill in plausible numbers from pretraining weights or blend two notes from six months apart. NoteRecall enforces citation integrity in **deterministic local code**:
-- **Zero-Hit Short-Circuit**: Local hybrid retrieval (`SQLite FTS5` + vector embeddings over `~/NoteRecall`) runs first. If zero records match, NoteRecall immediately answers *"No matching records found"* **without calling the LLM at all**.
+Prompt-only RAG over personal notes fails the moment you ask about a metric you never wrote down: generic LLMs smoothly fill in plausible numbers from pretraining weights or blend two notes from six months apart. NoteHandoff enforces citation integrity in **deterministic local code**:
+- **Zero-Hit Short-Circuit**: Local hybrid retrieval (`SQLite FTS5` + vector embeddings over `~/NoteHandoff`) runs first. If zero records match, NoteHandoff immediately answers *"No matching records found"* **without calling the LLM at all**.
 - **Character-for-Character Substring Check**: Every sentence returned by the model must carry `[#RecordID · Date]` and an exact quote; local application code verifies that the quote exists character-for-character inside your raw note or TODO progress log, stripping any unverified sentence.
 - **Side-by-Side Chronological Timeline**: Hover any citation badge to highlight the exact passage from November's baseline vs. December's load-test update and open attached PDFs or CSV tables in place.
 
-![Feature 1 Walkthrough — Zero-Hallucination Ask Your Notes (55s)](assets/video-1-ask-notes-zh.mp4)
+![Feature 1 Walkthrough — Zero-Hallucination Ask Your Notes (26s)](assets/video-1-ask-notes-zh.mp4)
 
 ---
 
 ### 2. Coding Agent Direct Write (`note_add`) — Save IDE Design Decisions Straight Into Inbox
 `1-Sentence Save from IDE Chat` · `Lands in Inbox First (Never Auto-Filed Behind Your Back)` · `Clear Agent Origin Label` · `1-Click Timeline Filing`
 
-Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex, or Google Antigravity** usually vanish inside closed chat transcripts. NoteRecall ships a local `stdio` MCP server so your coding agent works directly with your personal second brain:
-- **Explicit & Non-Intrusive**: Tell your IDE agent *"Save a concise summary of this design decision into NoteRecall"*. Notes are written only when you ask via `note_add`.
+Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex, or Google Antigravity** usually vanish inside closed chat transcripts. NoteHandoff ships a local `stdio` MCP server so your coding agent works directly with your personal second brain:
+- **Explicit & Non-Intrusive**: Tell your IDE agent *"Save a concise summary of this design decision into NoteHandoff"*. Notes are written only when you ask via `note_add`.
 - **Inbox Quarantine + Origin Provenance**: Agent-written notes land in **Inbox** first and are clearly labeled with their source (e.g., `Claude Code`), so an AI agent can never silently pollute or overwrite your organized project folders.
 - **One-Click Review & Timeline Merge**: Open Inbox, review AI-suggested tags and project placement, and merge the decision into your project timeline in a single click.
 
-![Feature 2 Walkthrough — IDE Coding Agent Direct Write to Inbox & Timeline (66s Narrated English)](assets/video-5-agent-write-en.mp4)
+![Feature 2 Walkthrough — IDE Coding Agent Direct Write to Inbox & Timeline (26s Narrated English)](assets/video-5-agent-write-en.mp4)
 
 ---
 
@@ -95,7 +96,7 @@ Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex
 - **Unfinished Tasks Never Disappear**: Incomplete items from yesterday automatically roll forward into **Today's Plan** so nothing slips through the cracks.
 - **Line-Level Progress Logs**: Hover any individual TODO line and click **Log Progress** to attach timestamped `Done` outcomes or metrics right underneath that item — **your original plan text remains 100% untouched**.
 
-![Feature 3 Walkthrough — Multi-TODO Plan Management & Per-Item Progress (49s)](assets/video-2-plan-management-zh.mp4)
+![Feature 3 Walkthrough — Multi-TODO Plan Management & Per-Item Progress (24s)](assets/video-2-plan-management-zh.mp4)
 
 ---
 
@@ -106,18 +107,18 @@ Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex
 - **Confirm-Before-Filing**: AI recognizes `Idea`, distills a scannable title, and links the relevant project directory for your 1-click confirmation.
 - **Trace How Your Thinking Evolved**: Click any project on the left sidebar to read months of scattered sparks laid out along a clean vertical timeline — from early trade-offs to latest optimizations.
 
-![Feature 4 Walkthrough — Idea Stream & Longitudinal Project Thinking Timeline (46s)](assets/video-3-idea-stream-zh.mp4)
+![Feature 4 Walkthrough — Idea Stream & Longitudinal Project Thinking Timeline (21s)](assets/video-3-idea-stream-zh.mp4)
 
 ---
 
 ### 5. Smart Reading Notes — Automatic Cross-Session Book Aggregation & Cross-Book Synthesis
 `Same-Book Multi-Day Auto-Grouping` · `Source · Author · Key Takeaway Extraction` · `Multi-Book Auto-Routing` · `Parent Directory Cross-Book Comparison`
 
-- **Read Across Weeks Without Losing Continuity**: Even when you alternate between *Designing Data-Intensive Applications* and *The Almanack of Naval Ravikant* across different weeks, NoteRecall automatically routes each highlight into its matching book sub-page.
+- **Read Across Weeks Without Losing Continuity**: Even when you alternate between *Designing Data-Intensive Applications* and *The Almanack of Naval Ravikant* across different weeks, NoteHandoff automatically routes each highlight into its matching book sub-page.
 - **Structured Metadata Without Manual Typing**: Author, book source, and key takeaways are proposed automatically while your exact reading reflection stays verbatim.
 - **Zoom In or Zoom Out**: View chapters 1–5 of a single book consolidated on one page, or click the parent **Reading** directory to compare insights across your entire library.
 
-![Feature 5 Walkthrough — Reading Notes Cross-Session Book Grouping (54s)](assets/video-4-reading-notes-zh.mp4)
+![Feature 5 Walkthrough — Reading Notes Cross-Session Book Grouping (24s)](assets/video-4-reading-notes-zh.mp4)
 
 ---
 
@@ -127,77 +128,77 @@ Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex
 - **Vertical Places + Horizontal Tags**: Filing places keep projects and books tidy vertically, while `#tags` cut horizontally across every note type.
 - **Instant Topic Curation**: Create a new tag like `#on-device-inference` or `#performance` on the fly and attach it to historical lab reports, reading highlights, and project TODOs to assemble a complete cross-directory research dossier in seconds.
 
-![Feature 6 Walkthrough — Cross-Directory Topic Tags Aggregation (51s)](assets/video-6-cross-place-tags-zh.mp4)
+![Feature 6 Walkthrough — Cross-Directory Topic Tags Aggregation (27s)](assets/video-6-cross-place-tags-zh.mp4)
 
 ---
 
-### 🛡️ Local-First Data Ownership (`~/NoteRecall`) & Flexible Model Choice
-- **100% Stored on Your Own Disk**: Notes, images, and PDF/CSV attachments live locally in `~/NoteRecall` (`%USERPROFILE%\NoteRecall` on Windows) with **1-click export to date-organized standard Markdown folders** (zero proprietary lock-in; pairs effortlessly with Git & Obsidian).
+### 🛡️ Local-First Data Ownership (`~/NoteHandoff`) & Flexible Model Choice
+- **100% Stored on Your Own Disk**: Notes, images, and PDF/CSV attachments live locally in `~/NoteHandoff` (`%USERPROFILE%\NoteHandoff` on Windows) with **1-click export to date-organized standard Markdown folders** (zero proprietary lock-in; pairs effortlessly with Git & Obsidian).
 - **Offline Core + Included AI Quota or BYOK**: Capture, manual filing, per-item TODO updates, timeline browsing, and multi-language full-text search work **100% offline**. For AI filing, polish, and cited Q&A, use the included AI quota or connect your own **OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen, Kimi, or OpenRouter** API key.
 
 ---
 
-## 📊 How NoteRecall Compares
+## 📊 How NoteHandoff Compares
 
-| Dimension | **NoteRecall** | **Google NotebookLM** | **Obsidian** | **Notion AI** |
+| Dimension | **NoteHandoff** | **Google NotebookLM** | **Obsidian** | **Notion AI** |
 | :--- | :--- | :--- | :--- | :--- |
-| **Storage & Data Ownership** | **100% Local (`~/NoteRecall`) + 1-click dated Markdown export** | Cloud-only Google notebook | Local Markdown folder | Cloud-hosted workspace |
+| **Storage & Data Ownership** | **100% Local (`~/NoteHandoff`) + 1-click dated Markdown export** | Cloud-only Google notebook | Local Markdown folder | Cloud-hosted workspace |
 | **Capture Friction** | **Single box + AI proposes title/place/tags, you confirm (raw text untouched)** | Upload static source docs first | Choose folder & filename manually | Choose database/page first |
 | **Hallucination Guard** | **Code-level character-for-character quote check + date chip + 0-hit abstention** | Source-grounded citations (cloud) | Community plugins (prompt-only RAG) | Workspace Q&A blends workspace & general LLM knowledge |
 | **Multi-TODO Line Progress** | **Per-item timestamped updates + auto next-day rollover without mutating original note** | Not designed for daily TODOs | Manual checkbox plugins | Database task properties |
 | **IDE Coding Agent Bridge** | **Built-in local `stdio` MCP (`note_add` to Inbox with origin label)** | None | Third-party community MCP scripts | Cloud OAuth Notion MCP |
 | **Paid Tier & Exclusive Edge** | **14-day free trial, then $19.9/yr (~$1.66/mo — < 1/5 of cloud AI notes, direct official API with zero middleman markup; free in mainland China)** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
 
-> Full feature comparisons: **[NoteRecall vs flomo, NotebookLM & Obsidian](https://www.zhiyuanv.com/en/noterecall-vs-flomo-notebooklm-obsidian.html)** · **[NoteRecall vs Mem.ai, Saner.ai, Notion AI & Evernote](https://www.zhiyuanv.com/en/noterecall-vs-evernote-notion-mem.html)**
+> Full feature comparisons: **[NoteHandoff vs flomo, NotebookLM & Obsidian](https://www.zhiyuanv.com/en/notehandoff-vs-flomo-notebooklm-obsidian.html)** · **[NoteHandoff vs Mem.ai, Saner.ai, Notion AI & Evernote](https://www.zhiyuanv.com/en/notehandoff-vs-evernote-notion-mem.html)**
 
 ---
 
 ## Example
 
 ```bash
-npx -y noterecall-mcp@latest install --hosts cursor,claude-code,codex
+npx -y notehandoff-mcp@latest install --hosts cursor,claude-code,codex
 ```
 
 ---
 
-## 🇨🇳 中文产品详情与 6 大核心场景真机演示 · AI 笔记备忘录与随手记 · NoteRecall
+## 🇨🇳 中文产品详情与 6 大核心场景真机演示 · 程序员AI笔记与Agent任务管理 · NoteHandoff
 
 <p>
-  <a href="https://www.zhiyuanv.com/noterecall.html?lang=zh"><strong>🌐 中文官网产品页（10 秒免安装在线体验 + 三端高速下载）</strong></a> ·
-  <a href="https://www.zhiyuanv.com/zh-hant/noterecall.html"><strong>繁體中文官網</strong></a> ·
+  <a href="https://www.zhiyuanv.com/notehandoff.html?lang=zh"><strong>🌐 中文官网产品页（10 秒免安装在线体验 + 三端高速下载）</strong></a> ·
+  <a href="https://www.zhiyuanv.com/zh-hant/notehandoff.html"><strong>繁體中文官網</strong></a> ·
   <a href="https://www.bilibili.com/video/BV1S9UKzgE2D"><strong>▶️ B站高清中文配音实录</strong></a>
 </p>
 
-![NoteRecall 40秒中文全流程实机演示](assets/demo-noterecall-zh.mp4)
+![NoteHandoff 中文全流程实机演示](assets/demo-noterecall-zh.mp4)
 
-![NoteRecall 中文动图预览](assets/demo-noterecall-zh.gif)
+![NoteHandoff 中文动图预览](assets/demo-noterecall-zh.gif)
 
 ### 六大核心卖点与独立配音演示视频
 
-1. **场景一 · 零幻觉「问笔记」：记过的东西，问一句就找回来（55 秒实录）**
-   - 只基于你本机 `~/NoteRecall` 记过的原文与后续进展作答：本机混合检索 0 命中时直接诚实返回「未找到相关记录」（绝不调用大模型拿通用常识瞎编）；每一句回答强制携带 `[#记录编号 · 录入日期]` 角标并在程序层**逐字核对原文子串**，悬停角标即可高亮 11 月基线与 12 月压测记录并点开 PDF/CSV 附件。
+1. **场景一 · 零幻觉「问笔记」：记过的东西，问一句就找回来（26 秒实录）**
+   - 只基于你本机 `~/NoteHandoff` 记过的原文与后续进展作答：本机混合检索 0 命中时直接诚实返回「未找到相关记录」（绝不调用大模型拿通用常识瞎编）；每一句回答强制携带 `[#记录编号 · 录入日期]` 角标并在程序层**逐字核对原文子串**，悬停角标即可高亮 11 月基线与 12 月压测记录并点开 PDF/CSV 附件。
    ![场景一：问笔记零幻觉溯源实机演示](assets/video-1-ask-notes-zh.mp4)
 
-2. **场景二 · 计划管理：多条待办单框识别，单条进展原位跟进（49 秒实录）**
+2. **场景二 · 计划管理：多条待办单框识别，单条进展原位跟进（24 秒实录）**
    - 在同一个输入框一次写多条 TODO，无需填表：AI 自动提取「计划 · P0 优先级 · 今天 · 所属项目」供确认归档；昨日未完成项自动顺延至「今日计划」，悬停任意单条即可挂上带时间戳的 `Done` 进展，**100% 不改动原计划文本**。
    ![场景二：计划管理与单条待办进展实机演示](assets/video-2-plan-management-zh.mp4)
 
-3. **场景三 · 想法流沉淀：免建文件夹，纵向回溯跨月思考脉络（46 秒实录）**
+3. **场景三 · 想法流沉淀：免建文件夹，纵向回溯跨月思考脉络（21 秒实录）**
    - 灵感随手记入单框，AI 自动判断「想法」类型、提炼简明标题并关联对应项目目录；点开左侧项目即可按时间轴纵向回看从早期技术选型到最新优化的完整演进脉络。
    ![场景三：想法流沉淀与项目时间轴实机演示](assets/video-3-idea-stream-zh.mp4)
 
-4. **场景四 · 读书笔记：同书跨天自动聚拢，跨书精华一键对照（54 秒实录）**
+4. **场景四 · 读书笔记：同书跨天自动聚拢，跨书精华一键对照（24 秒实录）**
    - 穿插阅读多本书时，AI 自动按书名精准分流至《设计数据密集型应用》《纳瓦尔宝典》等二级书目并提取出处、作者与要点；同书跨周新笔记自动聚拢到同一页，点父目录「读书」即可跨书对比。
    ![场景四：读书笔记自动分书聚拢实机演示](assets/video-4-reading-notes-zh.mp4)
 
-5. **场景五 · 编程智能体直写：在 Claude Code / Cursor 一句话把方案存入收件箱（61 秒实录）**
-   - 在 IDE 智能体敲定架构方案后无需手动复制粘贴：说一句即可通过本地 `stdio` MCP（`note_add`）写入 NoteRecall **收件箱**并清晰标注 `Claude Code 整理`（绝不越权擅自乱归档），人工核对 AI 建议后一键并入项目时间线。
+5. **场景五 · 编程智能体直写：在 Claude Code / Cursor 一句话把方案存入收件箱（24 秒实录）**
+   - 在 IDE 智能体敲定架构方案后无需手动复制粘贴：说一句即可通过本地 `stdio` MCP（`note_add`）写入 NoteHandoff **收件箱**并清晰标注 `Claude Code 整理`（绝不越权擅自乱归档），人工核对 AI 建议后一键并入项目时间线。
    ![场景五：编程智能体直写收件箱与确认归档实机演示](assets/video-5-agent-write-zh.mp4)
 
-6. **场景六 · 标签跨目录汇总：新标签随打随建，横切聚拢跨项目与书籍积累（51 秒实录）**
+6. **场景六 · 标签跨目录汇总：新标签随打随建，横切聚拢跨项目与书籍积累（27 秒实录）**
    - 归档位置负责纵向按项目/书名整理，`#标签` 负责横向穿透：随手新建 `#端侧推理` 等专题标签并补充到历史实验记录后，散落在读书笔记、评测报告与项目计划里的相关积累即刻汇成完整专题时间线。
    ![场景六：标签跨目录横向聚拢实机演示](assets/video-6-cross-place-tags-zh.mp4)
 
 ### 纯本机隐私保障与定价说明
-- **本机存储零锁死**：全部笔记与图片/PDF/CSV 附件保存在本机 `~/NoteRecall`，支持中文、英文、全拼与拼音首字母毫秒级离线检索，随时一键导出按日期整理的标准 Markdown 文件夹。
+- **本机存储零锁死**：全部笔记与图片/PDF/CSV 附件保存在本机 `~/NoteHandoff`，支持中文、英文、全拼与拼音首字母毫秒级离线检索，随时一键导出按日期整理的标准 Markdown 文件夹。
 - **主流模型任选与透明定价**：支持自行配置 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 等模型服务，API 按量直连模型官方、零中间商加价。中国大陆地区**验证邮箱登录即可完全免费使用**（无需任何付费或订阅）；其他地区为银行卡连续包年 **$19.9 / 年**（**折合月均约 $1.66** — 不到同类云端 AI 笔记 1/5 的价格，同样直连官方 API 零中间商加价；首次订阅享 **14 天免费试用**，随时可取消）；未开通状态下已有全部本地记录仍可永久查看、检索、删除与导出 Markdown。

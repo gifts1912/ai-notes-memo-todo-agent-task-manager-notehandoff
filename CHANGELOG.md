@@ -1,14 +1,240 @@
 # Changelog
 
-## Unreleased
+## 0.2.110
 
-- There is no one-time purchase, and you can cancel any time.
-- The 7-day free trial is now part of the subscription: a first-time subscriber signs the WeChat auto-renewal contract or enters a card, nothing is charged that day, and the first charge comes 7 days later. Cancelling during the trial costs nothing. The trial that needed no account is gone: without Pro you can list, read, delete and export your notes; saving, asking and searching need Pro.
+- NoteRecall is now called **NoteHandoff**. Your notes, sign-in, settings and connected agents carry over, and you don't need to do anything.
+- The notes folder `~/NoteRecall` is renamed to `~/NoteHandoff`. A link stays in the old place, so scripts and older plugins still find your notes. A folder you chose yourself is not touched.
+- The command line is now `notehandoff`. `noterecall` keeps working.
+- The MCP server is on npm as `ai-notes-agent-task-manager-notehandoff-mcp` (short: `notehandoff`). The old package names keep working.
+- In DeepSeek Harness, `/notehandoff` works alongside `/noterecall`.
+- The desktop icons, the Start menu entry and the pinned icons change to the new name when you update.
+
+## 0.2.108
+
+- Updating the desktop app now also updates the NoteRecall plugin in Antigravity. It used to stay at the version you first connected.
+- Windows: Claude's own interface opens again. Since 0.2.103 the pane could not load there.
+- Clicking a button right after working in an agent's pane now always takes effect; sometimes the first click was lost.
+- Dark theme: the scroll bar in Claude's trust question is dark and no longer touches the text.
+- Handing over one step of a plan to Antigravity now sends the whole plan along as background, and the added note about the separate copy is in your language.
+- If Claude or Antigravity stops while a pane is open, choose Reopen in the pane or its ⋯ menu to connect again. When Antigravity carries on by itself after a restart, NoteRecall shows that it is working and tells you when it is done.
+- With several Antigravity panes side by side, the Send button now works in every pane, not only in the one you last clicked.
+- Antigravity can be used without Claude Code installed: the button to hand over a plan no longer stays hidden.
+- After you accept the work and its separate copy is removed, the pane shows the record again, including the agent's last message. If the project folder was moved, the pane says which folder is missing.
+- Panes show that they are opening instead of staying blank, without a white flash in the dark theme. Claude's question about trusting a folder is no longer cut off in narrow panes.
+
+## 0.2.104
+
+- VS Code & Cursor extension: Activity Bar sidebar view, `Cmd+Alt+N` / `Alt+Shift+N` 1-second quick capture, right-click `Save Selection to Inbox` with file and line range, `vscode://` / `cursor://` deep-link opening, and automatic local MCP registration.
+- First 15 local inbox captures (`note_add`, `note_append`, CLI `add`, and DeepSeek Harness) now work without signing in first so you can save and search real notes right away.
+- Ask your notes: added **Copy cited Markdown** with inline `[#n]` citations, verbatim source quotes, and a toggleable verification credit.
+- Official short npm alias packages (`noterecall`, `noterecall-mcp`, `dsh-noterecall`) alongside the primary registry packages.
+
+## 0.2.103
+
+- Claude's own interface now works on Windows and Linux too, not only on the Mac. If you had already downloaded it on the Mac, download it once more (about 260 MB); it now uses a different runtime.
+- Hand work to Antigravity as well: pick it when you hand over a plan, and its own interface opens inside NoteRecall. It needs Antigravity installed and signed in on your computer, and it follows Antigravity's own permission settings.
+- Split view: when several agents are working, drag a pane out, or choose Move all to split view, to put them side by side in a window of their own. Drag titles to swap places and drag the gaps to resize. Close the window and the panes return to NoteRecall.
+- Moving or closing a pane no longer interrupts Claude while it is working.
+
+## 0.2.102
+
+- With a model set up, NoteRecall now also points out new tags that only differ in time, pace or occasion from one you have, such as “night run” next to “running”. Names with their own subject, such as “running shoes”, are still left alone.
+
+## 0.2.101
+
+- `noterecall install cursor` installs into Cursor only, the same as `--hosts cursor`; an unknown host name is an error (exit code 2) instead of installing everywhere. The same goes for `uninstall`.
+
+## 0.2.100
+
+- Tags that differ only by a symbol, such as C, C++ and C#, or two emoji, are now separate. Before, writing C# quietly used an existing C++ tag.
+- A more specific name such as “database performance” is no longer taken for an existing “performance” tag, and titles or product names made of digits, such as 1984, are no longer called dates.
+- If you choose not to create a name and then write it again, NoteRecall reminds you again instead of creating it.
+- The list of existing names no longer covers the advice, and the reminder to decide first now sits above the Confirm button instead of floating over it.
+- Error messages are easier to read in the dark theme.
+
+## 0.2.98
+
+- When you create a type, place or tag that overlaps an existing one, is too broad, or only fits one note, NoteRecall explains why and suggests what to use instead. You decide whether to keep it.
+- Correcting a note once no longer flips every similar note. The model weighs a single correction; the same correction made twice is followed directly. Phone numbers, addresses and similar details still follow your latest change.
+- Notes filed automatically no longer decide the type of later notes until you have looked at them.
+- A filing suggestion that arrives late no longer closes the note you are reading, and it is redone if you edited the note while waiting.
+- Local models that answer with a slightly different type name, or with extra text around the answer, are now understood.
+
+## 0.2.97
+
+- Claude's own interface now shows inside the installed Mac app; 0.2.94 opened it in the browser instead.
+
+## 0.2.96
+
+- Reference details such as phone numbers, addresses, birthdays and sizes now go to Memo even when similar older notes are filed under Note.
+- Correct one note's type and similar new ones follow, even if you have several older ones you never changed.
+- A diary entry that only mentions something from a memo, such as a clinic you called, stays a Note.
+- Without a model, NoteRecall now recognizes phone numbers, addresses, birthdays, model numbers, sizes, plate numbers written with a dot, and Chinese notes that start with "备忘录" and a space.
+
+## 0.2.94
+
+- On Mac, a task handed to Claude now opens in Claude's own interface: the official Claude Code extension, unmodified, inside the NoteRecall pane. Its model picker, permission modes, questions, commands and attachments are the real ones, and they change when Anthropic updates the extension.
+- It is downloaded once, when you ask for it (about 360 MB, close to 1 GB on disk). Your task is filled in for you; choose the model and permission mode there and press send. NoteRecall still tracks progress and asks you to accept the result.
+- Removed NoteRecall's own "Allow all" option. Permissions are now decided in Claude's interface.
+- Windows and Linux, and Macs without the download, keep the previous pane.
+
+## 0.2.93
+
+- The + button in a task's message box opens a menu like the one in the Claude desktop app: attach files (⌘U), add a folder, slash commands, plugins and permission mode.
+- Two more permission modes: **Auto**, which runs what Claude judges lower-risk, blocks the rest and rarely asks, and **Plan**, which shows you a plan and starts only after you agree.
+- Type / to find a command. Models, commands and permission modes come from the Claude Code you have installed, so new ones appear after it updates.
+
+## 0.2.92
+
+- A task handed to an agent is now a plain conversation with Claude. What it writes is shown word for word as it writes it; it is no longer asked for a separate summary. Handing a task over opens the conversation straight away.
+- The message box stays at the bottom of every task. You can write at any time: while Claude is working, when it asks you something, after it finishes, and after you accept the result. Press Enter to send, Shift+Enter for a new line.
+- Choose the model and when Claude asks you below the message box. Both take effect at once, even while it is working.
+- Select any part of a reply and choose Quote to comment on it. The quote and your comment are added to the message box.
+- Your notes get more room while a task is open beside them.
+
+## 0.2.91
+
+- New note type **Memo** for things you look up later: accounts, passwords, Wi-Fi, ID and membership numbers, plates. NoteRecall recognises them as you type and no longer files them with diary notes. A type you had named 备忘录 yourself is merged into it.
+- Passwords and keys it recognises are hidden before any text goes to a model (filing, questions, polishing, embeddings), and connected agents see ●●● instead. Your notes on this computer are unchanged; they are not encrypted.
+
+## 0.2.90
+
+- Tasks handed to an agent: you can now allow everything for one task, either when you hand it over or from any permission card. It then stops asking before commands and edits, still comes to you with questions, and you can switch back at any time. It is never on by default.
+- A task's session can be opened in the Claude desktop app, where it appears under the same project with the name of the task. For that, separate copies are now made in `.claude/worktrees` of your project, where Claude Code keeps its own, and left out of `git status`. A task that is still running is stopped first. This needs Claude Code 2.1.285 or later and is not available on Windows yet.
+- You can attach images and files when handing a task over and when replying to it: choose them, paste them or drop them in.
+- Tasks now open in a column on the right instead of a window over the page. Several tasks can be open side by side, each with its own pane, while you keep working in your notes. Drag the edge of the column to make it wider.
+- A task's history reads from top to bottom like a chat, with the newest at the end. It follows new activity until you scroll up; "Jump to latest" takes you back. Steps are folded into one line; open one to see the full command or edit and its original output, or turn on "Show step output" for all of them.
+- Fixed: a note with a line break inside a paragraph could not be opened; an agent's answer with one was not shown either.
+
+## 0.2.89
+
+- Windows: clicking a notification in the notification center now opens the item it is about, also after NoteRecall was closed. Before, only the pop-up could be clicked, and only for a few seconds. The "Done" and "Remind me later" buttons work there too.
+- Windows: notifications about tasks handed to an agent are cleared once you open NoteRecall.
+- Windows: the buttons in the folder window are now in your system language instead of English.
+- Windows: closing a Claude session opened in the terminal no longer ends with a false "Not enough memory resources" message.
+- The keyboard focus frame around a row under "Waiting for you" is now complete; three of its sides were cut off.
+
+## 0.2.88
+
+- KDE: when a task handed to an agent needs you, its notification now stays until you click it or open NoteRecall. Before, it went away after a few seconds and could not be clicked any more.
+
+## 0.2.87
+
+- Linux: Shift+Tab is now recognised everywhere. In a dialog it used to leave for a place that could not be seen before coming back to the last button.
+
+## 0.2.86
+
+- The anonymous usage counts now say whether they come from the desktop app or from a plugin in an agent; before, both were counted as the command line. They still contain only the name of the action and how often it was used, never your notes, and `DO_NOT_TRACK` still turns them off.
+
+## 0.2.85
+
+- While a dialog is open, Tab and Shift+Tab stay inside it. Before, the focus moved to the page behind it and could not be seen.
+
+## 0.2.84
+
+- The sign-out reminder for a Pro purchase without a linked email is now translated into every interface language.
+- There is no one-time purchase, and you can cancel any time. Without Pro you can list, read, delete and export your notes; saving, asking and searching need Pro or the free trial.
 - Command line: `add`, `ask` and `search` still exit with code 3 without Pro; the message now gives the price and the trial, and `--json` reports `"code": "proRequired"` (was `"trialExpired"`).
+
+## 0.2.83
+
+- Signing in: after the code is sent, the address keeps its whole row. The countdown moved below the code field, and when it ends the button says "Resend code".
+
+## 0.2.82
+
+- Account panel in German, French, Spanish, Italian, Portuguese and Polish: the subscribe and link-email buttons and the sign-in form no longer run past the edge of the panel, and the close button is no longer cut off.
+- The refund button has a row of its own, so its confirmation no longer overlaps the buttons beside it.
+- The card checkout shows the whole account address, and the upgrade dialog uses its full width for the feature text.
+
+## 0.2.81
+
+- The free trial for first-time subscribers outside mainland China is now 14 days (was 7). About 3 days before the trial ends and before each yearly renewal, an email gives the date, the amount and a link to cancel. After a charge, refunds are made where the law requires them or when the charge was a mistake.
+
+## 0.2.78
+
+Handing tasks to Claude Code now works on Windows and Linux the way it does on Mac:
+
+- Windows: Claude Code installed with npm is found. Folders with Chinese or other non-ASCII names can be picked (this also affected changing the notes folder), in the usual Explorer-style window. The taskbar button stays highlighted after a notification disappears.
+- Linux: clicking a notification brings the window to the front and opens the card or the note; on GNOME it only showed "NoteRecall is ready". This also fixes plan reminders. Notifications carry the NoteRecall name and icon, and code is shown in a fixed-width font.
+- "Open the session in a terminal" works on Windows and Linux too.
+- A step that is still waiting for your permission is no longer listed as done, and "Where it is now" shows the step or the question it is waiting on.
+- Notifications say "Wants to change a file" or "Wants to run a command" instead of a tool name, without Markdown marks.
+- The edit and delete icons no longer cover the status of the first plan item, and the Save button stays on the right when it moves to a second line.
+
+## 0.2.77
+
+- Japanese, Korean, German, French, Spanish, Italian, Brazilian Portuguese, Polish and Traditional Chinese texts were proofread again. Dates and prices are now written the way each language writes them ("le 16 déc. 2026", "19,90 $"), also in answers; French and Italian name the Enter key as on their keyboards; the dialog for choosing a project folder is translated.
+- A note that names a later day and hour ("Enviar el presupuesto a Anna pasado mañana a las 9:30") is suggested as a plan even when the most similar earlier note was a plain note; before, its day and hour were lost.
+- "the day after tomorrow" is the day after tomorrow, not tomorrow.
+
+## 0.2.76
+
+- Dates in Chinese: "大后天" no longer puts the plan one day before its reminder; "本月最后一天" and "下个月最后一天" are recognized. When a note names a day that cannot be read ("月底前一天", "周末上午十点"), no reminder is suggested instead of one for today.
+- A note about something at a certain hour ("打印机下午三点的报价是 300 元") is no longer suggested as a plan.
+- Changing a note to a plan by hand uses the day written in it ("明天给妈妈打电话"), not always today.
+- A reminder can no longer be set to a time that has already passed; the card and the note say so.
+- The reminder time in the list is no longer covered by the "hand to agent" icon, and "Refile" in note details is always visible instead of leaving a blank space.
+
+## 0.2.75
+
+- Korean, French, Spanish, Italian, Brazilian Portuguese and Polish texts were proofread, and many more ways of writing dates and times are recognized ("le 20/12", "jutro wieczorem", "다음 주 화요일", "entro venerdì"). Past events and weekly habits no longer become reminders. A day without a year that passed more than three months ago means next year.
+- Search finds other endings of the same word ("notatki" / "notatkach", "correo" / "correos"); exact matches come first. This also works in the search box of the note lists ("affitti" finds "affitto", "월세를" finds "월세").
+- Suggested titles no longer stop at "de la", "und der" and similar words, are not cut in mid-phrase, and start with a capital letter after "Idea:" is removed, and no longer end with the name of the next part ("… 500 persone. Passaggi").
+- AI polish: "21%" rewritten as "21 %", or "12000" as "12 000", is no longer reported as a changed number, and everyday hyphenated words ("terça-feira", "rendez-vous") are no longer reported as changed terms.
+- Japanese, German and Traditional Chinese: the VS Code extension description and walkthrough, the DeepSeek Harness button, the desktop start page and the Windows installer.
+- Answers to questions in other languages no longer come back in Chinese now and then.
+- The first line of a long note is no longer covered by the edit and delete icons, and the narrow layout no longer shows a stray "None yet".
+
+## 0.2.74
+
+- A system notification appears when a task you handed to Claude needs your decision or permission, is ready for review, or stopped with an error. Click it to open the card. Nothing pops up while you are looking at NoteRecall; a short message appears in the app instead.
+- On Mac, the system now asks about notifications when you first hand off a task or set a reminder. It used to ask when the first notification was due, and that one was lost. Settings says where to turn notifications on.
+
+## 0.2.73
+
+- Hand a to-do from a plan to your own Claude Code (desktop app, needs Claude Code installed and signed in). Questions, permission requests and results come back as cards; every card, decision and step is kept with the task.
+- When a task asks for an answer or a list, the result card shows it in full.
+- Text you have not sent yet survives closing the dialog. `Enter` sends a one-line answer; `⌘↵` / `Ctrl+↵` presses the main button.
+- A stopped task can carry on, or be accepted if you finished it in the terminal.
+
+## 0.2.72
+
+- Keyboard: after saving a note, pressing `⌘↵` / `Ctrl+↵` again confirms the filing card, also from its place, tag and type boxes. `Esc` now works while the cursor is in the editor: it leaves the card in the Inbox or ends editing.
+- Settings, the guide and note details keep the keyboard inside while open and give it back to where you were when closed.
+- Double-clicking Save no longer shows an error after the note was saved. Dates, reminders, places and tags in the list are no longer covered by the edit and delete icons.
+- Desktop app: the window fits small screens (on 1280×800 its bottom was hidden behind the Windows taskbar) and reopens with the size and position you left. The Mac menu bar follows the app's language.
+- Notification buttons now use the app's language even if you never changed it in Settings. Clicking a notification closes whatever dialog was in front before opening the note.
+
+## 0.2.70
+
+- Six more interface languages: Korean, French, Spanish, Italian, Brazilian Portuguese and Polish. The app follows the system language, or pick one in Settings; the account window, system notifications, built-in examples, the VS Code extension, the DeepSeek Harness panel button and the Windows installer are translated too.
+- Dates, times, reminders, note types and to-do markers written in these languages are recognized without a model ("demain à 15 h", "내일 오후 3시", "jutro o 15:00"), and search and questions understand their time phrases ("la semana pasada", "지난주").
+- In Spanish and Portuguese, "todo" ("all") is no longer taken for a to-do.
+- A long first line such as "NoteRecall: run the regression tests…" is no longer titled just "NoteRecall".
+
+## 0.2.69
+
+- Reminders: when a plan says a time ("tomorrow at 3pm", "明天下午三点", "半小时后"), the filing card suggests a reminder; it is set only when you confirm. Times are read by the open-source `chrono-node`, in Chinese, Japanese, German and English.
+- The desktop app shows a system notification when a reminder is due, with Done and In 10 minutes buttons; clicking it opens the note. Reminders that came due while the app was not running are shown as one notification next time, and stay listed at the top until you handle them.
+- Set, change or remove a reminder from any open plan, or add it to your calendar as an `.ics` file. An optional daily summary of today's plans is in Settings (off by default).
+
+## 0.2.68
+
+- Unsaved edit protection & offline startup: pressing `Esc`, clicking `×`, or stepping between notes in the detail modal now guards unsaved body/title/progress edits instead of silently discarding them; account & remote pricing initialization now runs in parallel without blocking initial UI interaction on offline or slow networks.
+- Cross-platform & VS Code Webview ergonomics: added `Ctrl+↵` shortcut badge on Windows/Linux, prioritized `Ctrl+F` / `⌘F` search focus, restored direct "Move back to inbox" in filed note details, fixed timeline card action overlap & modal background `inert` isolation, improved WCAG AA dark-mode contrast and rich-editor `aria-label`, added VS Code Webview `retainContextWhenHidden`, clipboard permissions/fallback, `asExternalUri` remote port forwarding, Windows `C:\Program Files\nodejs\node.exe` resolution, and prompt SQLite lock release when switching vaults on Windows.
+
+## 0.2.67
+
+- Filing card: the full original note text at the top of the filing suggestion card is now directly editable in-place, saving atomically on confirm and leaving the note untouched on cancel.
+- Quick-capture composer: integrated `pangu` CJK-Latin auto-spacing, fullwidth punctuation cleanup, `@tiptap/extension-typography` symbol polish, Chinese space-free list/to-do triggers (`1、`, `【】`, `【x】`, `-中文`), and live non-intrusive semantic capsules (`TODO`/lead cues, `P0`–`P3`, merged date-time chips, `#tags`, and bold list `Key：` prefixes).
+
+## 0.2.66
+
+- Mainland China edition now requires email verification sign-in before unlocking free full access (with zero payment or subscription prompts in the verification email and app UI); international subscription pricing ($29 / year with a 7-day free trial) remains unchanged.
 
 ## 0.2.65
 
-- Mainland China edition is now free to use with no sign-in or subscription required; international subscription pricing ($29 / year with a 7-day free trial) remains unchanged.
+- Mainland China edition switched to free regional pricing while keeping the $29 / year international subscription (with a 7-day free trial).
 
 ## 0.2.64
 

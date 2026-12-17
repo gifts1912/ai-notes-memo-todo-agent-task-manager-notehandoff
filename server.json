@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.zhiyuanv/noterecall",
-  "title": "AI Notes, Memo & Second Brain · NoteRecall",
-  "description": "AI notes and memo: quick capture, AI filing suggestions, cited answers from your own notes.",
-  "version": "0.2.65",
-  "websiteUrl": "https://zhiyuanv.com/noterecall.html",
+  "name": "com.zhiyuanv/notehandoff",
+  "title": "AI Notes & Agent Task Manager · NoteHandoff",
+  "description": "Local AI notes, memo & second brain: quick capture, Markdown/SQLite vault & cited Q&A over notes.",
+  "version": "0.2.110",
+  "websiteUrl": "https://zhiyuanv.com/notehandoff.html?from=mcp_registry",
   "icons": [
     {
       "src": "https://www.zhiyuanv.com/assets/icons/noterecall.png",
@@ -15,14 +15,14 @@
     }
   ],
   "repository": {
-    "url": "https://gitlab.com/zhiyuanv/NoteRecall",
-    "source": "gitlab"
+    "url": "https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff",
+    "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp",
-      "version": "0.2.65",
+      "identifier": "ai-notes-agent-task-manager-notehandoff-mcp",
+      "version": "0.2.110",
       "transport": {
         "type": "stdio"
       },
