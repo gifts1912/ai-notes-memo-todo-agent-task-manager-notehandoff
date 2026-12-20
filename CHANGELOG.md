@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.125
+
+- VS Code, Cursor and Antigravity: links in notes, the product page and addresses from the account panel now open in your system browser. Before, clicking them in the NoteHandoff panel or sidebar did nothing.
+- Copy buttons work in the DeepSeek Harness panel.
+- Paying by card outside mainland China: the form is no longer cut down to just its pay button, and where a host cannot show it, "Pay in your browser" appears at once.
+
 ## 0.2.124
 
 - Renaming or merging a type, place or tag no longer loses the old name. It is remembered, shown under the new one, and notes or agents that still use it end up in the right place. The words you wrote are not changed.
