@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.128 (2026-12-21)
+
+- Start right away without signing in: your first 150 local notes work immediately in VS Code, Cursor, Claude Code, DeepSeek Harness, MCP and the CLI. When that starter quota is reached in a plugin, NoteHandoff opens or downloads the standalone desktop app, which shares the exact same local vault with nothing to import or migrate.
+- Desktop app: a menu-bar / system-tray icon and the global `Alt+Space` shortcut (or `Cmd/Ctrl+Alt+N` when `Alt+Space` is taken) open a focused Quick-Capture HUD (`?quick=1`) over any app.
+- Desktop Cloud Starter AI: works out of the box before configuring your own model key, including 300 light filing/title/polish actions and 60 cited **Ask your notes** questions per month, with local API-key and token masking before snippets leave your computer.
+- Natural-language reminder pill and morning digest: typing a date or time in a draft (such as "tomorrow 15:00" or "周五下午三点") offers a one-click reminder chip; filing your first plan in the desktop app offers an optional `09:00` morning digest notification.
+- Progressive 3-layer agent task context: handing a to-do to Claude, DeepSeek Harness or Antigravity generates `.task-context.md` (compact `<= 850`-token task card, cited project decisions and note pointers) so the agent gets relevant background without bloating its prompt.
+- VS Code & Cursor: automatic 3-tier Node 22+ runtime resolution (`PATH`, embedded NoteHandoff Desktop runtime, or NVM / Volta / fnm / Homebrew) so the sidebar starts cleanly even when the system default Node is older.
+- MCP & agent conclusions: `/notehandoff-save` and `/notehandoff-brief` slash prompts, plus explicit milestone-conclusion capture guidance so agents only propose saving settled decisions rather than noisy progress chatter.
+- Mainland China free access under VPN or proxy: sticky Mainland verification via `+86` phone sign-in or direct Mainland network proof so turning on a proxy no longer interrupts Mainland free access.
+
 ## 0.2.126 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
