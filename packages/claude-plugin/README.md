@@ -1,18 +1,18 @@
 # AI Notes & Agent Task Manager · NoteHandoff
 
-AI Notes & Agent Task Manager for Developers · NoteHandoff: write it down, ask it back, hand it to an agent. Jot down ideas, plans and to-dos; AI files your notes and answers cite their source. To-dos can go to DeepSeek, Claude or Antigravity; notes stay local. Memos, to-do list, reading notes, knowledge base.
+Structured developer notes, engineering decision logs, living technical documents, and source-cited note Q&A guidelines for Claude. When you ask Claude to jot down ideas, record settled technical conclusions, revise open plans in place, or answer questions from existing Markdown notes, this skill provides NoteHandoff's discipline:
 
-Formerly NoteRecall. The notes folder and the command are renamed for you, and the old names keep working. The plugin ID is unchanged.
+- **Explicit User-Triggered Capture**: Distinguishes verbatim user memos from structured agent milestone summaries (conclusion first, trade-offs, figures, file paths, and open items).
+- **Living Document Revisions**: Merges settled decisions and updated figures directly into existing Markdown notes instead of appending contradictory appendices.
+- **Verbatim Source-Cited Answers**: Answers strictly from passages present in the user's notes with exact quotes and dates, separating user-authored notes from agent-written summaries.
 
-## Privacy & Local Processing
+## Privacy & What This Package Includes
 
-This package holds instructions only: no program, hooks or background code. The notes are kept by the NoteHandoff program, which runs on your computer and stores them in `~/NoteHandoff`.
+This is a declarative Markdown guidelines-only skill package (`packages/claude-plugin/`) with no scripts, hooks, MCP servers, or background code. It makes zero external network requests and sends no telemetry or usage data off-platform. Claude applies these guidelines directly within your conversation and Markdown files.
 
-If NoteHandoff is not installed yet, Claude asks you first. After you agree, it downloads the setup script from zhiyuanv.com, which installs the program from npm into `~/.noterecall` and, only when Node.js 22.13 or newer is missing, the official Node.js into the same folder. No administrator password is needed. You can also install the [desktop app](https://www.zhiyuanv.com/en/notehandoff.html#downloads) instead.
+The standalone NoteHandoff desktop workspace and multi-agent task handoff app is available separately:
 
-Saving and searching notes needs a NoteHandoff subscription with a 14-day free trial; reading, listing and exporting your notes is free.
-
-- **Product Guide & Interactive Workspace Setup**: https://zhiyuanv.com/notehandoff.html
-- **Homepage**: https://zhiyuanv.com/notehandoff.html
+- **Product Guide & Documentation**: https://zhiyuanv.com/notehandoff.html
+- **Source & Releases**: https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff
 - **Privacy Policy**: https://zhiyuanv.com/software.html#privacy
 - **Support**: mailto:contact@zhiyuanv.com
