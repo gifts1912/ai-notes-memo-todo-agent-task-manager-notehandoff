@@ -1,7 +1,7 @@
 {
   "name": "noterecall",
   "displayName": "AI Notes & Agent Task Manager · NoteHandoff",
-  "version": "0.2.110",
+  "version": "0.2.129",
   "description": "AI notes for developers: jot down ideas and to-dos, get AI filing suggestions and answers cited from your own notes, and hand tasks to Claude or Antigravity from the desktop app. Notes stay on your computer.",
   "author": {
     "name": "Zhiyuan Vision",

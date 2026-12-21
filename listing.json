@@ -4,8 +4,9 @@
   "displayNameShort": "AI Notes · NoteHandoff",
   "displayNameZh": "程序员AI笔记与Agent任务管理·NoteHandoff",
   "displayNameMiniZh": "笔记·NoteHandoff",
-  "description": "AI notes for developers: jot down ideas and to-dos, get AI filing suggestions and answers cited from your own notes, and hand tasks to Claude or Antigravity from the desktop app. Notes stay on your computer.",
-  "descriptionZh": "程序员AI笔记与Agent任务管理：随手记、AI 归类、问答标出处，桌面版可把待办直接交给 Claude、Antigravity 去做，笔记存在本机。",
+  "description": "AI Notes & Agent Task Manager for Developers · NoteHandoff: write it down, ask it back, hand it to an agent. Jot down ideas, plans and to-dos; AI files your notes and answers cite their source. To-dos can go to DeepSeek, Claude or Antigravity; notes stay local. Memos, to-do list, reading notes, knowledge base.",
+  "descriptionZh": "程序员AI笔记与Agent任务管理 · NoteHandoff：记下来，问得到，还能交给 Agent 去做。随手记下想法、方案和待办，AI 帮你归类整理笔记，笔记问答标明出处；待办还能交给 deepseek、Claude、Antigravity，笔记留在本机。备忘录、待办事项、读书笔记、个人知识库、笔记整理。",
+  "githubDescription": "AI notes & agent task manager for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness AI笔记与备忘录插件：程序员笔记、随手记、待办事项（todo）、读书笔记和个人知识库，AI 归类、问答标出处；quick capture, memo and second brain with cited answers.",
   "capabilities": [
     "Jot ideas, reading notes, lab notes and daily plans in one input box, with text and images saved as written",
     "After you submit, AI suggests a type, where to file, tags and a date; keep, edit or remove each one before filing, or leave it in the inbox",
@@ -78,16 +79,16 @@
     "obsidian",
     "idea-capture",
     "knowledge-management",
-    "rag",
+    "task-manager",
     "citations",
-    "timeline",
+    "ai-agent",
     "reading-notes",
     "local-first",
-    "sqlite",
+    "todo",
     "personal-knowledge-base",
     "productivity",
     "dsh-plugin",
-    "noterecall"
+    "deepseek-harness"
   ],
   "author": {
     "name": "Zhiyuan Vision",

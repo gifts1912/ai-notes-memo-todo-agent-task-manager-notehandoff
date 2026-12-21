@@ -1,0 +1,83 @@
+{
+  "name": "dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall",
+  "version": "0.2.129",
+  "description": "AI Notes & Agent Task Manager for Developers · NoteHandoff: write it down, ask it back, hand it to an agent. Jot down ideas, plans and to-dos; AI files your notes and answers cite their source. To-dos can go to DeepSeek, Claude or Antigravity; notes stay local. Memos, to-do list, reading notes, knowledge base.",
+  "homepage": "https://zhiyuanv.com/notehandoff.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "UNLICENSED",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "notes",
+    "ai notes",
+    "memo",
+    "second brain",
+    "quick capture",
+    "markdown",
+    "markdown notes",
+    "daily notes",
+    "journal",
+    "todo",
+    "pkm",
+    "personal knowledge base",
+    "zettelkasten",
+    "local notes",
+    "note taking",
+    "reading notes",
+    "ask your notes",
+    "memory",
+    "mcp",
+    "claude",
+    "cursor",
+    "obsidian",
+    "notebooklm",
+    "AI笔记",
+    "备忘录",
+    "随手记",
+    "个人知识库",
+    "第二大脑",
+    "读书笔记",
+    "noterecall"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "SKILL.md",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
