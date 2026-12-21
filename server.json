@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/notehandoff",
   "title": "AI Notes & Agent Task Manager · NoteHandoff",
   "description": "Local AI notes, memo & second brain: quick capture, Markdown/SQLite vault & cited Q&A over notes.",
-  "version": "0.2.128",
+  "version": "0.2.129",
   "websiteUrl": "https://zhiyuanv.com/notehandoff.html?from=mcp_registry",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "ai-notes-agent-task-manager-notehandoff-mcp",
-      "version": "0.2.128",
+      "version": "0.2.129",
       "transport": {
         "type": "stdio"
       },

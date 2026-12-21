@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.129 (2026-12-21)
+
+- First 150 notes with zero-config Cloud Starter AI: desktop users now get automatic AI filing, title/field suggestions, polish and cited **Ask your notes** Q&A right from note #1 before signing in, metered by device `install-id` and subnet anti-abuse and upgrading seamlessly to the 300 + 60 monthly quota after sign-in.
+- GFM AST plan task parsing (`mdast-util-gfm-task-list-item`): filing an agent summary or structured document as a **Plan** no longer splits descriptive bullets (`- **User**: …`, `- **Pain point**: …`) into fake sub-tasks while keeping real `- [ ]` checkboxes interactive.
+- Subject & project name preservation (`jstodotxt` + ICU `Intl.Segmenter`): filing short to-dos such as `TODO P0 NoteHandoff 优化` keeps the subject (`NoteHandoff 优化`) on timeline cards instead of stripping it down to a bare predicate (`优化`).
+- Card pencil & Living Document updates: clicking the pencil icon on a card now opens the note directly in **Edit** mode (with **File again** inside the editor preserving unsaved edits); agent revisions merge cleanly in place with a `jsdiff` visual `+`/`-` diff viewer, while progress updates render formatted Markdown, auto-collapse long entries and offer one-click **Merge into note**.
+- Resilient model requests (`p-retry` + `is-network-error`): automatic jittered exponential backoff recovers from stale idle Keep-Alive / VPN sockets and transient gateway errors, plus a one-click **Retry** button on the filing suggestion banner that preserves unsaved draft edits.
+
 ## 0.2.128 (2026-12-21)
 
 - Start right away without signing in: your first 150 local notes work immediately in VS Code, Cursor, Claude Code, DeepSeek Harness, MCP and the CLI. When that starter quota is reached in a plugin, NoteHandoff opens or downloads the standalone desktop app, which shares the exact same local vault with nothing to import or migrate.
