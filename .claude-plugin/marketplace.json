@@ -9,7 +9,7 @@
       "name": "noterecall",
       "source": "./packages/claude-plugin",
       "description": "AI notes for developers: jot down ideas and to-dos, get AI filing suggestions and answers cited from your own notes, and hand tasks to Claude or Antigravity from the desktop app. Notes stay on your computer.",
-      "version": "0.2.125",
+      "version": "0.2.126",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com",

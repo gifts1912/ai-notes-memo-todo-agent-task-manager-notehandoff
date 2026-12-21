@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.126 (2026-12-20)
+
+- Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
+- VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
+- An account that already has Pro is no longer handed an unpaid order.
+
 ## 0.2.125
 
 - VS Code, Cursor and Antigravity: links in notes, the product page and addresses from the account panel now open in your system browser. Before, clicking them in the NoteHandoff panel or sidebar did nothing.
