@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.141 (2026-12-22)
+
+- On Windows, the desktop app can add the NoteHandoff extension to VS Code by itself: it finds a VS Code installed for all users, and VS Code's own command no longer fails to start.
+
 ## 0.2.140 (2026-12-22)
 
 - **Unified title + body editing inside Edit original**: Note detail reading mode now stays pure and clean (no permanent `+ Add title / AI title` strip on untitled notes). Clicking **Edit original** (or clicking an existing note title directly) opens a unified editor card containing the borderless H1 title input, **AI title**, and the note body editor together with a single **Save / Cancel** footer.
