@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.2.133 (2026-12-22)
+
+- Signing in now lasts on computers where the plugin cannot write to the home folder, such as inside a sandbox: Pro no longer shows as locked again after you paid or signed in.
+
+## 0.2.132 (2026-12-22)
+
+- NoteHandoff is **free everywhere**: the first 150 notes need no sign-in, and signing in with an email code removes the limit. There is nothing to pay. Existing yearly subscriptions run to the end of their period.
+- The built-in free AI now works in **every plugin**, not only the desktop app, so filing suggestions and questions work right after installing. A reminder to connect your own model appears only when the monthly allowance is nearly used up, and can be closed.
+- The first-run setup steps are replaced by a **short introduction** in three scenes: capture it, ask it, hand it off. Skip it at any time, or play it again from Settings → General.
+
+## 0.2.131 (2026-12-22)
+
+- Notes open as a **full page** in the main area instead of a dialog. The sidebar stays usable, and going back returns you to the same place in the list. A button at the top right switches to a small window, and the choice is remembered.
+- The bar with back, edit, previous and next stays in view while you read, and shows the title once it has scrolled away.
+- Long notes get an **outline** on the right that marks the section you are reading. Text is slightly larger in a narrower column, while tables and diagrams can be wider.
+- **Focus** hides the sidebar while you read; Esc brings it back.
+- Date, filing and "changed by" share one line. When an agent changed the heading of the text, one click uses it as the note's title.
+
+## 0.2.130 (2026-12-21)
+
+- Saving a note shows the filing card right away. The model's suggestion fills in when it arrives, and anything you already changed on the card stays as you left it.
+- When the model service cannot be reached, the wait is shorter and the message says you can retry.
+- The **Experiment** type is now **Project**: plans, reference material, progress, decisions and experiments of a project. Existing notes move over, and the old name is still recognised.
+- The **File** button on inbox cards no longer sits under the edit and delete icons, and cards no longer carry a "Table" badge.
+
 ## 0.2.129 (2026-12-21)
 
 - First 150 notes with zero-config Cloud Starter AI: desktop users now get automatic AI filing, title/field suggestions, polish and cited **Ask your notes** Q&A right from note #1 before signing in, metered by device `install-id` and subnet anti-abuse and upgrading seamlessly to the 300 + 60 monthly quota after sign-in.

@@ -8,9 +8,9 @@ Formerly NoteRecall: your notes carry over, and `/noterecall` keeps working.
 - **Sidebar**: the NoteHandoff page in the right sidebar: one input box, filing suggestions you confirm, a timeline, and "Ask your notes" with every sentence linked to the note it came from.
 - `/notehandoff note=<text>` saves a note, `/notehandoff q=<words>` searches, `/notehandoff` shows what is in the inbox.
 
-Notes stay on this computer in `~/NoteHandoff` (a local database you can export as Markdown). The plugin itself sends nothing anywhere. Notes the agent reads are tool output seen by the model you use in Harness; filing suggestions, polish and written answers inside the NoteHandoff page use the model endpoint you configure there.
+Notes stay on this computer in `~/NoteHandoff` (a local database you can export as Markdown). The plugin itself sends nothing anywhere. Notes the agent reads are tool output seen by the model you use in Harness; filing suggestions, polish and written answers inside the NoteHandoff page go through the built-in free AI (a cloud service; passwords and keys are hidden on your computer first), or your own model once you connect one.
 
-Free with verified email sign-in in mainland China; outside mainland China, an annual subscription at $19.9 / year (about $1.66 / month — less than 1/5 of typical cloud AI notes, with direct official model API connection and zero middleman markup). New subscribers get a 14-day free trial after signing in and entering a card; nothing is charged before it ends, and you can cancel any time. Without a subscription your notes can still be listed, read and exported; saving and searching need it.
+NoteHandoff is free. You can save your first 150 notes without signing in; signing in with an email code (no card) removes the limit. AI is built in with a free monthly allowance, so filing suggestions and questions work right after installing; you can connect your own model later for no limit.
 
 https://zhiyuanv.com/notehandoff.html?from=dsh_readme
 
