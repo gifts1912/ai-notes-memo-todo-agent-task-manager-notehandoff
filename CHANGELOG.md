@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.136 (2026-12-22)
+
+- **File again** and **Move back to inbox** in a note's filing row are now distinct, right-aligned buttons with separate icons (sliders vs. return-to-inbox arrow) instead of blending into the metadata row as muted text, and the duplicate **File again** button inside the standard edit toolbar is hidden.
+- Visual polish across pages: cleaner **Set reminder** pill with a bell icon, document icon on **Show original**, tighter checklist spacing, calmer **Today** banner and **Organize** grouped card rows, stronger segmented control contrast, taller balanced **Ask** panes, a single-row horizontally scrollable nav bar and aligned search toolbar on narrow windows, and tighter bottom-left account bar spacing.
+- The slash command menu no longer pops up when opening or focusing an existing note that contains a `/` (such as `A/B`), and closes immediately when closing the note, exiting edit mode, losing focus, or switching views.
+
+## 0.2.135 (2026-12-22)
+
+- When the built-in AI could not be reached at startup, the app said no model was set up and sent you to enter an API key. It now keeps the built-in AI, connects again on the next use, and says it is a network problem.
+- When the free use without an account is running low or used up, you are asked to sign in, which stays free, before anything about your own model. An expired sign-in no longer turns the built-in AI off.
+
+## 0.2.134 (2026-12-22)
+
+- Linux: the app opens again on systems without a tray icon library. The AppImage, flatpak and snap quit right after starting there, since 0.2.128.
+- The built-in free AI recognises your account where the home folder cannot be written, such as inside a sandboxed agent. It used to count you as signed out there.
+
 ## 0.2.133 (2026-12-22)
 
 - Signing in now lasts on computers where the plugin cannot write to the home folder, such as inside a sandbox: Pro no longer shows as locked again after you paid or signed in.
