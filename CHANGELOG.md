@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.137 (2026-12-22)
+
+- **Unified plan action bar & completed-task agent sessions**: **Hand to agent** and **Set reminder** in a plan's header now sit together on a single aligned toolbar row with matching pill controls instead of two stacked full-width rows, and active reminder actions (**Change time**, **Add to Calendar**, **Clear reminder**) use clean secondary pills. Completed plans and checklist items that were handled by an agent retain their **agent icon** across timeline cards, Today's Plan, and note detail so you can click back in at any time to review the conversation history or continue chatting with the agent.
+- **Borderless inline H1 title editing & AI title generation**: Untitled long notes now show a quiet ghost heading bar instead of a loud permanent pill, editing a note's title edits in place at full H1 heading scale without a heavy form box, and **AI title** in the filing card sits inline inside the title field.
+- **Cross-page layout & rendering polish**: Top toolbar buttons in note detail wrap cleanly without overlapping when the agent dock is open or on narrow windows, active agent/reminder banners appear at the top of **Ask** at full split-pane width, the filing card keeps breathing room above **Inbox** / **Today** list headers, `[!NOTE]` / `[!TIP]` / `[!WARNING]` Markdown alerts render cleanly without leaking bracket tags, and **Settings → Model** aligns model controls onto a single right-hand column.
+
 ## 0.2.136 (2026-12-22)
 
 - **File again** and **Move back to inbox** in a note's filing row are now distinct, right-aligned buttons with separate icons (sliders vs. return-to-inbox arrow) instead of blending into the metadata row as muted text, and the duplicate **File again** button inside the standard edit toolbar is hidden.
