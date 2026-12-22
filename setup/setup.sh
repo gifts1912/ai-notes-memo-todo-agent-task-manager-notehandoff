@@ -74,3 +74,7 @@ npm exec --yes --registry=https://registry.npmjs.org --package="$PACKAGE" -- not
 say ""
 say "Done. Restart your agent, then say: note this down: ..."
 say "To see your notes: $HOME_DIR/bin/notehandoff open"
+# only when this version can do it, this computer has a screen, and the app is not there yet
+case "$("$HOME_DIR/bin/notehandoff" desktop --json 2>/dev/null || true)" in
+  *'"installed":false,"canInstall":true'*) say "To add the desktop app: $HOME_DIR/bin/notehandoff desktop install" ;;
+esac

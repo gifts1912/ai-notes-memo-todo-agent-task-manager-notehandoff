@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.140 (2026-12-22)
+
+- **Unified title + body editing inside Edit original**: Note detail reading mode now stays pure and clean (no permanent `+ Add title / AI title` strip on untitled notes). Clicking **Edit original** (or clicking an existing note title directly) opens a unified editor card containing the borderless H1 title input, **AI title**, and the note body editor together with a single **Save / Cancel** footer.
+- **Fixed silent no-op when clicking AI title on existing notes**: Historical notes created before `0.2.132` (and notes saved via MCP/CLI) are now recognised during the free 150-note starter experience instead of returning a `402` that failed silently without opening a modal or toast, and mixed Chinese + English list notes (such as plugin/tool rollouts) pass title grounding reliably with automatic extractive retry and clear error feedback.
+
+## 0.2.139 (2026-12-22)
+
+- On a Windows computer without Microsoft's WebView2, installing the desktop app from the plugin now says what it is waiting for, and trying again while WebView2 is still being set up waits for it instead of failing.
+
+## 0.2.138 (2026-12-22)
+
+- **The desktop app connects your agents by itself.** On first open, and whenever you return to it after installing another agent, it installs the NoteHandoff plugin or connection for each agent found on this computer (Codex, Claude Code, Cursor, Antigravity, WorkBuddy, DeepSeek Harness, and now VS Code), then says which ones were connected. An agent you disconnect or remove yourself is not connected again. The store versions keep the button in **Settings**.
+- **Install the desktop app from the plugin in one click.** The plugin's page, the VS Code extension and the `noterecall desktop install` command download the app, check its signature, install it and open it; an interrupted download continues where it stopped. Where this is not possible, such as over SSH or in a container, the button still opens the download page. Nothing is downloaded until you click or agree.
+- The plugin now mentions the desktop app the first time you open it, not after three notes; dismissing it keeps it away until much later.
+- After an update, the VS Code extension refreshes the connections of your other agents again, and connections that pointed at a Node.js that was not there are repaired.
+- In narrow side panels the desktop app button no longer leaves a tall empty area above your notes.
+
 ## 0.2.137 (2026-12-22)
 
 - **Unified plan action bar & completed-task agent sessions**: **Hand to agent** and **Set reminder** in a plan's header now sit together on a single aligned toolbar row with matching pill controls instead of two stacked full-width rows, and active reminder actions (**Change time**, **Add to Calendar**, **Clear reminder**) use clean secondary pills. Completed plans and checklist items that were handled by an agent retain their **agent icon** across timeline cards, Today's Plan, and note detail so you can click back in at any time to review the conversation history or continue chatting with the agent.

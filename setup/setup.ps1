@@ -80,3 +80,6 @@ $bin = Join-Path $homeDir "bin"
 Write-Host ""
 Write-Host "Done. Restart your agent, then say: note this down: ..."
 Write-Host "To see your notes: $bin\notehandoff.cmd open"
+# only when this version can do it, this computer has a screen, and the app is not there yet
+$desktop = & "$bin\notehandoff.cmd" desktop --json 2>$null
+if ("$desktop" -like '*"installed":false,"canInstall":true*') { Write-Host "To add the desktop app: $bin\notehandoff.cmd desktop install" }
