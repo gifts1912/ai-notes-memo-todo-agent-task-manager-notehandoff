@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.2.151 (2026-12-23)
+
+- **Plans have a real status.** Choose Not started, In progress, Blocked, Done or Canceled for a whole plan, not only for the items in it. The box shows the current status, and saving needs no text. A canceled plan stops reminding you and is never overdue.
+- **Create your own statuses**, such as “Waiting for review”: pick **New status…** in the status box and say which built-in one it counts as, so overdue dates and progress stay right. **Tidy your statuses…** renames or deletes them; notes follow.
+- The status shows on the plan's card and next to its type on the note page, where a click changes it. Every change can be undone.
+
+## 0.2.150 (2026-12-23)
+
+- **Calmer lists.** Edit and Delete appear when you point at a note or move to it with the keyboard; the agent button and **File** line up at the right edge of every row. An overdue plan is marked on its date only, no longer with a coloured frame that broke up grouped rows.
+- **Right-click a note** to open, edit, complete, file or delete it. Arrow keys, Enter and Esc work in the menu; text boxes, selected text, links and images keep the system menu.
+- **Send feedback stays in view.** The entry is pinned above your account at the bottom left and no longer scrolls away under a long list of places and tags.
+- **Ask your notes** starts with one box and three questions you can click and change, instead of two empty panels. The sources panel appears once an answer cites something.
+- **Note page:** a long title no longer pushes the buttons onto a second line, the first line of a checklist reads as its title, reminder and filing buttons share one quiet row, and small tables line up with the text.
+- **Filing card:** the main button is on the right like in every other dialog, and a date you picked yourself looks selected. Tidying places, types and tags reads as a list; the fields show when you point at a row.
+- Empty pages say only what fits that page. In narrow windows the navigation row is one line high again. Fixed: closing something with Esc in full screen also left full screen.
+
+## 0.2.149 (2026-12-23)
+
+- **One button to log progress.** The state now sits next to what the update is about, and there is a single **Log progress** button (⌘Enter) in place of "Log & complete" and "Log progress". Pick In progress, Blocked or Done for the selected items, or Done for the whole plan; it still works without writing anything. The list leaves out the state an item already has.
+- **Send feedback from the home page.** The entry moved out of Settings to the bottom of the sidebar, visible on every page, and shows when a reply is waiting. In narrow windows it sits next to the settings gear.
+- **Fewer duplicate buttons.** Tidying tags, places and types shows **Rename** only after you change a name and **Merge** only after you pick where to; "File again" no longer appears twice while editing a long note; adding a link has one **Add** button (Shift+Enter adds and keeps the row open). Items of the note no longer carry an × in the progress box: click to select, click again to clear.
+
+## 0.2.148 (2026-12-23)
+
+- **Choose Claude's model when you hand over a to-do.** The dialog lists the models your Claude Code offers, with your last choice selected. Claude's own interface opens on that model; it applies to this conversation only, and you can still switch there.
+- Fixed: without signing in, **Start** failed with "That didn't work" although NoteHandoff is free to use. Handing over, replying and reopening now work within the free notes, like everything else.
+- **Change what the model picked in one click.** On the filing card the type, places and tags are ready to edit, also when automatic filing is on; there is no "change" link to press first. Click a place or tag to swap it: your existing names open below, typing narrows them, and **Create "…"** adds a new one. The × removes it. Arrow keys, Enter and Esc work throughout, and the same list serves notes split into several.
+
 ## 0.2.147 (2026-12-23)
 
 - **A clearer line about what NoteHandoff does**, in all 11 languages: "You jot it down. AI sorts it and gets it done." It replaces "Jot it down. Stay in your flow." on the home page, in the product tour, in the DeepSeek Harness bar and in the store descriptions.
