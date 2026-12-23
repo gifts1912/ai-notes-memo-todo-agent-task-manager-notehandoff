@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.zhiyuanv/notehandoff",
   "title": "AI Notes & To-Do for Focus · NoteHandoff",
-  "description": "Local AI notes, memo & second brain: quick capture, Markdown/SQLite vault & cited Q&A over notes.",
-  "version": "0.2.151",
+  "description": "Local AI notes & to-do: quick capture, cited Q&A, 1-line AI chat conclusion docs & Markdown vault.",
+  "version": "0.2.153",
   "websiteUrl": "https://zhiyuanv.com/notehandoff.html?from=mcp_registry",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "ai-notes-agent-task-manager-notehandoff-mcp",
-      "version": "0.2.151",
+      "version": "0.2.153",
       "transport": {
         "type": "stdio"
       },

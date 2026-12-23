@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.153 (2026-12-23)
+
+- **Distill AI chat conclusions in one sentence** added as Pillar 03 in the built-in product tour (all 11 languages, ahead of handing tasks to coding agents), and highlighted across all plugin manifests, VS Code/Open VSX localized listings, DeepSeek Harness & public repository READMEs, Linux desktop metadata, and Mac/Windows store descriptions.
+
+## 0.2.152 (2026-12-23)
+
+- **Progress sits under the item it is about.** In a note with several items, each one shows its own updates right below it, and **Add update** opens the box in that spot. You no longer pick a target at the bottom of the page, and nothing is listed twice.
+- Each item keeps its two latest updates in view and folds the earlier ones. Status changes take one line.
+- The bottom of the page is only for updates on the whole note. A phrase you select in an item is logged under that item.
+- The status is now next to the buttons in the update box, after the text. Set reminder, Refile and Hand to agent share one row under the note's details.
+
 ## 0.2.151 (2026-12-23)
 
 - **Plans have a real status.** Choose Not started, In progress, Blocked, Done or Canceled for a whole plan, not only for the items in it. The box shows the current status, and saving needs no text. A canceled plan stops reminding you and is never overdue.

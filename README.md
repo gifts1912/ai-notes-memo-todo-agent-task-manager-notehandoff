@@ -2,7 +2,7 @@
   <img src="assets/icon.png" alt="NoteHandoff Icon" width="88" height="88" />
   <h1>AI Notes &amp; To-Do for Focus · NoteHandoff</h1>
   <p><strong>You jot it down. AI sorts it and gets it done.</strong><br/><sub>Formerly NoteRecall. Your notes folder is renamed for you, and the old <code>noterecall</code> command keeps working.</sub></p>
-  <p><strong>One capture box for thoughts, plans, reading highlights, lab logs &amp; IDE agent decisions.<br/>Confirm before filing — your raw wording is never rewritten. Ask your local notes with character-verified quotes &amp; save dates.</strong></p>
+  <p><strong>One capture box for thoughts, plans, reading highlights, lab logs &amp; settled AI chat conclusions.<br/>Distill long AI discussions into clean editable docs in one sentence. Confirm before filing &amp; ask notes with character-verified quotes.</strong></p>
 
   <p>
     <a href="https://www.zhiyuanv.com/en/notehandoff.html?from=github_readme"><strong>🌐 English</strong></a> ·
@@ -82,13 +82,13 @@ Prompt-only RAG over personal notes fails the moment you ask about a metric you 
 
 ---
 
-### 2. Coding Agent Direct Write (`note_add`) — Save IDE Design Decisions Straight Into Inbox
-`1-Sentence Save from IDE Chat` · `Lands in Inbox First (Never Auto-Filed Behind Your Back)` · `Clear Agent Origin Label` · `1-Click Timeline Filing`
+### 2. One-Sentence AI Conclusion Distillation (`note_add`) — Turn Long AI Discussions Into Editable Plan Docs
+`1-Sentence Save from DeepSeek Harness & IDE Chat` · `Structured Conclusion Doc` · `Secondary Editing & Refinement` · `Confirm-Before-Filing`
 
-Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex, or Google Antigravity** usually vanish inside closed chat transcripts. NoteHandoff ships a local `stdio` MCP server so your coding agent works directly with your personal second brain:
-- **Explicit & Non-Intrusive**: Tell your IDE agent *"Save a concise summary of this design decision into NoteHandoff"*. Notes are written only when you ask via `note_add`.
-- **Inbox Quarantine + Origin Provenance**: Agent-written notes land in **Inbox** first and are clearly labeled with their source (e.g., `Claude Code`), so an AI agent can never silently pollute or overwrite your organized project folders.
-- **One-Click Review & Timeline Merge**: Open Inbox, review AI-suggested tags and project placement, and merge the decision into your project timeline in a single click.
+Hard-won plans and conclusions discussed at length with AI inside **DeepSeek Harness, Claude Code, Cursor, VS Code, Codex, or Google Antigravity** are tedious and error-prone to write up manually—and usually vanish inside closed chat transcripts. NoteHandoff turns one sentence into a clean, permanent document:
+- **Zero Manual Write-Up Tax**: Simply tell your AI *"Write a concise summary of what we concluded above into NoteHandoff"*. The agent distills the settled plan, trade-offs, key metrics, and open items into a well-organized document via `note_add` (only when you ask—never silently).
+- **Inbox Quarantine + Origin Provenance**: Agent-written conclusion docs land in **Inbox** first with a clear source badge (e.g., `DeepSeek Harness`, `Claude Code`), so an AI agent never silently overwrites your organized folders.
+- **Open, Edit & Archive**: Open the distilled document directly in NoteHandoff to review, manually edit or polish any section, and archive it to your project timeline in one click.
 
 ![Feature 2 Walkthrough — IDE Coding Agent Direct Write to Inbox & Timeline (26s Narrated English)](assets/video-5-agent-write-en.mp4)
 
@@ -184,21 +184,21 @@ npx -y notehandoff-mcp@latest install --hosts cursor,claude-code,codex
    - 只基于你本机 `~/NoteHandoff` 记过的原文与后续进展作答：本机混合检索 0 命中时直接诚实返回「未找到相关记录」（绝不调用大模型拿通用常识瞎编）；每一句回答强制携带 `[#记录编号 · 录入日期]` 角标并在程序层**逐字核对原文子串**，悬停角标即可高亮 11 月基线与 12 月压测记录并点开 PDF/CSV 附件。
    ![场景一：问笔记零幻觉溯源实机演示](assets/video-1-ask-notes-zh.mp4)
 
-2. **场景二 · 计划管理：多条待办单框识别，单条进展原位跟进（24 秒实录）**
+2. **场景二 · 一句话沉淀 AI 讨论结论：长对话敲定的方案，瞬间变成清晰可改的文档（24 秒实录）**
+   - 与 AI 讨论很久才确定的技术方案或结论，以前靠人手写不仅耗时、好遗漏，还容易表述不清；现在只需在 **DeepSeek Harness、Claude Code、Cursor、VS Code** 对话框输入一句「将上面讨论结论简明扼要地定入 NoteHandoff 中」，AI 即可整理好完整、逻辑清晰的方案文档写入收件箱并标注来源，打开 NoteHandoff 文档即可人工修改、二次加工并确认归档。
+   ![场景二：智能体一句话沉淀讨论结论与文档归档实机演示](assets/video-5-agent-write-zh.mp4)
+
+3. **场景三 · 计划管理：多条待办单框识别，单条进展原位跟进（24 秒实录）**
    - 在同一个输入框一次写多条 TODO，无需填表：AI 自动提取「计划 · P0 优先级 · 今天 · 所属项目」供确认归档；昨日未完成项自动顺延至「今日计划」，悬停任意单条即可挂上带时间戳的 `Done` 进展，**100% 不改动原计划文本**。
-   ![场景二：计划管理与单条待办进展实机演示](assets/video-2-plan-management-zh.mp4)
+   ![场景三：计划管理与单条待办进展实机演示](assets/video-2-plan-management-zh.mp4)
 
-3. **场景三 · 想法流沉淀：免建文件夹，纵向回溯跨月思考脉络（21 秒实录）**
+4. **场景四 · 想法流沉淀：免建文件夹，纵向回溯跨月思考脉络（21 秒实录）**
    - 灵感随手记入单框，AI 自动判断「想法」类型、提炼简明标题并关联对应项目目录；点开左侧项目即可按时间轴纵向回看从早期技术选型到最新优化的完整演进脉络。
-   ![场景三：想法流沉淀与项目时间轴实机演示](assets/video-3-idea-stream-zh.mp4)
+   ![场景四：想法流沉淀与项目时间轴实机演示](assets/video-3-idea-stream-zh.mp4)
 
-4. **场景四 · 读书笔记：同书跨天自动聚拢，跨书精华一键对照（24 秒实录）**
+5. **场景五 · 读书笔记：同书跨天自动聚拢，跨书精华一键对照（24 秒实录）**
    - 穿插阅读多本书时，AI 自动按书名精准分流至《设计数据密集型应用》《纳瓦尔宝典》等二级书目并提取出处、作者与要点；同书跨周新笔记自动聚拢到同一页，点父目录「读书」即可跨书对比。
-   ![场景四：读书笔记自动分书聚拢实机演示](assets/video-4-reading-notes-zh.mp4)
-
-5. **场景五 · 编程智能体直写：在 Claude Code / Cursor 一句话把方案存入收件箱（24 秒实录）**
-   - 在 IDE 智能体敲定架构方案后无需手动复制粘贴：说一句即可通过本地 `stdio` MCP（`note_add`）写入 NoteHandoff **收件箱**并清晰标注 `Claude Code 整理`（绝不越权擅自乱归档），人工核对 AI 建议后一键并入项目时间线。
-   ![场景五：编程智能体直写收件箱与确认归档实机演示](assets/video-5-agent-write-zh.mp4)
+   ![场景五：读书笔记自动分书聚拢实机演示](assets/video-4-reading-notes-zh.mp4)
 
 6. **场景六 · 标签跨目录汇总：新标签随打随建，横切聚拢跨项目与书籍积累（27 秒实录）**
    - 归档位置负责纵向按项目/书名整理，`#标签` 负责横向穿透：随手新建 `#端侧推理` 等专题标签并补充到历史实验记录后，散落在读书笔记、评测报告与项目计划里的相关积累即刻汇成完整专题时间线。
@@ -221,7 +221,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
 
 <details>
-<summary>All 31 plugins · 全部 31 个插件</summary>
+<summary>All 32 plugins · 全部 32 个插件</summary>
 
 - **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
 - **[Visual Data Pipeline & DAG Workflow · WireDag](https://github.com/gifts1912/WireDag)** — 可视化工作流与数据管道增量重跑 · WireDag
@@ -248,6 +248,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[API Contract Drift & OpenAPI Mock · PactPulse](https://github.com/gifts1912/PactPulse)** — 接口调试与前后端联调 · PactPulse
 - **[AI Refactor & Regression Guard · KeepFix](https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix)** — AI代码重构防回归与Bug修复保护 · KeepFix
 - **[Software Copyright & Source Code · CopyReg](https://github.com/gifts1912/software-copyright-ruanzhu-copyreg)** — 软著申请材料与软著源代码整理 · CopyReg
+- **[Figma to Code & Design QA · MockMend](https://github.com/gifts1912/figma-to-code-design-qa-mockmend)** — 设计稿还原度检查与Figma转代码 · MockMend
 
 </details>
 <!-- related-plugins:end -->
