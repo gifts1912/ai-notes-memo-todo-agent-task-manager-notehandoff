@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.2.147 (2026-12-23)
+
+- **A clearer line about what NoteHandoff does**, in all 11 languages: "You jot it down. AI sorts it and gets it done." It replaces "Jot it down. Stay in your flow." on the home page, in the product tour, in the DeepSeek Harness bar and in the store descriptions.
+
+## 0.2.146 (2026-12-23)
+
+- **Plans on the home page read as checklists.** Each to-do has its own row with its circle, its state and its time; a note that starts with one TODO and lists its steps shows the steps too. Finished rows fold first, and **Show n more** opens the rest in place.
+- A longer progress note sits under the to-do it is about. Dates this year leave out the year, and the card's buttons lost their frame.
+
+## 0.2.145 (2026-12-23)
+
+- **Change an item's state without writing anything.** In the progress box, choose "Set to in progress" (or blocked, or done) and press **Log progress**; "Log & complete" also works with an empty box. Several selected items change together, and the message at the bottom offers **Undo**.
+
+## 0.2.144 (2026-12-22)
+
+- **Numbering continues in every text box**, not only the note editor: the original text and long fields on the filing card, new and edited progress updates, messages and instructions to an agent, comments on a selection, Markdown source mode, and quotes, callouts, toggles, synced blocks and columns inside a note. Enter after `1.text` starts `2.`, later numbers shift when you insert a line, and Enter on an empty number ends the list. Text boxes that send to an agent only add the next number and leave your words as typed; there the new line is Shift+Enter, as before. In the other boxes Shift+Enter is a plain new line.
+
+## 0.2.143 (2026-12-22)
+
+- **Numbered lists start however you type them.** A line that begins with a number becomes a list item with or without a space after it: `1. text`, `1.text`, `1、text`, `1。text`, `1）text`, full-width digits, and text committed by a Chinese or Japanese input method. Pressing Enter after just `1.`, or at the end of a line such as `1.Fix it`, also starts the list. It works on a line made with Shift+Enter too. Decimals and versions (`1.5`, `1.x`) and pasted text stay as they are, and undo brings back what you typed.
+
 ## 0.2.142 (2026-12-22)
 
 - **New name: AI Notes & To-Do for Focus · NoteHandoff**, with a new line on the home page and in the product tour: "Jot it down. Stay in your flow." It is for anyone who writes, studies, researches or works at a computer, not only developers. Your notes, commands and settings stay as they are.

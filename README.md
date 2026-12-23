@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/icon.png" alt="NoteHandoff Icon" width="88" height="88" />
   <h1>AI Notes &amp; To-Do for Focus · NoteHandoff</h1>
-  <p><strong>Jot it down. Stay in your flow.</strong><br/><sub>Formerly NoteRecall. Your notes folder is renamed for you, and the old <code>noterecall</code> command keeps working.</sub></p>
+  <p><strong>You jot it down. AI sorts it and gets it done.</strong><br/><sub>Formerly NoteRecall. Your notes folder is renamed for you, and the old <code>noterecall</code> command keeps working.</sub></p>
   <p><strong>One capture box for thoughts, plans, reading highlights, lab logs &amp; IDE agent decisions.<br/>Confirm before filing — your raw wording is never rewritten. Ask your local notes with character-verified quotes &amp; save dates.</strong></p>
 
   <p>
