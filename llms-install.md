@@ -1,6 +1,6 @@
-# AI Notes & Agent Task Manager · NoteHandoff
+# AI Notes & To-Do for Focus · NoteHandoff
 
-AI Notes & Agent Task Manager for Developers · NoteHandoff: write it down, ask it back, hand it to an agent. Jot down ideas, plans and to-dos; AI files your notes and answers cite their source. To-dos can go to DeepSeek, Claude or Antigravity; notes stay local. Memos, to-do list, reading notes, knowledge base.
+AI Notes & To-Do for Focus · NoteHandoff: jot it down, get back to work. Catch ideas and to-dos mid-task and let AI sort them; ask your notes and every answer cites its source. Hand to-dos to DeepSeek, Claude or Antigravity; notes stay local. Memo, to-do list, reading notes, lab notes, knowledge base.
 
 ## MCP configuration
 

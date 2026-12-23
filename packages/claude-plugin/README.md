@@ -1,4 +1,4 @@
-# AI Notes & Agent Task Manager · NoteHandoff
+# AI Notes & To-Do for Focus · NoteHandoff
 
 Structured developer notes, engineering decision logs, living technical documents, and source-cited note Q&A guidelines for Claude. When you ask Claude to jot down ideas, record settled technical conclusions, revise open plans in place, or answer questions from existing Markdown notes, this skill provides NoteHandoff's discipline:
 

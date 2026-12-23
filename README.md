@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/icon.png" alt="NoteHandoff Icon" width="88" height="88" />
-  <h1>AI Notes &amp; Agent Task Manager · NoteHandoff</h1>
-  <p><strong>Capture it. Ask it. Hand it off to your agent.</strong><br/><sub>Formerly NoteRecall. Your notes folder is renamed for you, and the old <code>noterecall</code> command keeps working.</sub></p>
+  <h1>AI Notes &amp; To-Do for Focus · NoteHandoff</h1>
+  <p><strong>Jot it down. Stay in your flow.</strong><br/><sub>Formerly NoteRecall. Your notes folder is renamed for you, and the old <code>noterecall</code> command keeps working.</sub></p>
   <p><strong>One capture box for thoughts, plans, reading highlights, lab logs &amp; IDE agent decisions.<br/>Confirm before filing — your raw wording is never rewritten. Ask your local notes with character-verified quotes &amp; save dates.</strong></p>
 
   <p>
@@ -27,7 +27,7 @@
   <p>
     <a href="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall"><img src="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/badges/score.svg" alt="gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall MCP server" /></a>
   </p>
-  <p><sub>If NoteHandoff saves you time, a ⭐ on this repository helps other developers find it in GitHub search and the DeepSeek Harness plugin markets.</sub></p>
+  <p><sub>If NoteHandoff saves you time, a ⭐ on this repository helps other people find it in GitHub search and the DeepSeek Harness plugin markets.</sub></p>
 </div>
 
 ---
@@ -166,7 +166,7 @@ npx -y notehandoff-mcp@latest install --hosts cursor,claude-code,codex
 
 ---
 
-## 🇨🇳 中文产品详情与 6 大核心场景真机演示 · 程序员AI笔记与Agent任务管理 · NoteHandoff
+## 🇨🇳 中文产品详情与 6 大核心场景真机演示 · 不打断思路的AI笔记与待办 · NoteHandoff
 
 <p>
   <a href="https://www.zhiyuanv.com/notehandoff.html?lang=zh"><strong>🌐 中文官网产品页（10 秒免安装在线体验 + 三端高速下载）</strong></a> ·

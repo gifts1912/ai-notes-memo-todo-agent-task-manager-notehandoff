@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.142 (2026-12-22)
+
+- **New name: AI Notes & To-Do for Focus · NoteHandoff**, with a new line on the home page and in the product tour: "Jot it down. Stay in your flow." It is for anyone who writes, studies, researches or works at a computer, not only developers. Your notes, commands and settings stay as they are.
+- The DeepSeek Harness guide now says plainly that NoteHandoff is free.
+
 ## 0.2.141 (2026-12-22)
 
 - On Windows, the desktop app can add the NoteHandoff extension to VS Code by itself: it finds a VS Code installed for all users, and VS Code's own command no longer fails to start.

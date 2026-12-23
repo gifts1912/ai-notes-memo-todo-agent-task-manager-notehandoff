@@ -1,6 +1,6 @@
-# AI Notes & Agent Task Manager · NoteHandoff (`dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall`)
+# AI Notes & To-Do for Focus · NoteHandoff (`dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall`)
 
-Jot notes from a DeepSeek Harness session and get them back later: the agent saves what you tell it to remember, and answers "what did I write about X" from your own notes, with the date of each note.
+Something comes up while you are writing, reading or running an experiment? Say it once in your DeepSeek Harness session and carry on: the agent saves what you tell it to remember, and answers "what did I write about X" from your own notes, with the date of each note.
 
 Formerly NoteRecall: your notes carry over, and `/noterecall` keeps working.
 
