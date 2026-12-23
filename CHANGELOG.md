@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.155 (2026-12-23)
+
+- **Today's Plan now shares the vertical timeline rail.** Today's to-do, overdue and completed sections sit along a continuous vertical rail with colour-coded milestone beacons, left-hand `HH:MM` / `MM-DD` timestamps and micro-connectors aligned with every other timeline view.
+- **Visual and interaction polish across every page and dialog.** Cleaner sidebar pills and `⌘F` / `⌘↵` keycap badges, a single-column centered **Ask your notes** stage until citations appear, paragraph handles in document mode that stay quiet until you point at a block, rounded icon tiles in the `/` menu, a frosted right-click note menu, frameless empty states, visible pop-up pills for merging tags or places, calmer modal backdrops, and system contrast / reduced-transparency / reduced-motion support.
+- **Quick-capture window (`?quick=1`) and bottom banners.** The global quick-capture HUD now fills the window cleanly with its toolbar docked at the bottom and no home-page chrome leaking below, and toast notifications clear the bottom welcome card without wrapping their action button.
+
 ## 0.2.153 (2026-12-23)
 
 - **Distill AI chat conclusions in one sentence** added as Pillar 03 in the built-in product tour (all 11 languages, ahead of handing tasks to coding agents), and highlighted across all plugin manifests, VS Code/Open VSX localized listings, DeepSeek Harness & public repository READMEs, Linux desktop metadata, and Mac/Windows store descriptions.

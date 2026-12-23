@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "noterecall",
   "displayName": "AI Notes & To-Do for Focus · NoteHandoff",
-  "version": "0.2.153",
+  "version": "0.2.155",
   "description": "AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets it done. Catch ideas & to-dos mid-task, ask notes with cited sources, distill long AI chat conclusions into clean editable docs in one sentence, and hand to-dos to DeepSeek, Claude or Antigravity. Local memo & knowledge base.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
