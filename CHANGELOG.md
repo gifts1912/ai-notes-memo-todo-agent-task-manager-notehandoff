@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.164 (2026-12-24)
+
+- **Suggestions while you type, from your own notes.** In the home box and when editing a note, the rest of a phrase, tag, place or title you have used before appears in grey after the cursor. Press Tab to take it, Esc to dismiss it, or just keep typing. Matches come from this computer with no delay; when nothing matches and you pause, the model you already use may offer a short continuation. Nothing is suggested while a Chinese, Japanese or Korean input method is composing, inside tables and code, in memos, or after something that looks like a password.
+- **Hover a timeline card to read text that was cut off.** Titles, summaries, list items and progress notes that do not fit on the card show in full in a small panel when the pointer rests on them. Text that already fits shows nothing extra.
+- Cards are quieter: a first line that only repeats the title (for example "NoteHandoff improvements:") is left off the card, and an item set back to "not started" with no note no longer repeats that label on the right. The note itself is unchanged.
+
 ## 0.2.158 (2026-12-24)
 
 - **Fixed: installing the desktop app from the plugin always failed in the DeepSeek Harness desktop app.** The download finished, then the signature check stopped with an error that was shown as a network problem. The check now works there, so the button downloads, verifies, installs and opens the app as it does elsewhere.
