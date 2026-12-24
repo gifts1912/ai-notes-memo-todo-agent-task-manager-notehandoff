@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.172 (2026-12-24)
+
+- **Marking a whole plan as done marks its unfinished items too.** Click the circle on the card, choose Done as the status, or press Done on a reminder: the items inside follow, and one Undo takes the plan and its items back to where they were. Cancelled and your own "done" statuses leave the items alone.
+- **The desktop app is downloaded for you; installing it stays your call.** When you use NoteHandoff from an agent or editor and the desktop app is not installed, the installer is downloaded in the background and its signature checked. A card then says it is ready and why the two go together: the app for quick capture, on-time reminders and handing work to an agent, the plugin so agents read and write those same notes. One click installs it in seconds; "Not now" leaves things as they are. In agents without a panel (Cursor, Claude Code, Codex, WorkBuddy) the agent tells you once and asks. Nothing is downloaded if you dismissed the desktop tip.
+- **Different versions on one computer sort themselves out.** After the shared program is updated, agents that are still running use the new version without being restarted; an older VS Code or Cursor extension is updated from the store; a background notes page left over from an older version is replaced the next time you open your notes; and saving settings from an older version no longer drops settings a newer one added.
+- Fixed: installing in DeepSeek Harness was reported as failed when another, unrelated plugin in Harness was broken.
+
+## 0.2.171 (2026-12-24)
+
+- **Side questions asked in Claude's interface are still there when you come back.** Closing the pane, reopening it or quitting NoteHandoff used to open a fresh page each time, which dropped the side-question thread and any text you had not sent. The page Claude restores itself is now kept, so `/btw` or the Side question button shows the earlier questions and answers again, as in Claude's own app. On the Mac the embedded page could not keep anything across a restart, so its saved state is now also kept in a file on this computer and put back at the next start.
+- **A side question that could not be delivered is no longer lost silently.** If the pane is reopened or the app quits before the answer arrives, the pane says so and keeps your exact words to copy and ask again; a notification is sent when NoteHandoff is not in front.
+
+## 0.2.169 (2026-12-24)
+
+- **A note you delete stays deleted.** When an agent tried to add progress to a note you had deleted, it was only told the note did not exist, so it could write the note again or bring it back from the trash. The agent is now told that you deleted it and that it must leave it that way; it can write to the note again only after you restore it yourself. Keeping a note you asked for up to date without being asked each time is unchanged.
+
 ## 0.2.164 (2026-12-24)
 
 - **Suggestions while you type, from your own notes.** In the home box and when editing a note, the rest of a phrase, tag, place or title you have used before appears in grey after the cursor. Press Tab to take it, Esc to dismiss it, or just keep typing. Matches come from this computer with no delay; when nothing matches and you pause, the model you already use may offer a short continuation. Nothing is suggested while a Chinese, Japanese or Korean input method is composing, inside tables and code, in memos, or after something that looks like a password.
