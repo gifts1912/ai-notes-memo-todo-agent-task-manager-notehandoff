@@ -1,7 +1,7 @@
 {
   "name": "noterecall",
   "displayName": "AI Notes & To-Do for Focus · NoteHandoff",
-  "version": "0.2.172",
+  "version": "0.2.175",
   "description": "AI notes for developers: jot down ideas and to-dos, get AI filing suggestions and cited answers from your own notes, distill settled AI chat conclusions into concise editable docs in one sentence, and hand tasks to Claude or Antigravity from the desktop app. Notes stay on your computer.",
   "author": {
     "name": "Zhiyuan Vision",

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.175 (2026-12-24)
+
+- Fixed: after a plan was moved to the trash, a task panel for it that was open on another device (a phone or tablet connected through phone access) stayed on screen as "stopped". It now closes by itself, like on the computer.
+
+## 0.2.174 (2026-12-24)
+
+- Fixed: in progress notes, agent boxes and Markdown source mode, Tab did not take the grey suggestion while the input method was showing its own follow-up words after a character was entered (seen with Wubi on a Mac).
+
+## 0.2.173 (2026-12-24)
+
+- **Suggestions from your own notes now appear in every box you write in.** Progress notes, the boxes for handing a to-do to an agent and replying to it, and Markdown source mode show the grey continuation the editor already had; writing a document has it too. Tab takes it, Esc dismisses it without closing the note, and nothing appears while an input method is still composing or when the cursor is in the middle of a line. Diagram code, structured fields and memos are left alone.
 ## 0.2.172 (2026-12-24)
 
 - **Marking a whole plan as done marks its unfinished items too.** Click the circle on the card, choose Done as the status, or press Done on a reminder: the items inside follow, and one Undo takes the plan and its items back to where they were. Cancelled and your own "done" statuses leave the items alone.

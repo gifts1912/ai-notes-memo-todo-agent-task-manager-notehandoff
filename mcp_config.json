@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "ai-notes-agent-task-manager-notehandoff-mcp@0.2.172",
+        "ai-notes-agent-task-manager-notehandoff-mcp@0.2.175",
         "mcp"
       ]
     }
