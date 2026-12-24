@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.158 (2026-12-24)
+
+- **Fixed: installing the desktop app from the plugin always failed in the DeepSeek Harness desktop app.** The download finished, then the signature check stopped with an error that was shown as a network problem. The check now works there, so the button downloads, verifies, installs and opens the app as it does elsewhere.
+- When an install does fail, the message says what went wrong instead of blaming the network, and each step is written to `~/.noterecall/logs/desktop-install.log`. An anonymous count of the failure reason is sent, as with other usage counts; nothing is sent from Claude.
+- Installing or force-updating the desktop app no longer cuts off a task an agent is working on: it waits until the task is finished.
+
+## 0.2.157 (2026-12-23)
+
+- **Claude's output in NoteHandoff is as compact as in the Claude desktop app.** Runs of commands fold into one line such as "Ran 6 commands" that you can open to see every step, and the conversation sits in a centered column. Send `/focus off` in the pane to see every command again; your choice is remembered.
+
+## 0.2.156 (2026-12-23)
+
+- **Claude in NoteHandoff now looks and works like the Claude desktop app.** The pane uses Claude Code's new look: select part of a reply and **Quote** or **Side question** appears, and the quote lands in the message box for your comment.
+- **New conversations start in Auto mode**, as they do in Claude's own app. You can still switch modes in the pane, and the built-in fallback pane starts in Auto too.
+- **Agents use their own project memory.** Related notes from NoteHandoff are no longer attached by default when you hand a task over; tick the option in the hand-over dialog when you want them.
+- **Dragging the divider beside the agent pane is smooth** and stops when you release the mouse. It no longer sticks to the pointer.
+
 ## 0.2.155 (2026-12-23)
 
 - **Today's Plan now shares the vertical timeline rail.** Today's to-do, overdue and completed sections sit along a continuous vertical rail with colour-coded milestone beacons, left-hand `HH:MM` / `MM-DD` timestamps and micro-connectors aligned with every other timeline view.
