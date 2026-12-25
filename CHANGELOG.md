@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.2.185 (2026-12-25)
+
+- DeepSeek Harness: introductions from several Yunfan plugins now share one card that leaves by itself and shows in at most two starts, instead of a strip per plugin.
+- DeepSeek Harness: when a session moves into a Git worktree, the plugin follows it there.
+- Pro purchases made on the website can be synced into the plugin with one click, and members are counted correctly.
+
+## 0.2.184 (2026-12-25)
+
+- Timeline alignment: aligns the vertical timeline rail and milestone rings flush with the outer left edge of the quick-note composer and section header (`6px` spine), aligns every timeline card's left edge directly with the composer's inner text axis (`20px` compact rail instead of `70px`) and right edge flush with the composer across all views, and tucks timestamps neatly into a right-aligned tabular column inside each card's first row.
+
+## 0.2.183 (2026-12-25)
+
+- Separate agent window: closes reliably even when panes are closed quickly in succession, when a task's plan is moved to the trash, or when the window is in macOS full-screen mode.
+- Home writing box: stays compact when empty or holding a short note instead of jumping to a full page on click, grows ahead of the cursor once the box is nearly full, and scrolls inside a viewport-safe height limit so the action bar stays visible.
+- Plan cards: checking or unchecking items updates the card in place and locks its screen position without flashing or moving completed cards out from under your cursor until you leave the view.
+
+## 0.2.182 (2026-12-25)
+
+- Agent panes: the conversation card on the title now reads from earliest to latest like a two-person chat (yours on the right, the agent's on the left), keeps each turn to the agent's concluding reply with earlier steps folded above it, and tucks the original task into a collapsible bar at the top.
+
 ## 0.2.181 (2026-12-25)
 
 - Closing the last pane in the separate agent window now closes that window too, instead of leaving an empty one behind.
