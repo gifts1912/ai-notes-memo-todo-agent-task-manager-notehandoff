@@ -16,3 +16,5 @@ Start taking notes right away without signing in, and sign in with an email code
 https://zhiyuanv.com/notehandoff.html?from=dsh_readme
 
 If it saves you time, a ⭐ on [the GitHub repository](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff) helps other Harness users find it.
+
+To open it without a file, click “+” in the right sidebar and pick the **NoteHandoff** card.

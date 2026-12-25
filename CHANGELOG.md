@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.187 (2026-12-25)
+
+- Memos and ideas no longer show "Write progress" buttons; progress is offered on filed plans only.
+- Reading view: a short line that ends with a colon reads as a small section heading, with more space above it.
+- Full writing mode tidies spacing between Chinese and Latin text and full-width punctuation as you finish a paragraph, as the quick-note box already did.
+- DeepSeek Harness: the "+" page in the right sidebar has a card for NoteHandoff that says what it does; a click opens it.
+- DeepSeek Harness desktop app: syncing a purchase made on the website opens the browser with one click.
+
+## 0.2.186 (2026-12-25)
+
+- Timeline cards: unifies all timeline cards into a consistent three-zone proportion (retiring `42px` single-row strip cards that truncated titles, capping collapsed checklists to `3` single-line active items or `2` completed items with the `"Show N more"` toggle tucked into the footer, docking note images as a `48×48` cover thumbnail beside the body instead of a tall bottom row, and stripping redundant leading `TODO` / priority prefixes from plan titles).
+
 ## 0.2.185 (2026-12-25)
 
 - DeepSeek Harness: introductions from several Yunfan plugins now share one card that leaves by itself and shows in at most two starts, instead of a strip per plugin.

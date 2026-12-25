@@ -16,3 +16,5 @@
 https://zhiyuanv.com/notehandoff.html?from=dsh_readme
 
 觉得好用的话，欢迎到 [GitHub 仓库](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff) 点个 ⭐，能让更多 Harness 用户找到它。
+
+点右侧栏的“+”，再点 **NoteHandoff** 卡片，不用先打开文件就能进来。
