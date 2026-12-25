@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.2.181 (2026-12-25)
+
+- Closing the last pane in the separate agent window now closes that window too, instead of leaving an empty one behind.
+
+## 0.2.180 (2026-12-25)
+
+- Agent panes: rest on the title (or click it, or press Enter) to read the whole task and a timeline of the conversation, newest first: what you asked and what the agent reported, in the original words with times. Rows in the list of open tasks on the home page show the same card.
+- The title now has a second line with the last thing you asked, so a long task is recognisable when you come back to it.
+- Fixed: a small "Claude" tooltip from the embedded view covered the title.
+
+## 0.2.179 (2026-12-24)
+
+- Linux: pasting a screenshot with Ctrl+V works. The system web view reports nothing for a clipboard that holds only a picture, so the app now reads it directly.
+- Pictures handed to an agent arrive in the order they appear in the note.
+
+## 0.2.178 (2026-12-24)
+
+- Fixed: when Claude picked up interrupted work by itself after a restart, reloading or reopening its pane could still stop it, because nobody had typed anything in that new process. It now counts as working from the moment it starts, including while it waits for the model.
+- Fixed: a pane opened just as Claude was shutting down could attach to it and show "Claude Code stopped unexpectedly". It now starts a fresh one.
+
+## 0.2.177 (2026-12-24)
+
+- **Pictures and files in a note now reach the agent.** Handing a plan over used to send only its words. Its pictures, files and links now go along, are listed in the hand-over dialog where you can remove any of them, and pictures appear in Claude's own message box. You still press send.
+- **Pictures, files and links land where the cursor is**, whether pasted, dropped or picked, instead of in a strip under the box. A screenshot that comes with a copied spreadsheet table is still kept as an attachment.
+- **The writing box is the size of a page.** Click into it on the home page and it opens up; editing a note starts wide, with equal margins on both sides and the toolbar always in reach. The MD and document-mode buttons are gone: Markdown source is in the Insert menu, and `⌘⇧E` still opens the full-page view.
+- **Unsaved writing survives a restart.** Short drafts on the home page and half-finished edits to a note are still there when the app is opened again (memos are not stored this way).
+- Dates and times such as "today" are no longer wrapped in a coloured pill while you type; TODO, P0 to P3 and #tags still are.
+- List numbers are the same size as their text, wrapped lines align with the text, and circles and buttons line up with the first line.
+
+## 0.2.176 (2026-12-24)
+
+- **Fixed: Claude no longer stops halfway when its pane is reloaded, moved to the split window or closed.** Newer versions of Claude's interface tell Claude to end when their window goes away, and NoteHandoff passed that on even while Claude was working: the running command was killed, the conversation stopped, and you had to ask it to go on. Work in progress now carries on and the reopened pane picks it up. The same now holds when Claude resumes by itself after a background command finishes. The Stop button works as before.
+- **Mac: fewer system permission prompts when an agent works, and they say who is asking.** Claude, Antigravity and DeepSeek Harness run inside NoteHandoff, so macOS put NoteHandoff's name on every request they made and asked for each folder separately. The hand-off dialog now explains that the agent is the one asking, and offers a single step: turn on Full Disk Access for NoteHandoff once, and macOS stops asking each time an agent reads or changes files. It says what that allows before you open System Settings, it is optional, and you can turn it off at any time. The system prompts for folders, disks and other apps' data now carry the same explanation in all 11 languages.
+
 ## 0.2.175 (2026-12-24)
 
 - Fixed: after a plan was moved to the trash, a task panel for it that was open on another device (a phone or tablet connected through phone access) stayed on screen as "stopped". It now closes by itself, like on the computer.
