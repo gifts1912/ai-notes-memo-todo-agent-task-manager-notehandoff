@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.191 (2026-12-25)
+
+- Sidebar tags: restyles the Tags section into an Apple Notes–style compact borderless hashtag pill cloud (`#标签 计数`), naturally fitting 2–3 tags per row with soft translucent surfaces and solid accent highlights when selected.
+
+## 0.2.190 (2026-12-25)
+
+- macOS native typography crispness: switches UI font stack to pure Apple macOS native `SF Pro` + `PingFang SC` (removing `Inter`/`Segoe UI` overrides), restores CoreText light-mode font stem dilation (`-webkit-font-smoothing: auto` in light mode, `antialiased` in dark mode only), replaces stacked translucent `opacity` fades on completed cards with crisp opaque WCAG-AA ink colors, and aligns UI text to discrete `400 / 500 / 600` weights and integer pixel sizes.
+
+## 0.2.189 (2026-12-25)
+
+- Timeline & circle proportions: harmonizes rail, card-lead, and checklist indicators into a 3-tier geometric system (`8px` day-only rail dots with a `1px` thread, `16px` soft-tinted plan circles and clean `15.5px` line icons, and `13.5px` rounded-square sub-item checkboxes), quietens borderless footer metadata, strips shared colon-topic prefixes from previews, and hides redundant bare `"done"` / `"canceled"` sub-item timestamps.
+- Sidebar tags: redesigns the Tags section from a ragged wrapping pill cloud into full-width macOS Source List rows with leading `#` icons and right-aligned tabular counts matching Types and Places.
+
+## 0.2.188 (2026-12-25)
+
+- Timeline cards: tightens multi-line, checklist, progress, and image cards into a uniform `117–126px` standard height band (keeping long per-item progress inline on collapsed cards, stripping redundant title-echo preambles from prose note previews, and applying automatic Chinese–Latin spacing across card titles and excerpts).
+
 ## 0.2.187 (2026-12-25)
 
 - Memos and ideas no longer show "Write progress" buttons; progress is offered on filed plans only.
