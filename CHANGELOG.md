@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.206 (2026-12-28)
+
+- Added one-year Pro access in mainland China and an annual subscription elsewhere. Existing notes remain readable and exportable.
+
+## 0.2.205 (2026-12-28)
+
+- Show just the project summary, constraints and acceptance criteria in the card. Draft them from the project on opening and keep saved user edits.
+
+## 0.2.204 (2026-12-28)
+
+- Draft handoffs from the current task and an editable project card with project constraints and verification steps.
+- Simplify the handoff dialog and attach reference notes only when selected.
+- Add Codex to the task pane with draft review, approval prompts and conversation resumption.
+
 ## 0.2.203 (2026-12-28)
 
 - Honor rate limits when organizing notes and keep available tools working if a host rejects one registration.

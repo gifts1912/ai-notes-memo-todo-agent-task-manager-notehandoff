@@ -152,7 +152,7 @@ Hard-won plans and conclusions discussed at length with AI inside **DeepSeek Har
 | **Hallucination Guard** | **Code-level character-for-character quote check + date chip + 0-hit abstention** | Source-grounded citations (cloud) | Community plugins (prompt-only RAG) | Workspace Q&A blends workspace & general LLM knowledge |
 | **Multi-TODO Line Progress** | **Per-item timestamped updates + auto next-day rollover without mutating original note** | Not designed for daily TODOs | Manual checkbox plugins | Database task properties |
 | **IDE Coding Agent Bridge** | **Built-in local `stdio` MCP (`note_add` to Inbox with origin label)** | None | Third-party community MCP scripts | Cloud OAuth Notion MCP |
-| **Paid Tier & Exclusive Edge** | **Free: built-in AI with a monthly allowance, no sign-in for the first 150 notes, and no card ever; connect your own model for no limit** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
+| **Paid Tier & Exclusive Edge** | **Mainland China: ¥89.9 for one year, renewed manually. Elsewhere: $19.9/year, renewing until cancelled.** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
 
 > Full feature comparisons: **[NoteHandoff vs flomo, NotebookLM & Obsidian](https://www.zhiyuanv.com/en/notehandoff-vs-flomo-notebooklm-obsidian.html)** · **[NoteHandoff vs Mem.ai, Saner.ai, Notion AI & Evernote](https://www.zhiyuanv.com/en/notehandoff-vs-evernote-notion-mem.html)**
 
