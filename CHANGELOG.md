@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.203 (2026-12-28)
+
+- Honor rate limits when organizing notes and keep available tools working if a host rejects one registration.
+- Recheck Windows desktop installations, distinguish signed-out Grok sessions, and avoid updating a closed page after a name suggestion arrives.
+- Update the task handoff editor, timeline and translated account messages.
+
 ## 0.2.191 (2026-12-25)
 
 - Sidebar tags: restyles the Tags section into an Apple Notes–style compact borderless hashtag pill cloud (`#标签 计数`), naturally fitting 2–3 tags per row with soft translucent surfaces and solid accent highlights when selected.

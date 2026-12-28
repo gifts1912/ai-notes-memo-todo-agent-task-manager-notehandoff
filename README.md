@@ -204,6 +204,29 @@ npx -y notehandoff-mcp@latest install --hosts cursor,claude-code,codex
    - 归档位置负责纵向按项目/书名整理，`#标签` 负责横向穿透：随手新建 `#端侧推理` 等专题标签并补充到历史实验记录后，散落在读书笔记、评测报告与项目计划里的相关积累即刻汇成完整专题时间线。
    ![场景六：标签跨目录横向聚拢实机演示](assets/video-6-cross-place-tags-zh.mp4)
 
+### TRAE CN 一键接入（SOLO 模式 / MCP / Skill 双入口）
+
+在 **TRAE CN** 中，除了直接在扩展市场搜索安装 `NoteHandoff`（已通过 Open VSX 同步），推荐直接复制下方 **MCP JSON** 接入，让 SOLO 智能体与你共享本机 `~/NoteHandoff` 记忆库：
+
+```json
+{
+  "mcpServers": {
+    "noterecall": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai-notes-agent-task-manager-notehandoff-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}
+```
+
+- **Skill 技能包**：仓库内置 [`skills/noterecall/SKILL.md`](skills/noterecall/SKILL.md)，可导入 TRAE CN 自定义 Skill 目录，自动学会何时调用 `note_add`（沉淀结论到收件箱）、`note_search`/`note_get`（按原话查笔记）、`note_append`（原位补进展）。
+- **SOLO 模式一句话示例**：`把上面讨论敲定的方案结论简明扼要写入 NoteHandoff 收件箱`
+- **多宿主一键安装 CLI**：`npx -y notehandoff-mcp@latest install`（自动检测 Cursor / Claude Code / Codex / Antigravity / WorkBuddy / DeepSeek Harness）。
+
 ### 纯本机隐私保障与模型支持
 - **本机存储零锁死**：全部笔记与图片/PDF/CSV 附件保存在本机 `~/NoteHandoff`，支持中文、英文、全拼与拼音首字母毫秒级离线检索，随时一键导出按日期整理的标准 Markdown 文件夹。
 - **开箱自带 AI，支持自接主流模型**：装好就能用自带 AI 整理和问答；用顺手了也可以接入自己的 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 模型服务。
