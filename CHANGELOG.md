@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.216 (2026-12-29)
+
+- Keep automatically extracted project steps in sync with edits to the note. Preserve manually edited steps.
+- Verify Ollama before switching providers, and use the list of installed models when available.
+- Retain the optional desktop pet and quick capture shortcut from 0.2.215.
+
 ## 0.2.214 (2026-12-29)
 
 - Open NoteHandoff from the left sidebar in DeepSeek Harness and return to the same chat. Quick Notes remains available in the right sidebar and in file previews.
