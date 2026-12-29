@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.217 (2026-12-29)
+
+- On Windows, return the main window to the foreground after restarting to update. Preserve the current user’s custom profile and notes folder across that restart.
+- Keep installations on exit silent and leave background launches hidden.
+
 ## 0.2.216 (2026-12-29)
 
 - Keep automatically extracted project steps in sync with edits to the note. Preserve manually edited steps.
