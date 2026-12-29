@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.214 (2026-12-29)
+
+- Open NoteHandoff from the left sidebar in DeepSeek Harness and return to the same chat. Quick Notes remains available in the right sidebar and in file previews.
+- Removed the floating button. Eligible replies now offer a save action below the answer.
+
 ## 0.2.213 (2026-12-29)
 
 - Restore tools when DeepSeek Harness reloads a workspace. Improve task card spacing, group related tasks in the timeline, and translate renewal prompts.

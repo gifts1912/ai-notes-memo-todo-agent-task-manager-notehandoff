@@ -48,7 +48,7 @@
 
 ## Install
 
-In DeepSeek Harness, add the plugin, then click the round **N** button at the lower right to open your notes in the right sidebar:
+In DeepSeek Harness, install the plugin and select **NoteHandoff** in the left sidebar. To take notes alongside a chat, click **+** in the right sidebar and choose **NoteHandoff Quick Notes**.
 
 ```bash
 dsh plugin --profile web add dsh-notehandoff
