@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.213 (2026-12-29)
+
+- Restore tools when DeepSeek Harness reloads a workspace. Improve task card spacing, group related tasks in the timeline, and translate renewal prompts.
+
 ## 0.2.210 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
