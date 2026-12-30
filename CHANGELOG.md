@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.220 - 2026-12-30
+
+- Record a referred installation on first panel use without requiring an additional task or menu click.
+
 ## 0.2.218 (2026-12-30)
 
 - Refresh recommendations in the account panel and sign-in dialog using the current campaign settings.
