@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.218 (2026-12-30)
+
+- Refresh recommendations in the account panel and sign-in dialog using the current campaign settings.
+
 ## 0.2.217 (2026-12-29)
 
 - On Windows, return the main window to the foreground after restarting to update. Preserve the current user’s custom profile and notes folder across that restart.
