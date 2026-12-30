@@ -4,7 +4,7 @@
 #      into ~/.noterecall/runtime (checked against the hash below). Your system and PATH are not changed.
 #   2. Installs the NoteHandoff program from npm into ~/.noterecall/bin and registers it with the agents found here.
 # Undo: ~/.noterecall/bin/notehandoff uninstall, then delete ~/.noterecall/runtime. Your notes stay in ~/NoteHandoff.
-# Options are passed on to "notehandoff install", for example: sh setup.sh --hosts cursor,claude-code
+# Options are passed on to "notehandoff install", for example: sh setup.sh --hosts cursor,codex
 set -eu
 
 PACKAGE="${NOTERECALL_PACKAGE:-ai-notes-agent-task-manager-notehandoff-mcp@${NOTERECALL_VERSION:-latest}}"

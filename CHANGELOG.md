@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.2.231 - 2026-12-30
+
+速记浮窗与主窗口分别保存草稿。速记保存或归档后通知主窗口刷新，不传递笔记正文。为不可用的助手返回明确的错误代码。
+
+Separate quick capture drafts from the main window, notify it after saving or filing, and report unsupported agent selections explicitly.
+
+## 0.2.230 - 2026-12-30
+
+「我的设备」统一管理投递、交接、项目记忆与远程访问。手机可查看处理回执、到期提醒及「等我处理」。运行中的任务可以只分享参考，执行权留在原电脑。桌面与插件共用收件锁，减少重复拉取。
+
+Track capture outcomes and items awaiting review on mobile. Share a read-only reference without transferring a running task. Manage devices and project memory in one place.
+
+## 0.2.229 - 2026-12-30
+
+修复 Windows 上 Antigravity 会话启动超时，隐藏启动失败信息中的认证参数。
+
+Fixed an Antigravity startup timeout on Windows and redacted authentication parameters from launch errors.
+
+## 0.2.228 - 2026-12-30
+
+在独立终端使用 `agy --conversation <会话编号>` 接续 NoteHandoff 任务后，桌面端会将该会话的最新完整回复记入任务并转为待验收。应用重启后仍可补收。已停止、已验收或移入回收站的任务不会重新打开。
+
+NoteHandoff now picks up a completed Antigravity CLI reply for the same task session, including after a desktop restart. The task awaits review until you accept it.
+
 ## 0.2.223 — 2026-12-30
 
 改进推荐反馈统计，区分卡片展示位置与实际可见时长，并遵循推荐偏好设置。

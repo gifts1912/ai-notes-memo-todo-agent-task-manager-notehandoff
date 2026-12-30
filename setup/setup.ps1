@@ -2,7 +2,7 @@
 #   1. Uses the Node.js you already have if it is 22.13 or newer. Otherwise downloads the official Node.js v24.24.0
 #      into %USERPROFILE%\.noterecall\runtime (checked against the hash below). Your system and PATH are not changed.
 #   2. Installs the NoteHandoff program from npm into %USERPROFILE%\.noterecall\bin and registers it with the agents found here.
-# Options are passed on to "notehandoff install", for example: setup.ps1 --hosts cursor,claude-code
+# Options are passed on to "notehandoff install", for example: setup.ps1 --hosts cursor,codex
 $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
 $version = if ($env:NOTERECALL_VERSION) { $env:NOTERECALL_VERSION } else { "latest" }

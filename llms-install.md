@@ -1,6 +1,6 @@
 # AI Notes & To-Do for Focus · NoteHandoff
 
-AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets it done. Catch ideas & to-dos mid-task, ask notes with cited sources, distill long AI chat conclusions into clean editable docs in one sentence, and hand to-dos to DeepSeek, Claude or Antigravity. Local memo & knowledge base.
+AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets it done. Catch ideas & to-dos mid-task, ask notes with cited sources, distill long AI chat conclusions into clean editable docs in one sentence, and hand to-dos to DeepSeek, Codex or Antigravity. Local memo & knowledge base.
 
 ## MCP configuration
 
@@ -15,7 +15,7 @@ AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets
 }
 ```
 
-Node.js 22.13 or newer is required for this configuration. Without it, run the setup script: it downloads the official Node.js into `~/.noterecall` (no administrator password, system unchanged), installs the program and registers it with Cursor, Claude Code, Antigravity, WorkBuddy, Codex and DeepSeek Harness:
+Node.js 22.13 or newer is required for this configuration. Without it, run the setup script: it downloads the official Node.js into `~/.noterecall` (no administrator password, system unchanged), installs the program and registers it with Cursor, Codex, Antigravity, WorkBuddy, Codex and DeepSeek Harness:
 
 ```sh
 curl -fsSL https://www.zhiyuanv.com/downloads/noterecall/setup/setup.sh -o /tmp/noterecall-setup.sh && sh /tmp/noterecall-setup.sh

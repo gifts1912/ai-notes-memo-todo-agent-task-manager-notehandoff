@@ -85,9 +85,9 @@ Prompt-only RAG over personal notes fails the moment you ask about a metric you 
 ### 2. One-Sentence AI Conclusion Distillation (`note_add`) — Turn Long AI Discussions Into Editable Plan Docs
 `1-Sentence Save from DeepSeek Harness & IDE Chat` · `Structured Conclusion Doc` · `Secondary Editing & Refinement` · `Confirm-Before-Filing`
 
-Hard-won plans and conclusions discussed at length with AI inside **DeepSeek Harness, Claude Code, Cursor, VS Code, Codex, or Google Antigravity** are tedious and error-prone to write up manually—and usually vanish inside closed chat transcripts. NoteHandoff turns one sentence into a clean, permanent document:
+Hard-won plans and conclusions discussed at length with AI inside **DeepSeek Harness, Codex, Cursor, VS Code, Codex, or Google Antigravity** are tedious and error-prone to write up manually—and usually vanish inside closed chat transcripts. NoteHandoff turns one sentence into a clean, permanent document:
 - **Zero Manual Write-Up Tax**: Simply tell your AI *"Write a concise summary of what we concluded above into NoteHandoff"*. The agent distills the settled plan, trade-offs, key metrics, and open items into a well-organized document via `note_add` (only when you ask—never silently).
-- **Inbox Quarantine + Origin Provenance**: Agent-written conclusion docs land in **Inbox** first with a clear source badge (e.g., `DeepSeek Harness`, `Claude Code`), so an AI agent never silently overwrites your organized folders.
+- **Inbox Quarantine + Origin Provenance**: Agent-written conclusion docs land in **Inbox** first with a clear source badge (e.g., `DeepSeek Harness`, `Codex`), so an AI agent never silently overwrites your organized folders.
 - **Open, Edit & Archive**: Open the distilled document directly in NoteHandoff to review, manually edit or polish any section, and archive it to your project timeline in one click.
 
 ![Feature 2 Walkthrough — IDE Coding Agent Direct Write to Inbox & Timeline (26s Narrated English)](assets/video-5-agent-write-en.mp4)
@@ -139,7 +139,7 @@ Hard-won plans and conclusions discussed at length with AI inside **DeepSeek Har
 
 ### 🛡️ Local-First Data Ownership (`~/NoteHandoff`) & Flexible Model Choice
 - **100% Stored on Your Own Disk**: Notes, images, and PDF/CSV attachments live locally in `~/NoteHandoff` (`%USERPROFILE%\NoteHandoff` on Windows) with **1-click export to date-organized standard Markdown folders** (zero proprietary lock-in; pairs effortlessly with Git & Obsidian).
-- **Offline Core, Your Own Model for AI**: Capture, manual filing, per-item TODO updates, timeline browsing, and multi-language full-text search work **100% offline**, and installing needs no configuration. AI filing, polish, and cited Q&A use a model you connect: your own **OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen, Kimi, or OpenRouter** key, or a model running on your own computer.
+- **Offline Core, Your Own Model for AI**: Capture, manual filing, per-item TODO updates, timeline browsing, and multi-language full-text search work **100% offline**, and installing needs no configuration. AI filing, polish, and cited Q&A use a model you connect: your own **OpenAI, Google Gemini, DeepSeek, Qwen, Kimi, or OpenRouter** key, or a model running on your own computer.
 
 ---
 
@@ -161,7 +161,7 @@ Hard-won plans and conclusions discussed at length with AI inside **DeepSeek Har
 ## Example
 
 ```bash
-npx -y notehandoff-mcp@latest install --hosts cursor,claude-code,codex
+npx -y notehandoff-mcp@latest install --hosts cursor,codex
 ```
 
 ---
@@ -185,7 +185,7 @@ npx -y notehandoff-mcp@latest install --hosts cursor,claude-code,codex
    ![场景一：问笔记零幻觉溯源实机演示](assets/video-1-ask-notes-zh.mp4)
 
 2. **场景二 · 一句话沉淀 AI 讨论结论：长对话敲定的方案，瞬间变成清晰可改的文档（24 秒实录）**
-   - 与 AI 讨论很久才确定的技术方案或结论，以前靠人手写不仅耗时、好遗漏，还容易表述不清；现在只需在 **DeepSeek Harness、Claude Code、Cursor、VS Code** 对话框输入一句「将上面讨论结论简明扼要地定入 NoteHandoff 中」，AI 即可整理好完整、逻辑清晰的方案文档写入收件箱并标注来源，打开 NoteHandoff 文档即可人工修改、二次加工并确认归档。
+   - 与 AI 讨论很久才确定的技术方案或结论，以前靠人手写不仅耗时、好遗漏，还容易表述不清；现在只需在 **DeepSeek Harness、Codex、Cursor、VS Code** 对话框输入一句「将上面讨论结论简明扼要地定入 NoteHandoff 中」，AI 即可整理好完整、逻辑清晰的方案文档写入收件箱并标注来源，打开 NoteHandoff 文档即可人工修改、二次加工并确认归档。
    ![场景二：智能体一句话沉淀讨论结论与文档归档实机演示](assets/video-5-agent-write-zh.mp4)
 
 3. **场景三 · 计划管理：多条待办单框识别，单条进展原位跟进（24 秒实录）**
@@ -225,16 +225,16 @@ npx -y notehandoff-mcp@latest install --hosts cursor,claude-code,codex
 
 - **Skill 技能包**：仓库内置 [`skills/noterecall/SKILL.md`](skills/noterecall/SKILL.md)，可导入 TRAE CN 自定义 Skill 目录，自动学会何时调用 `note_add`（沉淀结论到收件箱）、`note_search`/`note_get`（按原话查笔记）、`note_append`（原位补进展）。
 - **SOLO 模式一句话示例**：`把上面讨论敲定的方案结论简明扼要写入 NoteHandoff 收件箱`
-- **多宿主一键安装 CLI**：`npx -y notehandoff-mcp@latest install`（自动检测 Cursor / Claude Code / Codex / Antigravity / WorkBuddy / DeepSeek Harness）。
+- **多宿主一键安装 CLI**：`npx -y notehandoff-mcp@latest install`（自动检测 Cursor / Codex / Codex / Antigravity / WorkBuddy / DeepSeek Harness）。
 
 ### 纯本机隐私保障与模型支持
 - **本机存储零锁死**：全部笔记与图片/PDF/CSV 附件保存在本机 `~/NoteHandoff`，支持中文、英文、全拼与拼音首字母毫秒级离线检索，随时一键导出按日期整理的标准 Markdown 文件夹。
-- **开箱自带 AI，支持自接主流模型**：装好就能用自带 AI 整理和问答；用顺手了也可以接入自己的 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 模型服务。
+- **开箱自带 AI，支持自接主流模型**：装好就能用自带 AI 整理和问答；用顺手了也可以接入自己的 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Gemini** 模型服务。
 
 <!-- related-plugins:start (generated by scripts/sync-related-plugins.mjs; edit scripts/related-plugins.json instead) -->
 ## More plugins from Zhiyuan Vision · 同作者的其他插件
 
-Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the same team. If this one helps, a ⭐ on its repository helps others find it. 同一团队的其他插件，觉得有用欢迎到仓库点个 ⭐。
+Free and paid DeepSeek Harness / VS Code / Cursor / Codex plugins from the same team. If this one helps, a ⭐ on its repository helps others find it. 同一团队的其他插件，觉得有用欢迎到仓库点个 ⭐。
 
 - **[Markdown Mindmap · Inkmap](https://github.com/gifts1912/markdown-mindmap-inkmap)** — Markdown 思维导图 · Inkmap
 - **[AI Humanizer & Chinese Rewrite · PlainTone](https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone)** — 去AI味改写与文章润色 · PlainTone
