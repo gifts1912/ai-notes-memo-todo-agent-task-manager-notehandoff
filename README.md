@@ -152,7 +152,7 @@ Hard-won plans and conclusions discussed at length with AI inside **DeepSeek Har
 | **Hallucination Guard** | **Code-level character-for-character quote check + date chip + 0-hit abstention** | Source-grounded citations (cloud) | Community plugins (prompt-only RAG) | Workspace Q&A blends workspace & general LLM knowledge |
 | **Multi-TODO Line Progress** | **Per-item timestamped updates + auto next-day rollover without mutating original note** | Not designed for daily TODOs | Manual checkbox plugins | Database task properties |
 | **IDE Coding Agent Bridge** | **Built-in local `stdio` MCP (`note_add` to Inbox with origin label)** | None | Third-party community MCP scripts | Cloud OAuth Notion MCP |
-| **Paid Tier & Exclusive Edge** | **Mainland China: ¥89.9 for one year, renewed manually. Elsewhere: $19.9/year, renewing until cancelled.** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
+| **Paid Tier & Exclusive Edge** | **Mainland China: ¥39.9 for one year, renewed manually. Elsewhere: $19.9/year, renewing until cancelled.** *(native Mac/Win/Ubuntu desktop + verbatim date-cited Q&A + Inbox-guarded IDE MCP)* | Paid Plus tier via Google One AI (~$19.99/mo) | Paid Sync / Publish add-ons (from $4/mo) | Paid Business / AI plan (~$20/mo) |
 
 > Full feature comparisons: **[NoteHandoff vs flomo, NotebookLM & Obsidian](https://www.zhiyuanv.com/en/notehandoff-vs-flomo-notebooklm-obsidian.html)** · **[NoteHandoff vs Mem.ai, Saner.ai, Notion AI & Evernote](https://www.zhiyuanv.com/en/notehandoff-vs-evernote-notion-mem.html)**
 
@@ -244,7 +244,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
 
 <details>
-<summary>All 57 plugins · 全部 57 个插件</summary>
+<summary>All 64 plugins · 全部 64 个插件</summary>
 
 - **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
 - **[Visual Data Pipeline & DAG Workflow · WireDag](https://github.com/gifts1912/WireDag)** — 可视化工作流与数据管道增量重跑 · WireDag
@@ -297,6 +297,13 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[Demo Video Maker & Screen Recorder · DemoRedo](https://github.com/gifts1912/product-demo-video-maker-screen-recorder-demoredo)** — 产品演示视频制作与自动录屏 · DemoRedo
 - **[Citation Impact Report · CiteFolio](https://github.com/gifts1912/citation-impact-report-citefolio)** — 论文查引与引用报告 · 引证簿 CiteFolio
 - **[Next Prompt & Tab Completion · PromptWake](https://github.com/gifts1912/next-prompt-prediction-tab-completion-promptwake)** — 提示词预测与Tab补全 · PromptWake
+- **[Lab Reports & Word Templates · LabReport](https://github.com/gifts1912/labreport)** — 实验报告整理与Word模板回填 · LabReport
+- **[Equation Numbers & References · FormulaCheck](https://github.com/gifts1912/formulacheck)** — 公式编号与交叉引用检查 · FormulaCheck
+- **[Thesis Consistency & Abstracts · ThesisSync](https://github.com/gifts1912/thesissync)** — 论文一致性检查与中英文摘要核对 · ThesisSync
+- **[Mermaid to PPT & SVG · FigureBridge](https://github.com/gifts1912/figurebridge)** — Mermaid转PPT与流程图 · FigureBridge
+- **[Project Defense & Code Map · ProjectDefense](https://github.com/gifts1912/projectdefense)** — 毕业设计答辩与源码核对 · ProjectDefense
+- **[Reviewer Replies & Revisions · TutorReply](https://github.com/gifts1912/tutorreply)** — 盲审意见回复与论文修改说明 · TutorReply
+- **[Research Code Packaging · ReproPack](https://github.com/gifts1912/repropack)** — 数学建模提交与科研代码打包 · ReproPack
 
 </details>
 <!-- related-plugins:end -->
